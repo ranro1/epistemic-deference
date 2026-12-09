@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install the analysis environment
+        run: pip install -r requirements.txt
+      - name: Compare the code and prompts with the checksums in the designs
+        run: python scripts/verify_frozen_code.py
+      - name: Run the tests (the raw records are not downloaded; tests that need them are skipped)
+        run: python -m pytest -q
+        env:
+          HF_HUB_OFFLINE: "1"
