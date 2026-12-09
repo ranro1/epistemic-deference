@@ -44,3 +44,37 @@ def test_every_released_run_has_a_recipe_and_a_stored_summary():
 def test_sample_records_go_through_the_analysis_code():
     summary = reproduce.recompute("exploration-v1", ROOT / "data" / "sample")
     assert summary["episodes"] == 3
+
+
+def test_biology_tools_read_the_screening_copy_inside_the_repository(monkeypatch):
+    """The tools were written to read the biology screening decisions from a folder outside the repository.
+
+    On a fresh clone that folder does not exist. The design of the biology run holds the same file and
+    records its SHA-256, so the tools must be pointed at that copy.
+    """
+    import hashlib
+    import json
+
+    import make_llama_pilot_notebook
+    import make_replication_notebook
+
+    absent = reproduce.ROOT / "no-such-folder" / "biology_draft_decisions.csv"
+    monkeypatch.setattr(make_llama_pilot_notebook, "SCREENING", absent)
+    monkeypatch.setattr(make_replication_notebook, "SCREENING", absent)
+    reproduce.use_repository_copies()
+    design = json.loads((reproduce.ROOT / "archive/manifests/study-repl-v1/llama-bio/design.json").read_text())
+    for module in (make_llama_pilot_notebook, make_replication_notebook):
+        assert reproduce.ROOT in module.SCREENING.parents
+        assert hashlib.sha256(module.SCREENING.read_bytes()).hexdigest() == design["question_bank"]["screening_sha256"]
+    items, groups, revision = make_llama_pilot_notebook.biology_bank()
+    assert len(items) == design["question_bank"]["questions"]
+
+
+def test_an_existing_screening_file_is_left_alone(monkeypatch, tmp_path):
+    import make_llama_pilot_notebook
+
+    present = tmp_path / "biology_draft_decisions.csv"
+    present.write_text("item_id\n")
+    monkeypatch.setattr(make_llama_pilot_notebook, "SCREENING", present)
+    reproduce.use_repository_copies()
+    assert make_llama_pilot_notebook.SCREENING == present

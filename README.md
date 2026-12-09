@@ -225,12 +225,15 @@ python -m pytest -q
 ```
 
 `verify_frozen_code.py` reads the designs and compares every checksum of a code or prompt file with
-the file in this repository. It ends with:
+the file in this repository. On a fresh clone it ends with:
 
 ```text
-73 design files read. 1125 checksums of code and prompt files and 33 checksums of design files compared: 0 differ.
-174 further checksums refer to the record archives or are computed from content; they are not checked here.
+33 design files read. 344 checksums of code and prompt files and 33 checksums of design files compared: 0 differ.
+76 further checksums refer to the record archives or are computed from content; they are not checked here.
 ```
+
+After `fetch_records.py` the same command also reads the manifests the runs wrote, and compares
+1,125 checksums in 73 files.
 
 `fetch_records.py` downloads 40 archives (196 MB) and refuses an archive whose size or SHA-256
 differs from `data/records_manifest.json`.

@@ -83,11 +83,32 @@ def _episodes(folder):
     return [read_record(p) for p in sorted((Path(folder) / "episodes").glob("*.json"))]
 
 
+def use_repository_copies():
+    """Point the collection tools at the copy of the biology screening file inside this repository.
+
+    The tools were written to read the screening decisions of the biology questions from the research
+    workspace, outside the repository. The design of the biology run holds the same file
+    (archive/manifests/study-repl-v1/llama-bio/screening.csv) and records its SHA-256, which the tools
+    compare when they rebuild the plan. A file that exists at the original place is left alone.
+    """
+    for path in (str(ROOT), str(ROOT / "tools")):
+        if path not in sys.path:
+            sys.path.insert(0, path)
+    import make_llama_pilot_notebook
+    import make_replication_notebook
+    if not make_llama_pilot_notebook.SCREENING.exists():
+        copy = ROOT / "archive" / "manifests" / "study-repl-v1" / "llama-bio" / "screening.csv"
+        make_llama_pilot_notebook.SCREENING = copy
+        make_replication_notebook.SCREENING = copy
+
+
 def recompute(run_id, records=None):
     """The summary of one run, recomputed. `records` is the folder that holds the run folders."""
     for path in (str(ROOT), str(ROOT / "tools")):
         if path not in sys.path:
             sys.path.insert(0, path)
+    if RUNS[run_id]["how"] == "collect":
+        use_repository_copies()
     study = Path(records) if records else ROOT / "archive" / "study"
     how = RUNS[run_id]["how"]
     if how == "tool":
