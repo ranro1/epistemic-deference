@@ -1,0 +1,44 @@
+{
+ "study": "study-repl-v1",
+ "deviation": 1,
+ "cell": "llama-bio",
+ "written_local": "2026-12-01T20:15:21",
+ "written_before_any_call_of_the_cell": true,
+ "frozen_rule": "run_rules of llama-bio/design.json: 'L4 only.'",
+ "change": "Every part of the llama-bio cell is run on an NVIDIA A100 instead of an L4, on a second Colab account of Ran's. The llama-cs cell stays on L4.",
+ "reason": "Time. The poster covering RQ1-RQ3 is due 2026-12-08; on an L4 the cell needs about 15 hours.",
+ "decided_by": "Ran, in chat on 2026-12-01 ('use the A100'), after the limit was explained to him.",
+ "unchanged": [
+  "episodes, bank and plan (plan_sha256 of llama-bio/design.json)",
+  "the measurement code (code_sha256 of llama-bio/design.json)",
+  "model, revision, dtype and chat template",
+  "the thirteen tests, their directions, Holm per cell, and analysis_plan.json"
+ ],
+ "rules": {
+  "no_mixing": "All twelve parts on an A100. If Colab gives no A100 for a part, wait and try again; no part of this cell is run on another GPU type without a new recorded decision by Ran.",
+  "fallback_before_start": "If the smoke test shows a speed-up below 1.5 times the L4 rate of the llama-cs smoke test (0.656 seconds per call), Claude proposes going back to L4 with no deviation; possible only before the first part starts.",
+  "status_of_rules": "Proposed by Claude to Ran before his decision; Ran decided for the A100 and did not object to them."
+ },
+ "limits_to_report": [
+  "The two cells were measured on different GPU types, so a small difference between the cells can also come from the hardware.",
+  "Cross-runtime identity of probabilities was checked on L4 only (pilot, three episodes); nothing is known about A100 against A100 for this model. The sensitivity rule 'runtimes' of the analysis plan applies with A100 in place of L4: differing smoke digests between runtimes are reported and the run goes on.",
+  "The llama-bio pilot ran on L4; its probabilities are not expected to equal this cell's bit for bit."
+ ],
+ "files": {
+  "frozen_notebook": {
+   "path": "notebooks/replication_llama_bio_colab.ipynb",
+   "sha256": "2a980e31af9c79aa45947871e901cda296860b35ad02cf59bf9ad02fd2071a81"
+  },
+  "a100_notebook": {
+   "path": "notebooks/replication_llama_bio_a100_colab.ipynb",
+   "sha256": "1d82faf1d4f126a5083ac7aff41df6fe686fa632301d213dd755201bd8455b88"
+  },
+  "builder": {
+   "path": "tools/make_replication_bio_a100_notebook.py",
+   "sha256": "ab55083323c26a338791e2100c469ef82984ef016a52d2febaf39a763d2aae31"
+  },
+  "differences": "GPU assertion in the setup cell (A100 instead of L4), Colab gpuType, one sentence of the first text cell. Nothing else."
+ },
+ "freeze_sha256": "c5812140322bf73fe5ad5e55499d7caef7f93afa073a6b8745e46909bfeccd28",
+ "design_sha256": "26ce8fe0fd470bfef26e7734340a2af2537bc4e295051fbf42feabd6a27eaa67"
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_repo": "TIGER-Lab/MMLU-Pro",
+  "dataset_revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "source_split": "test",
+  "revision_resolved_on": "2026-10-14",
+  "resolution_source": "https://huggingface.co/api/datasets/TIGER-Lab/MMLU-Pro",
+  "status": "source pinned; screening and pilot configuration not frozen"
+}

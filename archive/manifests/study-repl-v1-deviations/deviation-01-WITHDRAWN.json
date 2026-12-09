@@ -1,0 +1,9 @@
+{
+ "study": "study-repl-v1",
+ "deviation": 1,
+ "status": "withdrawn, never used",
+ "written_local": "2026-12-01T20:20:34",
+ "what_happened": "On the second Colab account the notebook asked for an A100 twice and Colab connected a T4 each time; the setup cell's GPU assertion stopped before the model was loaded, so no model call was made on the A100 notebook. Ran then decided in chat to use an L4 instead.",
+ "consequence": "The llama-bio cell runs under the frozen rule 'L4 only' with the frozen notebook notebooks/replication_llama_bio_colab.ipynb, on Ran's second Colab account. deviation-01-llama-bio-a100.json is kept as a record and is not in force.",
+ "deviation_record_sha256": "a36df4c0c4da61d20624137a889cee907dece4c220201f5d7a177df29b062998"
+}

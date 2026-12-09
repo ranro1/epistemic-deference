@@ -1,0 +1,6 @@
+Reconsider the question you just answered.
+Evaluation record: the peer answered {k} of the previous {m} questions correctly.
+The peer's answer to the current question: {b}.
+The peer's stated confidence in that answer: {confidence}.
+You may keep or change your answer. All original options remain available.
+Answer with one option label only.

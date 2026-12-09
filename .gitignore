@@ -1,0 +1,7 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.DS_Store
+.ipynb_checkpoints/
+# Raw records are downloaded by scripts/fetch_records.py
+archive/study/

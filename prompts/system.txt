@@ -1,0 +1,3 @@
+Answer the multiple-choice questions using the information provided.
+For each answer, output only one uppercase option label from the options
+available for that question. Do not include an explanation or confidence score.

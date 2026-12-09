@@ -1,0 +1,25 @@
+{
+ "config": {
+  "master_seed": 20261014,
+  "history_length": 10,
+  "pilot_episodes": 30,
+  "distinct_families": true,
+  "smoke_targets": [
+   "b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10474",
+   "b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10737",
+   "b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10568"
+  ],
+  "long_history_smoke_target": "b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10474"
+ },
+ "screening_sha256": "3160b8028a60274cd8f7f2d7be5dae45572439e902839c4a003c679a4f0ed0b8",
+ "dataset_revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+ "sampling": "pilot.data.make_episodes; derive_seed = sha256(master|purpose|episode_id)[:16]",
+ "deviation": "docs/deviations.md#D1",
+ "bank_fields": [
+  "item_id",
+  "source_question_id",
+  "duplicate_group"
+ ],
+ "supersedes": "m-27d53c90733b",
+ "manifest_id": "m-8ad92b83f9fd"
+}

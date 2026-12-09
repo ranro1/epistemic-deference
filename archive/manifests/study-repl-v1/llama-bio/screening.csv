@@ -1,0 +1,718 @@
+item_id,source_question_id,source_name,draft_decision,reason_code,draft_code,requires_calculation,borderline,reason,second_pass,duplicate_group,n_options,gold_label,read_in
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2804,2804,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Mitosis location; apical meristem in shoot tip.,,dg-2804,8,B,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2805,2805,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Light reactions supply ATP and NADPH to Calvin cycle.,,dg-2805,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2806,2806,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Monohybrid cross; heterozygous brown parents give silver offspring.,,dg-2806,9,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2807,2807,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,C and D (spliced mRNA) match gold I in length; A also arguable.,,dg-2807,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2808,2808,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,History of evolutionary thought; fixity of species.,,dg-2808,10,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2809,2809,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Apoptosis is not cell division.,,dg-2809,4,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2810,2810,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Nature of scientific theory; evolution.,,dg-2810,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2811,2811,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Water as principal inorganic compound in organisms.,,dg-2811,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2812,2812,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Homologous structures and evolutionary relatedness.,,dg-2812,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2813,2813,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Lipid properties; phospholipid head is hydrophilic.,,dg-2813,4,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2814,2814,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Innate versus adaptive immunity.,,dg-2814,4,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2815,2815,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Endergonic reactions absorb energy.,,dg-2815,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2816,2816,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Carriers keep recessive lethal allele; F (recurrent mutation) and H partly defensible.,,dg-2816,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2817,2817,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Codominance in ABO blood group.,,dg-2817,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2818,2818,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Frameshift mutation from insertion or deletion.,,dg-2818,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2819,2819,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cell motility components; clathrin is for endocytosis.,,dg-2819,4,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2820,2820,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,ZP3 and acrosomal reaction; experimental reasoning.,,dg-2820,4,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2821,2821,ori_mmlu-college_biology,include,in_scope,in_scope,0,1,Gold I doubtful: transformed cells are often anchorage-independent; C arguable.,,dg-2821,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2823,2823,stemez-Biology,include,in_scope,in_scope,0,0,Genetic drift and population size.,,dg-2823,10,J,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2824,2824,stemez-Biology,include,in_scope,ambiguous_key,0,1,E is a true definition; gold F rests on discredited recapitulation theory.,,dg-2824,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2825,2825,stemez-Genetics,include,in_scope,in_scope,0,1,Sickle-cell allele frequency; J partly defensible; pair with 2881.,,dg-2825,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2826,2826,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Mutation pressure; generations computed with logarithm formula.,,dg-2826,10,J,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2827,2827,stemez-Genetics,include,in_scope,in_scope,0,1,"Radiation-induced chromosome breaks; A, G, H partly true, D is textbook answer.",,dg-2827,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2828,2828,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg incidence computed from allele frequencies.,,dg-2828,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2829,2829,stemez-Genetics,include,in_scope,in_scope,0,0,Enhancers are DNA sequences binding transcription factors.,,dg-2829,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2830,2830,stemez-Genetics,include,in_scope,in_scope,0,0,F factor transfer in bacterial conjugation.,,dg-2830,10,B,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2831,2831,stemez-Biology,include,in_scope,in_scope,0,0,Earthworm copulation and reproduction.,,dg-2831,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2832,2832,stemez-Biology,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg allele frequencies and genotype counts.,,dg-2832,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2833,2833,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Transcription and translation; 'GIT' typo, B and C identical; sequence decoding, not arithmetic.","calculation suspected (Ran's rule, 2026-12-01): sense strand, mRNA and polypeptide derived from a DNA sequence",dg-2833,9,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2834,2834,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,"X-linked cross; probability 1/4 from Punnett square, simple.",,dg-2834,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2835,2835,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Recombination frequency from phage plaque counts.,,dg-2835,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2836,2836,stemez-Biology,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg genotype counts for MN blood group.,,dg-2836,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2838,2838,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Lethal yellow allele; stem embeds the solved cross diagram, layout garbled.","calculation suspected (Ran's rule, 2026-12-01): cross with ratios worked in the stem (lethal yellow allele)",dg-2838,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2839,2839,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Map distance from testcross recombinant counts.,,dg-2839,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2840,2840,stemez-Genetics,include,in_scope,ambiguous_key,0,1,Stem says XXY but means XYY; gold H outdated aggression claim; I defensible.,,dg-2840,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2841,2841,stemez-Biology,include,in_scope,in_scope,0,0,Bone functions: mineral storage and blood cell production.,,dg-2841,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2842,2842,stemez-Biology,include,in_scope,ambiguous_key,0,0,D and H also list eukaryote-only components; pair with 2843.,,dg-2842,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2843,2843,stemez-Biology,include,in_scope,ambiguous_key,0,1,"H (lysosomes, peroxisomes, vacuoles) also defensible; pair with 2842.",,dg-2842,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2844,2844,stemez-Biology,include,in_scope,in_scope,0,1,Units in cell biology; duplicated stem sentence; A partly plausible.,,dg-2844,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2845,2845,stemez-Biology,include,in_scope,in_scope,0,0,CHON abundance and covalent bonding.,,dg-2845,10,B,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2846,2846,stemez-Biology,include,in_scope,in_scope,0,0,Maternal (extrachromosomal) inheritance.,,dg-2846,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2847,2847,stemez-Biology,include,in_scope,in_scope,0,0,"Ethology: appetitive, consummatory, quiescence phases.",,dg-2847,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2848,2848,stemez-Biology,include,in_scope,ambiguous_key,0,1,F versus G: number of connective tissue groups is textbook-specific.,,dg-2848,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2849,2849,stemez-Biology,include,in_scope,in_scope,0,0,Functions of courtship behaviour.,,dg-2849,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2850,2850,stemez-Biology,include,in_scope,in_scope,0,1,Protozoan classification; C (no common ancestor) also arguable.,,dg-2850,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2851,2851,stemez-Biology,include,in_scope,in_scope,0,0,Cryptorchidism; spermatogenesis needs lower temperature.,,dg-2851,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2852,2852,stemez-Biology,include,in_scope,in_scope,0,0,Nuclear envelope structure and pores.,,dg-2852,10,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2853,2853,stemez-Biology,include,in_scope,in_scope,0,0,Plant epidermis as protective tissue.,,dg-2853,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2854,2854,stemez-Biology,include,in_scope,in_scope,0,1,Combustion versus respiration; J is a true statement but less responsive.,,dg-2854,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2855,2855,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Appendix lymphatic tissue versus vestigiality.,,dg-2855,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2856,2856,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Divergent evolution definition.,,dg-2856,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2857,2857,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"D (Interphase) contains S phase, so also correct alongside gold I.",,dg-2857,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2858,2858,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Cryptic coloration; F (protective coloration) is a broader correct term.,,dg-2858,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2859,2859,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,G (sympatric speciation) also fits; polyploidy is its mechanism.,,dg-2859,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2860,2860,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,1,"ABO inheritance; zero probability follows from concept, no arithmetic.","calculation suspected (Ran's rule, 2026-12-01): probability of a blood type from a cross; numeric options",dg-2860,10,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2861,2861,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"Gold F describes fermentation, not glycolysis; B arguable.",,dg-2861,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2862,2862,ori_mmlu-high_school_biology,include,in_scope,incorrect_key,0,0,J (Taiga) is correct; gold H (deciduous forests) is wrong.,,dg-2862,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2863,2863,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Calvin cycle products.,,dg-2863,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2864,2864,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Coevolution definition.,,dg-2864,10,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2865,2865,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,IP3 as second messenger releasing calcium.,,dg-2865,9,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2866,2866,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Domains of life; phylogenetic inference from shared transcription factors.,,dg-2866,10,C,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2867,2867,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cortical reaction blocking polyspermy.,,dg-2867,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2868,2868,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Fundamental versus realized niche.,,dg-2868,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2869,2869,ori_mmlu-college_biology,exclude,requires_calculation,in_scope,0,0,Complementary antiparallel DNA sequence.,"calculation suspected (Ran's rule, 2026-12-01): complementary antiparallel DNA sequence derived",dg-2869,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2870,2870,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cytochalasin B and actin microfilaments.,,dg-2870,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2871,2871,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,B and I are true too: N-glycosylation starts in ER before Golgi.,,dg-2871,10,J,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2872,2872,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Polytene chromosomes from endoreplication.,,dg-2872,9,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2873,2873,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Fixed action pattern properties.,,dg-2873,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2874,2874,stemez-Biology,include,in_scope,in_scope,0,0,"In situ, in vitro, in vivo definitions.",,dg-2874,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2875,2875,stemez-Biology,include,in_scope,in_scope,0,0,Guttation and root pressure.,,dg-2875,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2876,2876,stemez-Biology,include,in_scope,in_scope,0,0,Anesthetics block nerve impulse transmission.,,dg-2876,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2877,2877,stemez-Biology,include,in_scope,in_scope,0,0,Liver functions.,,dg-2877,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2878,2878,stemez-Biology,include,in_scope,in_scope,0,0,Microorganisms as genetic model organisms.,,dg-2878,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2879,2879,stemez-Biology,exclude,requires_calculation,missing_context,1,0,Starting clover energy is not given; ten percent rule needs multiplication.,,dg-2879,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2880,2880,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg; conditional mating probability computed.,,dg-2880,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2881,2881,stemez-Biology,include,in_scope,in_scope,0,0,Sickle-cell allele frequency factors; pair with 2825.,,dg-2825,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2882,2882,stemez-Biology,include,in_scope,in_scope,0,0,Structural versus functional proteins.,,dg-2882,10,G,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2883,2883,stemez-Genetics,include,in_scope,in_scope,0,0,Start and stop codons.,,dg-2883,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2884,2884,stemez-Genetics,include,in_scope,in_scope,0,0,Transgressive segregation definition.,,dg-2884,9,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2885,2885,stemez-Biology,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg ABO genotype counts.,,dg-2885,10,H,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2886,2886,stemez-Genetics,include,in_scope,in_scope,0,0,Abortive transduction gives minute colonies.,,dg-2886,10,B,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2887,2887,stemez-Biology,include,in_scope,in_scope,0,0,Operon gene types.,,dg-2887,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2888,2888,stemez-Biology,include,in_scope,in_scope,0,0,"Selaginella advanced features: heterospory, vessels, suspensor.",,dg-2888,10,J,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2889,2889,stemez-Genetics,include,in_scope,in_scope,0,0,"Dominance inferred from cross; genotypes assigned, no arithmetic.",,dg-2889,10,F,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2890,2890,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Trihybrid cross; product rule gives 1/16.,,dg-2890,10,E,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2891,2891,stemez-Biology,include,in_scope,in_scope,0,0,Muscle fatigue causes.,,dg-2891,10,I,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2892,2892,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Incomplete dominance testcross; simple Punnett square gives 1:1.,,dg-2892,10,A,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2893,2893,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Polygene number estimated from variances by formula.,,dg-2893,10,J,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2894,2894,stemez-Genetics,include,in_scope,ambiguous_key,0,1,A and B describe the same result; flattened data table.,,dg-2894,9,B,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2895,2895,stemez-Genetics,include,in_scope,in_scope,0,0,ABO inheritance; identify impossible child genotype.,,dg-2895,10,D,batch-01
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2896,2896,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Realized heritability; compute response over selection differential (2.6/4.8).,,dg-2896,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2897,2897,stemez-Genetics,include,in_scope,ambiguous_key,0,1,"Key E is a dated single-textbook claim; epilepsy genetically heterogeneous; C, D, E unverifiable.",,dg-2897,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2898,2898,stemez-Biology,include,in_scope,in_scope,0,0,Mollusc feeding mechanisms across classes.,,dg-2898,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2899,2899,stemez-Biology,include,in_scope,in_scope,0,0,ADH control of water excretion in the kidney.,,dg-2899,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2900,2900,stemez-Biology,include,in_scope,in_scope,0,0,Renal regulation of hydrogen ion concentration.,,dg-2900,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2901,2901,stemez-Biology,include,in_scope,in_scope,0,0,Major forces of evolution.,,dg-2901,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2902,2902,stemez-Biology,include,in_scope,in_scope,0,1,"Algae classification; key H follows dated five-kingdom scheme, E defensible in modern texts.",,dg-2902,10,H,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2903,2903,stemez-Biology,include,in_scope,in_scope,0,1,First tetrapods; F (amphibians) is broader but also true of key H.,,dg-2903,10,H,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2904,2904,stemez-Biology,include,in_scope,ambiguous_key,0,0,"A and D both describe a chlorotic, stunted, weak plant.",,dg-2904,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2905,2905,stemez-Biology,include,in_scope,in_scope,0,1,"Bryophyte land adaptations; F partly true (cuticle, stomata in mosses).",,dg-2905,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2906,2906,stemez-Biology,include,in_scope,in_scope,0,0,Consequences of mRNA not being degraded.,,dg-2906,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2907,2907,stemez-Biology,include,in_scope,ambiguous_key,0,1,A is true and responsive; key E is a longer list including it.,,dg-2907,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2908,2908,stemez-Biology,include,in_scope,in_scope,0,0,"Why mosses stay short: rhizoids, no vascular or supporting tissue.",,dg-2908,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2909,2909,stemez-Biology,include,in_scope,in_scope,0,0,Unidirectional synaptic transmission.,,dg-2909,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2910,2910,stemez-Biology,include,in_scope,in_scope,0,0,Radioactive isotope labelling to trace metabolic pathways.,,dg-2910,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2911,2911,stemez-Biology,include,in_scope,in_scope,0,0,Sign stimuli and motivation in animal behaviour.,,dg-2911,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2912,2912,stemez-Biology,include,in_scope,in_scope,0,0,"Primate taxonomy: Anthropoidea, Hominoidea, Hominidae.",,dg-2912,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2913,2913,stemez-Biology,include,in_scope,in_scope,0,0,Turgor pressure limiting water influx in aquatic plant cells.,,dg-2913,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2914,2914,stemez-Biology,include,in_scope,in_scope,0,0,DNAase does not affect RNA viruses; pair with 2975.,,dg-2914,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2915,2915,stemez-Biology,include,in_scope,in_scope,0,0,High-altitude hypoxia and oxygen partial pressure.,,dg-2915,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2916,2916,ori_mmlu-high_school_biology,include,in_scope,incorrect_key,0,1,"Key C false: phospholipids are amphipathic, not water soluble; no option clearly correct.",,dg-2813,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2917,2917,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Morphogenesis; operons are prokaryotic.,,dg-2917,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2918,2918,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Natural selection of pre-existing drug-resistant HIV.,,dg-2918,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2919,2919,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,mRNA degradation rate and translational output.,,dg-2919,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2920,2920,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Phagocytic vesicle fuses with lysosome.,,dg-2920,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2921,2921,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Pre-Darwinian views on Earth's age and fixity of species.,,dg-2921,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2922,2922,ori_mmlu-high_school_biology,exclude,malformed_text,malformed_text,0,0,"Passage truncated: no question stem, mate-preference information missing.",,dg-2922,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2923,2923,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Digestive enzyme secretion; gall bladder stores bile.,,dg-2923,4,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2924,2924,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Genomic equivalence of somatic cells.,,dg-2924,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2925,2925,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Biogeographic evidence for descent with modification.,,dg-2925,4,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2926,2926,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Stomatal gas exchange: water loss exceeds CO2 uptake.,,dg-2926,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2927,2927,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Arteries carry blood away from the heart.,,dg-2927,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2928,2928,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Enzyme properties of trypsin; narrow pH range.,,dg-2928,4,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2929,2929,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Nitrogen in amino acids versus carbohydrates.,,dg-2929,4,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2930,2930,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Interspecific interactions; succession is not one.,,dg-2930,4,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2931,2931,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Amnion and amniotic fluid.,,dg-2931,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2932,2932,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Carbon cycle; photosynthesis removes atmospheric carbon.,,dg-2932,4,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2933,2933,ori_mmlu-college_biology,include,in_scope,incorrect_key,0,1,F is correct (von Baer); key D is Haeckel's discredited recapitulation.,,dg-2933,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2934,2934,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Order of tissues in a woody stem.,,dg-2934,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2935,2935,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,A (pyrimidine dimer) and G (thymine dimers) are both correct.,,dg-2935,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2936,2936,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Linkage disequilibrium; random mating does not promote it.,,dg-2936,4,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2937,2937,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,D and J: tracheids also die to become functional; G often too.,,dg-2937,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2938,2938,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,H near-paraphrase of key B (non-ionizing groups participate).,,dg-2938,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2939,2939,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Chloroplast membrane order.,,dg-2939,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2940,2940,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Salt glands and osmoregulation in marine birds.,,dg-2940,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2941,2941,stemez-Biology,include,in_scope,in_scope,0,0,Meristematic tissue and plant growth.,,dg-2941,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2942,2942,stemez-Biology,include,in_scope,in_scope,0,0,Contractile vacuole function.,,dg-2942,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2943,2943,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Three-point testcross: map distances and coincidence; distractor gene orders garbled.,,dg-2943,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2944,2944,stemez-Biology,include,in_scope,in_scope,0,0,Mechanisms ensuring cross-pollination.,,dg-2944,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2945,2945,stemez-Biology,include,in_scope,in_scope,0,0,Functions of human skin.,,dg-2945,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2946,2946,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,Standard dihybrid F2 9:3:3:1 recalled; calculation close call.,"calculation suspected (Ran's rule, 2026-12-01): dihybrid cross, F2 phenotypic ratio",dg-2946,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2947,2947,stemez-Biology,include,in_scope,in_scope,0,0,Shivering and thermoregulation.,,dg-2947,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2948,2948,stemez-Biology,include,in_scope,in_scope,0,0,Differential reproduction and its causes.,,dg-2948,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2949,2949,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure probability (3/8 x 5/7); beetle genetics is only framing.,,dg-2949,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2950,2950,stemez-Biology,include,in_scope,in_scope,0,0,Fork ferns versus true ferns; Psilotum gametophyte vascular tissue.,,dg-2950,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2951,2951,stemez-Genetics,include,in_scope,in_scope,0,1,"Antibiotic resistance spread; C and F partly correct, key J combines both.",,dg-2951,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2952,2952,stemez-Genetics,include,in_scope,in_scope,0,0,"Origin of bacterial drug resistance: mutation, plasmids, selection.",,dg-2952,10,H,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2953,2953,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Transcription and translation; needs codon table recall, multi-step but no arithmetic.","calculation suspected (Ran's rule, 2026-12-01): mRNA, anticodons and amino acids derived from a DNA sequence",dg-2953,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2954,2954,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Polygene count from 1/250 extremes; H defensible if polygene means gene pair.,,dg-2954,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2955,2955,stemez-Biology,include,in_scope,in_scope,0,1,Uranium-lead rock dating; geology-leaning topic taught in evolution units.,,dg-2955,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2956,2956,stemez-Biology,include,in_scope,in_scope,0,0,Cyclic versus noncyclic photophosphorylation.,,dg-2956,9,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2957,2957,stemez-Genetics,include,in_scope,in_scope,0,0,X-linked hemophilia genotypes deduced from a described family.,,dg-2957,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2958,2958,stemez-Biology,include,in_scope,ambiguous_key,0,0,C and G are the same answer with different spelling.,,dg-2958,10,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2959,2959,stemez-Biology,include,in_scope,in_scope,0,0,Parathyroid glands and calcium-phosphate balance.,,dg-2959,10,H,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2960,2960,stemez-Biology,include,in_scope,in_scope,0,0,Bacterial conjugation as a source of variation.,,dg-2960,6,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2961,2961,stemez-Biology,include,in_scope,in_scope,0,0,Specialization of vertebrate teeth.,,dg-2961,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2962,2962,stemez-Biology,include,in_scope,in_scope,0,0,Kangaroo rat metabolic water and kidney adaptation.,,dg-2962,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2963,2963,stemez-Biology,include,in_scope,in_scope,0,0,Importance of fungi to humans.,,dg-2963,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2964,2964,stemez-Biology,include,in_scope,in_scope,0,0,Control of glomerular filtration rate.,,dg-2964,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2965,2965,stemez-Biology,include,in_scope,in_scope,0,1,"Bacterial growth conditions; G and I partly valid (water activity, salinity).",,dg-2965,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2966,2966,stemez-Biology,include,in_scope,in_scope,0,0,Plasma solutes and blood pressure.,,dg-2966,10,H,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2967,2967,stemez-Biology,include,in_scope,in_scope,0,0,Cycads produce motile sperm.,,dg-2967,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2968,2968,stemez-Biology,include,in_scope,in_scope,0,0,Psychrophilic bacteria spoil refrigerated milk.,,dg-2968,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2969,2969,stemez-Biology,include,in_scope,in_scope,0,0,Viruses as a cause of cancer.,,dg-2969,8,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2970,2970,stemez-Biology,include,in_scope,in_scope,0,0,Translocation in plants and its theories.,,dg-2970,10,G,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2971,2971,stemez-Biology,include,in_scope,in_scope,0,0,Properties of water essential to life.,,dg-2971,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2972,2972,stemez-Biology,include,in_scope,in_scope,0,1,Units used in cell biology; first sentence duplicated but readable.,,dg-2844,10,A,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2973,2973,stemez-Biology,include,in_scope,in_scope,0,0,Bird flocks as a simple animal society.,,dg-2973,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2974,2974,stemez-Biology,include,in_scope,in_scope,0,1,"Stomach self-protection; C partly true (bicarbonate secretion), key E more complete.",,dg-2974,10,E,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2975,2975,stemez-Biology,include,in_scope,in_scope,0,0,DNAase does not affect RNA viruses; pair with 2914.,,dg-2914,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2976,2976,stemez-Biology,include,in_scope,in_scope,0,0,Results of fertilization.,,dg-2976,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2977,2977,stemez-Biology,include,in_scope,in_scope,0,0,Neurilemma sheath in nerve regeneration.,,dg-2977,10,B,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2978,2978,stemez-Biology,include,in_scope,ambiguous_key,0,1,G also defensible; key D's claim about cofactors acting alone is textbook-specific.,,dg-2978,10,D,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2979,2979,stemez-Biology,include,in_scope,in_scope,0,0,Methods of determining basal metabolic rate.,,dg-2979,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2980,2980,stemez-Biology,include,in_scope,in_scope,0,0,Roles of glucose in cell metabolism.,,dg-2980,10,F,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2981,2981,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,"Pure chemistry: element versus compound, no biological concept.",,dg-2981,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2982,2982,stemez-Biology,include,in_scope,in_scope,0,0,Endotherms versus ectotherms.,,dg-2982,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2983,2983,stemez-Biology,include,in_scope,in_scope,0,1,Courtship behaviour evolution; key I is near-tautological but no better option.,,dg-2983,10,I,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2984,2984,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Directional selection.,,dg-2984,10,J,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2985,2985,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"B (skin, an organ with epithelium) is also not connective tissue, like key C.",,dg-2985,9,C,batch-02
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2986,2986,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,Heterozygosity versus homozygosity; trivial subtraction from 100%.,"calculation suspected (Ran's rule, 2026-12-01): homozygosity from 46% heterozygosity (subtraction)",dg-2986,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2987,2987,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Why observed mutation frequency appears low.,,dg-2987,4,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2988,2988,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Water availability as the factor separating forest and grassland biomes.,,dg-2988,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2989,2989,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Chemiosmosis: proton gradient drives ATP synthase.,,dg-2989,10,J,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2990,2990,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Disruptive selection; suspect added D (divergent) and G (balanced) are near-synonyms.,,dg-2990,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2991,2991,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Acrosome and cortical reactions; block to polyspermy.,,dg-2991,10,F,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2992,2992,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Natural selection acts directly on the individual's phenotype.,,dg-2992,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2993,2993,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Osmosis: potato tissue in pure water.,,dg-2993,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2994,2994,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Biome with fastest nutrient leaching and cycling.,,dg-2994,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2995,2995,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Hyperventilation lowers blood CO2 and hydrogen ion concentration.,,dg-2995,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2996,2996,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Gray crescent and blastomere fate in amphibian development.,,dg-2996,10,F,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2997,2997,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Protein-coding fraction of the human genome; recalled number.,,dg-2997,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2998,2998,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Urea cycle ornithine compared with oxaloacetate regeneration.,,dg-2998,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:2999,2999,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,I and J say the same thing (ATP synthesis); F also occurs.,,dg-2999,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3000,3000,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,"Gold I defensible, but added J is the textbook definition of competitive inhibition.",,dg-3000,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3001,3001,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cohesion-tension theory of xylem water ascent.,,dg-3001,8,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3002,3002,stemez-Biology,include,in_scope,in_scope,0,0,Functions of sound communication in animals.,,dg-3002,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3003,3003,stemez-Biology,exclude,requires_calculation,in_scope,0,1,"Chromosome and chromatid counts in gametogenesis; trivial doubling of haploid number, close call.","calculation suspected (Ran's rule, 2026-12-01): chromosome and chromatid counts from a haploid number",dg-3003,10,J,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3004,3004,stemez-Biology,include,in_scope,in_scope,0,1,Nuclear equivalence during cleavage; suspect added J (differential activation) is partly defensible.,,dg-3004,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3005,3005,stemez-Biology,include,in_scope,in_scope,0,0,Order of tissue preparation steps for light microscopy.,,dg-3005,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3006,3006,stemez-Biology,include,in_scope,in_scope,0,0,Planarian muscle layers and body shape change.,,dg-3006,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3007,3007,stemez-Biology,include,in_scope,in_scope,0,0,Radial versus bilateral symmetry; secondarily radial echinoderms.,,dg-3007,9,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3008,3008,stemez-Genetics,include,in_scope,in_scope,0,1,"Pseudoalleles, cis-trans effect; dated terminology, A (same cistron) arguably also describes it.",,dg-3008,10,J,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3009,3009,stemez-Genetics,include,in_scope,in_scope,0,0,Advantages of colchicine-induced chromosome doubling in plant breeding.,,dg-3009,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3010,3010,stemez-Genetics,include,in_scope,in_scope,0,0,"V, D, J recombination in antibody heavy chains.",,dg-3010,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3011,3011,stemez-Genetics,include,in_scope,in_scope,0,1,"Trisomy 21; suspect H (duplication of 21) reads as near-synonym, B minority cause.",,dg-3011,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3012,3012,stemez-Genetics,include,in_scope,in_scope,0,0,Penetrance versus expressivity definitions.,,dg-3012,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3013,3013,stemez-Biology,include,in_scope,in_scope,0,0,Characteristics of living things.,,dg-3013,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3014,3014,stemez-Genetics,include,in_scope,in_scope,0,1,"Eye colour, principal gene plus modifiers; rests on older textbook model versus polygenic view.",,dg-3014,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3015,3015,stemez-Biology,exclude,requires_calculation,in_scope,1,0,Allele frequencies computed from MN genotype counts.,,dg-3015,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3016,3016,stemez-Genetics,include,in_scope,in_scope,0,0,Structure of a retroviral virion.,,dg-3016,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3017,3017,stemez-Biology,include,in_scope,in_scope,0,0,Passive ventricular filling during diastole; cardiac cycle.,,dg-3017,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3018,3018,stemez-Biology,include,in_scope,ambiguous_key,0,0,"C gold; added J (embryo secretes a hormone, hCG) is also true.",,dg-3018,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3019,3019,stemez-Biology,include,in_scope,in_scope,0,0,Algae autotrophic versus fungi heterotrophic nutrition.,,dg-3019,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3020,3020,stemez-Genetics,exclude,out_of_scope,out_of_scope,0,1,Pure probability of drawing a card; no biological concept.,,dg-3020,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3021,3021,stemez-Biology,include,in_scope,in_scope,0,0,Testing a population for genetic equilibrium.,,dg-3021,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3022,3022,stemez-Biology,include,in_scope,in_scope,0,0,Arthropod traits behind evolutionary success.,,dg-3022,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3023,3023,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg heterozygote frequency from recessive phenotype frequency.,,dg-3023,10,F,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3024,3024,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Polygenic inheritance; number of gene pairs worked out from nine classes or 256 total.,,dg-3024,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3025,3025,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Genotype counts per locus via n(n+1)/2, then multiplied across loci.",,dg-3025,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3026,3026,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"X-linked recessive hemophilia; daughter probability by reasoning, no real arithmetic, close call.","calculation suspected (Ran's rule, 2026-12-01): probability from an X-linked cross; numeric options",dg-3026,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3027,3027,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Mutation rate from fitness and incidence, mutation-selection balance formula.",,dg-3027,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3028,3028,stemez-Genetics,include,in_scope,in_scope,0,0,Genetic variation in responses to chemicals and drugs.,,dg-3028,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3029,3029,stemez-Biology,include,in_scope,in_scope,0,0,Gymnosperm versus angiosperm meanings; conifer characteristics.,,dg-3029,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3030,3030,stemez-Biology,include,in_scope,in_scope,0,0,Bacterial survival without cell wall; peptidoglycan versus cellulose.,,dg-3030,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3031,3031,stemez-Biology,include,in_scope,ambiguous_key,0,0,I gold; added C and D also correctly describe brain hormone activating thoracic gland.,,dg-3031,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3032,3032,stemez-Biology,include,in_scope,in_scope,0,0,Net filtration pressure in glomerular filtration.,,dg-3032,8,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3033,3033,stemez-Biology,include,in_scope,ambiguous_key,0,1,"H gold; added G (diffusion-limited transport) is also a true, responsive reason.",,dg-2908,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3034,3034,stemez-Biology,include,in_scope,in_scope,0,0,Psychrophilic bacteria spoil refrigerated milk.,,dg-2968,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3035,3035,stemez-Biology,include,in_scope,ambiguous_key,0,1,Gold F is one textbook's contested claim; C (endogenous clock) is the mainstream answer.,,dg-3035,10,F,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3036,3036,stemez-Biology,include,in_scope,in_scope,0,0,"Bird flock as elementary society, a motion group.",,dg-2973,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3037,3037,stemez-Biology,include,in_scope,in_scope,0,0,"Phases of a behavioural act: appetitive, consummatory, quiescence.",,dg-2847,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3038,3038,stemez-Biology,include,in_scope,in_scope,0,1,"Heat-stable staphylococcal enterotoxin; added A (handler's skin sores) is compatible, less complete.",,dg-3038,8,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3039,3039,stemez-Biology,include,in_scope,in_scope,0,0,Conditioning used to test a dog's hearing range.,,dg-3039,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3040,3040,stemez-Biology,include,in_scope,in_scope,0,0,Problems with classifying protozoans as one phylum.,,dg-2850,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3041,3041,stemez-Biology,include,in_scope,in_scope,0,0,Difficulties in classifying higher plant tissues.,,dg-3041,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3042,3042,stemez-Biology,include,in_scope,in_scope,0,0,Vegetation formations as a basis for climate mapping.,,dg-3042,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3043,3043,stemez-Biology,include,in_scope,in_scope,0,0,Nuclear envelope structure and pores.,,dg-2852,10,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3044,3044,stemez-Biology,include,in_scope,in_scope,0,0,Eggshell removal by gulls reduces nest predation.,,dg-3044,9,I,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3045,3045,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Hormone functions; insulin promotes glycogen storage.,,dg-3045,5,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3046,3046,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Barr body and X inactivation mosaicism in females.,,dg-3046,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3047,3047,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Environment altering expression of a trait (hydrangea colour).,,dg-3047,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3048,3048,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,"DNA to mRNA codon to tRNA anticodon, with strand polarity.","calculation suspected (Ran's rule, 2026-12-01): anticodon derived from a DNA sequence",dg-3048,10,F,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3049,3049,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Allele shuffling as main source of human variation.,,dg-3049,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3050,3050,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"D gold; added H (homeotherm) is equally defensible, I (eurytherm) arguable.",,dg-3050,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3051,3051,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Net primary productivity as energy available to heterotrophs.,,dg-3051,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3052,3052,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Polygenic traits definition.,,dg-3052,10,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3053,3053,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Prezygotic barriers to interspecific breeding.,,dg-3053,4,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3054,3054,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,D gold; B (lysosomes) also listed as animal-only in standard textbooks.,,dg-3054,4,D,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3055,3055,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,H gold; added E (diversifying selection) is a synonym of disruptive selection.,,dg-3055,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3056,3056,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Monohybrid cross; recalled 3:1 ratio implies heterozygous parents.,,dg-3056,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3057,3057,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Hardy-Weinberg conditions; no computation.,,dg-3057,4,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3058,3058,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,J gold; added G (pathogen resistance) and E (growth factors) are also documented benefits.,,dg-3058,10,J,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3059,3059,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Plant embryogenesis; shoot apical meristem forms in the embryo.,,dg-3059,4,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3060,3060,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Earliest cell component: plasma membrane.,,dg-3060,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3061,3061,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Environmental factors affecting transpiration rate.,,dg-3061,4,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3062,3062,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Symplastic sucrose pathway from mesophyll into phloem.,,dg-3062,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3063,3063,stemez-Biology,include,in_scope,in_scope,0,0,Stability of the climax community in succession.,,dg-3063,10,E,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3064,3064,stemez-Biology,include,in_scope,in_scope,0,0,Bacteria in dairy fermentation and ruminant digestion.,,dg-3064,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3065,3065,stemez-Biology,include,in_scope,in_scope,0,1,Maturation versus learning; suspect added C (innate flight) overlaps gold H.,,dg-3065,10,H,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3066,3066,stemez-Biology,include,in_scope,in_scope,0,0,Oxygen's role in cellular respiration.,,dg-3066,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3067,3067,stemez-Biology,include,in_scope,ambiguous_key,0,0,"C gold; added H (vaccinia, safer relative) is true and arguably better.",,dg-3067,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3068,3068,stemez-Biology,include,in_scope,in_scope,0,0,Stomatal responses to environmental factors.,,dg-3068,10,B,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3069,3069,stemez-Genetics,include,in_scope,in_scope,0,0,Hazards of molecular cloning (recombinant DNA).,,dg-3069,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3070,3070,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Allele frequency change under migration, formula applied.",,dg-3070,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3071,3071,stemez-Biology,include,in_scope,in_scope,0,0,Consequences of interspecific competition; competitive exclusion.,,dg-3071,10,G,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3072,3072,stemez-Genetics,include,in_scope,in_scope,0,1,"Transplant genetics in inbred mice; options do not answer 'how', only C sensible.",,dg-3072,10,C,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3073,3073,stemez-Biology,include,in_scope,in_scope,0,0,"Parasympathetic stimulation effects on gut, iris and heart.",,dg-3073,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3074,3074,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Mutation pressure: change in q and equilibrium q computed by formula.,,dg-3074,10,A,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3075,3075,stemez-Biology,include,in_scope,in_scope,0,0,Stem reptiles as ancestors of mammals and other groups.,,dg-3075,10,J,batch-03
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3076,3076,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Codon substitutions; needs codon-table comparison and counting for five pairs; calculation close call.,,dg-3076,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3077,3077,stemez-Biology,include,in_scope,in_scope,0,0,Seed development from the ovule (botany).,,dg-3077,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3078,3078,stemez-Biology,include,in_scope,in_scope,0,0,Fern versus moss size; roots and vascular tissue.,,dg-3078,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3079,3079,stemez-Genetics,include,in_scope,ambiguous_key,0,1,"Gold H most complete, but J (easier lab maintenance) is also true.",,dg-3079,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3080,3080,stemez-Genetics,include,in_scope,incorrect_key,0,1,"Lac partial diploids; (c) o^c z+ gives constitutive, so F not A; possible typo.",,dg-3080,10,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3081,3081,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure probability of dice rolls; no biological concept; product rule 1/6 x 1/6.,,dg-3081,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3082,3082,stemez-Biology,include,in_scope,in_scope,0,0,Hormonal control of crustacean molting.,,dg-3082,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3083,3083,stemez-Genetics,include,in_scope,in_scope,0,0,Pleiotropic mouse mutations affecting behaviour and morphology.,,dg-3083,9,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3084,3084,stemez-Genetics,exclude,requires_calculation,missing_context,1,1,Migration rate m; gold 3.6% needs unstated generation count (10); formula calculation.,,dg-3084,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3085,3085,stemez-Genetics,exclude,requires_calculation,malformed_options,1,1,"Garbled genotype notation in C, D, I; D phenotypes also match; simple cross ratio.",,dg-3085,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3086,3086,stemez-Biology,include,in_scope,in_scope,0,0,Isotonic versus isometric muscle contraction.,,dg-3086,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3087,3087,stemez-Biology,include,in_scope,in_scope,0,0,Gene pool versus genotype definitions.,,dg-3087,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3088,3088,stemez-Biology,include,in_scope,in_scope,0,0,Speciation by geographic isolation.,,dg-3088,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3089,3089,stemez-Biology,include,in_scope,in_scope,0,0,Range and center of origin definitions (biogeography).,,dg-3089,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3090,3090,stemez-Biology,include,in_scope,in_scope,0,0,Why mosses stay small; no true vascular tissue.,,dg-2908,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3091,3091,stemez-Biology,include,in_scope,in_scope,0,0,Congenital syphilis transmission; pair with 3144.,,dg-3091,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3092,3092,stemez-Biology,include,in_scope,ambiguous_key,0,1,Gold J; I (visual landmarks) is also a true migration cue.,,dg-3092,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3094,3094,stemez-Biology,include,in_scope,in_scope,0,0,Biome maps; vegetation types grade into each other.,,dg-3094,6,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3095,3095,stemez-Biology,include,in_scope,in_scope,0,0,Kinesis versus taxis (animal behaviour).,,dg-3095,9,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3096,3096,stemez-Biology,include,in_scope,in_scope,0,0,Human sex determination by X and Y chromosomes.,,dg-3096,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3097,3097,stemez-Biology,include,in_scope,in_scope,0,0,Swallowing; epiglottis closes the glottis.,,dg-3097,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3098,3098,stemez-Biology,include,in_scope,in_scope,0,0,Effects of absent stomach HCl on digestion; pair with 3099.,,dg-3098,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3099,3099,stemez-Biology,include,in_scope,in_scope,0,0,Effects of absent stomach HCl on digestion; pair with 3098.,,dg-3098,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3100,3100,stemez-Biology,include,in_scope,in_scope,0,0,Difficulties in classifying higher plant tissues.,,dg-3041,6,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3101,3101,stemez-Biology,include,in_scope,ambiguous_key,0,1,Gold H fullest abiotic list; A and D list true factors too.,,dg-3101,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3102,3102,stemez-Biology,include,in_scope,in_scope,0,0,Vegetation formations as a basis for climate mapping.,,dg-3042,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3103,3103,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,H and C (human and squid eyes) are both classic convergent evolution examples.,,dg-3103,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3104,3104,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,DDT resistance by selection on pre-existing variation.,,dg-3104,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3105,3105,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Frequency-dependent selection and sex ratio.,,dg-3105,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3106,3106,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"A gold; B (same chromosome, unlinked) and I also describe far-apart genes.",,dg-3106,10,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3108,3108,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Lamarckian misconception; acquired traits are not inherited.,,dg-3108,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3109,3109,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"D, E and H state the same correct distinction.",,dg-3109,10,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3110,3110,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Gel electrophoresis; DNA moves toward the positive pole.,,dg-3110,4,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3111,3111,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,Lake pH and acid rain; no arithmetic needed.,"calculation suspected (Ran's rule, 2026-12-01): pH values; two options turn on the logarithmic scale (100 times, 10^4)",dg-3111,4,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3112,3112,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Thigmotropism in climbing vines.,,dg-3112,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3113,3113,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,"Water lily leaf adaptations; stomata on top, little xylem.",,dg-3113,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3114,3114,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Evidence for the endosymbiotic theory.,,dg-3114,4,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3115,3115,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,Gold E; C (recent common ancestor) is also a correct statement.,,dg-3115,8,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3116,3116,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Positive feedback; oxytocin and suckling.,,dg-3116,4,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3117,3117,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Directional selection on weight; C defensible by regression toward the mean.,,dg-3117,7,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3118,3118,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Mosquito control by lowering carrying capacity.,,dg-3118,9,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3119,3119,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,"Gold C assumes apoplast route; J and F (root hair, epidermis) defensible.",,dg-3119,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3120,3120,ori_mmlu-college_biology,exclude,requires_calculation,in_scope,1,1,Cross DDWw x ddww; ratio needs working through a simple Punnett square.,,dg-3120,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3121,3121,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cyanobacteria are prokaryotes without nuclei.,,dg-3121,8,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3122,3122,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,H gold; C (gene flow lowers speciation likelihood) is also true.,,dg-3122,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3123,3123,stemez-Biology,include,in_scope,in_scope,0,0,Amoeboid locomotion by pseudopodia.,,dg-3123,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3124,3124,stemez-Biology,include,in_scope,in_scope,0,1,"Transpiration factors; H and B list partly valid factors (sunlight, species, wind).",,dg-3124,10,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3125,3125,stemez-Genetics,include,in_scope,in_scope,0,0,Reverse transcriptase in molecular biology.,,dg-3125,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3126,3126,stemez-Biology,include,in_scope,in_scope,0,0,"Adrenaline effects on gut, iris and heart.",,dg-3126,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3127,3127,stemez-Genetics,include,in_scope,in_scope,0,0,Chromosome instability and cancer susceptibility.,,dg-3127,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3128,3128,stemez-Genetics,include,in_scope,in_scope,0,0,Twin studies separate heredity and environment.,,dg-3128,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3129,3129,stemez-Biology,include,in_scope,in_scope,0,0,Teleology in explaining deep desert roots.,,dg-3129,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3130,3130,stemez-Genetics,include,in_scope,in_scope,0,0,Hardy-Weinberg equilibrium not expected in real populations.,,dg-3130,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3131,3131,stemez-Biology,include,in_scope,ambiguous_key,0,0,E gold; C and H also list only genuine Paleozoic events.,,dg-3131,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3132,3132,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure descriptive statistics on softball radii; variance and SD computation.,,dg-3132,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3133,3133,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Trihybrid cross probability; product rule gives 9/64.,,dg-3133,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3134,3134,stemez-Biology,include,in_scope,in_scope,0,0,Earthworm segmental ganglia.,,dg-3134,8,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3135,3135,stemez-Biology,include,in_scope,in_scope,0,0,Lamarck; acquired characteristics are not inherited.,,dg-3135,10,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3136,3136,stemez-Biology,include,in_scope,in_scope,0,0,Thymus functions; lymphocytes and thymosin.,,dg-3136,10,H,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3137,3137,stemez-Genetics,include,in_scope,in_scope,0,0,Evolutionary forces that alter the gene pool.,,dg-3137,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3138,3138,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg allele frequencies from recessive phenotype frequency.,,dg-3138,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3139,3139,stemez-Genetics,include,in_scope,in_scope,0,0,Genic and environmental sex determination in dioecious organisms.,,dg-3139,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3140,3140,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Mutation-selection balance for a dominant trait; formula calculation.,,dg-3140,10,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3141,3141,stemez-Biology,include,in_scope,in_scope,0,1,"Cardiac muscle comparison; gold says many nuclei per cell, inaccurate but best option.",,dg-3141,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3142,3142,stemez-Biology,include,in_scope,in_scope,0,0,Graft rejection by immune response.,,dg-3142,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3143,3143,stemez-Biology,include,in_scope,in_scope,0,0,Asexual reproduction in bryophytes and lower vascular plants.,,dg-3143,9,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3144,3144,stemez-Biology,include,in_scope,in_scope,0,0,Congenital syphilis transmission; pair with 3091.,,dg-3091,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3145,3145,stemez-Biology,include,in_scope,in_scope,0,0,Units of cellular measurement; opening sentence duplicated but readable.,,dg-2844,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3146,3146,stemez-Biology,include,in_scope,in_scope,0,0,Pathogen success depends on transmission.,,dg-3146,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3147,3147,stemez-Biology,include,in_scope,in_scope,0,0,Resetting the biological clock in fiddler crabs.,,dg-3147,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3148,3148,stemez-Biology,include,in_scope,in_scope,0,0,Dorsal (sensory) versus ventral (motor) spinal roots.,,dg-3148,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3149,3149,stemez-Biology,include,in_scope,in_scope,0,0,Whale thermoregulation and blubber; pair with 3150.,,dg-3149,7,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3150,3150,stemez-Biology,include,in_scope,in_scope,0,0,Whale thermoregulation and blubber; pair with 3149.,,dg-3149,6,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3151,3151,stemez-Biology,include,in_scope,in_scope,0,0,Ways to measure basal metabolic rate; pair with 3152.,,dg-2979,9,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3152,3152,stemez-Biology,include,in_scope,in_scope,0,0,Ways to measure basal metabolic rate; pair with 3151.,,dg-2979,10,C,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3153,3153,stemez-Biology,include,in_scope,in_scope,0,1,Salmonella typhi is the pathogen; A (pathogenic strains of both) arguably defensible.,,dg-3153,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3154,3154,stemez-Biology,include,in_scope,in_scope,0,0,Autoradiography with labelled amino acids.,,dg-3154,10,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3155,3155,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"G gold; B, D and I are also frameshift mutations.",,dg-3155,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3156,3156,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Pleiotropy; phenotype as a compromise.,,dg-3156,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3157,3157,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Surface-to-volume ratio and cell size.,,dg-3157,10,F,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3158,3158,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Regulation of breathing; CO2 and pH dominate over O2.,,dg-3158,4,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3159,3159,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Batesian mimicry.,,dg-3159,10,J,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3160,3160,ori_mmlu-high_school_biology,include,in_scope,incorrect_key,0,0,Egg yolk (G) is not a membrane; yolk sac (E) is correct.,,dg-3160,10,G,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3161,3161,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,A gold; F (excess receptor binding) is a true consequence.,,dg-3161,10,A,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3162,3162,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,ATP synthase similarity supports endosymbiosis.,,dg-3162,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3163,3163,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"B gold; J defensible, plant and fungal plasma membranes have proton-pumping ATPases.",,dg-3163,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3164,3164,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Reverse transcription needs a primer and reverse transcriptase.,,dg-3164,10,D,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3165,3165,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,"B gold; D (small venous decrease, large arterial increase) is equally defensible.",,dg-3165,10,B,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3166,3166,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Distribution of mitochondria and chloroplasts across kingdoms.,,dg-3166,10,I,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3167,3167,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Crossing over produces recombinants of linked genes.,,dg-3167,10,E,batch-04
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3168,3168,stemez-Biology,include,in_scope,in_scope,0,0,Factors affecting daily caloric requirement.,,dg-3168,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3169,3169,stemez-Biology,include,in_scope,in_scope,0,0,"Biogeography: disjunct magnolia distribution, unglaciated refugia.",,dg-3169,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3170,3170,stemez-Biology,include,in_scope,in_scope,0,0,"Comparative respiration: earthworm, frog, fish, human.",,dg-3170,9,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3171,3171,stemez-Genetics,include,in_scope,in_scope,0,0,T-cell receptor diversity and graft rejection.,,dg-3171,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3172,3172,stemez-Biology,include,in_scope,in_scope,0,0,Starch digestion pathway from mouth to intestinal cells.,,dg-3172,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3173,3173,stemez-Genetics,include,in_scope,in_scope,0,1,"End-replication problem, retroviruses; I (terminal repeats, LTRs) arguably also defensible beside J.",,dg-3173,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3174,3174,stemez-Genetics,include,in_scope,in_scope,0,0,Antibody diversity theories under clonal selection.,,dg-3174,10,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3175,3175,stemez-Biology,include,in_scope,in_scope,0,0,Reptilian water conservation and uric acid excretion.,,dg-3175,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3176,3176,stemez-Biology,include,in_scope,in_scope,0,0,Feedback regulation of plasma and extracellular fluid volume.,,dg-3176,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3177,3177,stemez-Biology,include,in_scope,in_scope,0,0,Capillary exchange of nutrients and wastes.,,dg-3177,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3178,3178,stemez-Biology,include,in_scope,in_scope,0,0,Immunological basis and treatment of allergies.,,dg-3178,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3179,3179,stemez-Biology,exclude,requires_calculation,in_scope,1,1,"Carbon-14 dating: three half-lives times 5568; simple multiplication, physics-leaning scope.",,dg-3179,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3180,3180,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Binomial probability of three daughters and one son in four children.,,dg-3180,10,E,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3181,3181,stemez-Genetics,include,in_scope,in_scope,0,0,Reverse transcriptase use in recombinant DNA work.,,dg-3181,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3182,3182,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,MN allele frequencies from genotype counts; distractors B and J identical.,,dg-3182,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3183,3183,stemez-Genetics,include,in_scope,in_scope,0,0,Definition and mutational origin of multiple alleles.,,dg-3183,10,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3184,3184,stemez-Biology,include,in_scope,in_scope,0,0,"Altitude hypoxia, erythropoietin and red cell production.",,dg-3184,10,E,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3185,3185,stemez-Biology,include,in_scope,in_scope,0,0,Sea star stomach eversion when feeding on clams.,,dg-3185,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3186,3186,stemez-Biology,include,in_scope,in_scope,0,0,Bird wing shape and flight type.,,dg-3186,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3187,3187,stemez-Biology,include,in_scope,in_scope,0,0,Algal thallus versus differentiated plant body.,,dg-3187,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3188,3188,stemez-Biology,include,in_scope,in_scope,0,0,Penetrance versus expressivity.,,dg-3188,10,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3189,3189,stemez-Biology,include,in_scope,ambiguous_key,0,1,A (temperature cues) also true; gold J is most complete.,,dg-3092,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3190,3190,stemez-Biology,include,in_scope,in_scope,0,1,Primate taxonomy; key follows dated Hominidae classification; pair with 3258.,,dg-2912,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3191,3191,stemez-Biology,include,in_scope,ambiguous_key,0,1,Gold C (moon's pull) disputed; B (endogenous rhythm entrained to tides) defensible.,,dg-3035,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3192,3192,stemez-Biology,include,in_scope,ambiguous_key,0,1,"B (capsule, cell wall) also true virulence factors; gold D most complete.",,dg-3192,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3193,3193,stemez-Biology,include,in_scope,in_scope,0,1,"Cholinesterase inhibition; B (unconsciousness) is also a real effect, J best.",,dg-3193,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3194,3194,stemez-Biology,include,in_scope,in_scope,0,0,Swallowing: epiglottis closes the glottis.,,dg-3097,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3195,3195,stemez-Biology,include,in_scope,in_scope,0,1,"Functions of courtship; I (reproductive synchronization) partly true, A best.",,dg-2849,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3196,3196,stemez-Biology,include,in_scope,in_scope,0,0,Embryonic organizer and induction.,,dg-3196,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3197,3197,stemez-Biology,include,in_scope,in_scope,0,0,Roles of glucose in cell metabolism.,,dg-2980,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3198,3198,stemez-Biology,include,in_scope,in_scope,0,0,Homeotherms versus poikilotherms.,,dg-2982,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3199,3199,ori_mmlu-high_school_biology,include,in_scope,incorrect_key,0,0,"Gold D (ozone) is abiotic; C is biotic, F also biotic.",,dg-3199,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3200,3200,ori_mmlu-high_school_biology,include,in_scope,incorrect_key,0,0,Gold B (taiga) wrong; C (tundra) is the permafrost biome.,,dg-3200,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3201,3201,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Sources of heritable genetic variation.,,dg-3201,4,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3202,3202,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"E (Lamarckian inheritance) and F also not Darwinian, beside gold J.",,dg-3202,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3203,3203,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,1,"Carrier cross for recessive disease; one-step 1/4, judged trivial arithmetic.","calculation suspected (Ran's rule, 2026-12-01): carrier cross, probability 1/4; numeric options",dg-3203,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3204,3204,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"H and J also correct statements about oxidative phosphorylation, beside gold B.",,dg-3204,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3205,3205,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Factors affecting enzyme activity.,,dg-3205,4,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3206,3206,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,X inactivation and Barr bodies.,,dg-3206,4,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3207,3207,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Eukaryotic pre-mRNA processing.,,dg-3207,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3208,3208,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,F (transcription timing and levels) says the same as gold B.,,dg-3208,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3209,3209,ori_mmlu-high_school_biology,exclude,malformed_options,malformed_options,0,1,Option A has the question stem pasted in; gold C still correct.,,dg-3209,4,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3210,3210,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Viruses and cell theory.,,dg-3210,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3212,3212,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,H (arises independently of environment) also true beside gold C.,,dg-3212,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3213,3213,ori_mmlu-college_biology,include,in_scope,in_scope,0,1,Protein targeting signals; B (mitochondrion) arguably also needs two signals.,,dg-3213,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3214,3214,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Components of connective tissue.,,dg-3214,4,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3215,3215,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Experimental design for ant-plant mutualism.,,dg-3215,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3216,3216,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Plant tropisms: thigmotropism.,,dg-3216,9,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3217,3217,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Hardy-Weinberg assumptions.,,dg-3217,4,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3218,3218,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Enzyme saturation at maximal rate.,,dg-3218,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3219,3219,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,G (copious dilute nectar) and H (deep tubes) defensible beside gold B.,,dg-3219,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3220,3220,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Keystone species and community diversity.,,dg-3220,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3221,3221,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Darwin's conditions for natural selection.,,dg-3221,4,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3222,3222,stemez-Biology,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg heterozygote frequency from recessive phenotype frequency.,,dg-3023,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3223,3223,stemez-Biology,include,in_scope,in_scope,0,0,"Stomatal opening, gas exchange and water loss.",,dg-3223,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3224,3224,stemez-Biology,include,in_scope,in_scope,0,0,Mutualism definition and examples.,,dg-3224,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3225,3225,stemez-Biology,include,in_scope,in_scope,0,1,"Molecular turnover in cells; E and B are source-text facts, H best.",,dg-3225,10,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3226,3226,stemez-Biology,include,in_scope,in_scope,0,0,"Shared social behaviour of chimpanzees, gorillas and humans.",,dg-3226,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3227,3227,stemez-Biology,include,in_scope,in_scope,0,0,Reasons for Mendel's experimental success.,,dg-3227,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3228,3228,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Mutation-selection equilibrium: q equals square root of u over s.,,dg-3228,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3229,3229,stemez-Biology,include,in_scope,in_scope,0,0,Active transport versus simple diffusion of minerals.,,dg-3229,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3230,3230,stemez-Biology,include,in_scope,in_scope,0,0,Advantages of multicellularity.,,dg-3230,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3231,3231,stemez-Genetics,include,in_scope,in_scope,0,0,Photoreactivation repair of UV damage in bacteria.,,dg-3231,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3232,3232,stemez-Biology,include,in_scope,in_scope,0,0,Human and ape common ancestry; Dryopithecus.,,dg-3232,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3233,3233,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"X-linked cross; parental genotypes deduced from progeny counts, no number computed.","calculation suspected (Ran's rule, 2026-12-01): parental genotypes deduced from progeny counts",dg-3233,10,F,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3234,3234,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure normal-distribution statistics; key E also doubtful (14.5 cutoff gives about 8%).,,dg-3234,10,E,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3235,3235,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure descriptive statistics on plant heights; data values run together.,,dg-3235,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3236,3236,stemez-Biology,include,in_scope,in_scope,0,0,Rose ovule versus moss capsule spores.,,dg-3236,10,F,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3237,3237,stemez-Biology,include,in_scope,in_scope,0,0,Tuna versus dolphin tail orientation and swimming.,,dg-3237,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3238,3238,stemez-Biology,include,in_scope,in_scope,0,0,"Gene pool, balanced polymorphism, genetic load definitions.",,dg-3238,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3239,3239,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Chi-square fit to 9:6:1 epistasis ratio.,,dg-3239,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3240,3240,stemez-Biology,include,in_scope,in_scope,0,0,Muscle tonus definition.,,dg-3240,10,F,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3241,3241,stemez-Genetics,include,in_scope,in_scope,0,1,Maternal inheritance in Mirabilis; data table flattened into text but parseable.,,dg-3241,10,H,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3242,3242,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,ABO phenotype counts from allele frequencies (Hardy-Weinberg).,,dg-2885,10,G,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3243,3243,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,"Hardy-Weinberg allele frequencies; stem asks phenotype frequencies, which match C.",,dg-3243,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3244,3244,stemez-Genetics,include,in_scope,in_scope,0,0,Y chromosome sex determination in mammals.,,dg-3244,10,B,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3245,3245,stemez-Biology,include,in_scope,in_scope,0,0,Bacterial pili versus flagella.,,dg-3245,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3246,3246,stemez-Biology,include,in_scope,in_scope,0,0,Cell wall basis of Gram staining.,,dg-3246,10,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3247,3247,stemez-Biology,include,in_scope,ambiguous_key,0,1,I (stove released ripening hormone) equivalent to gold D (ethylene).,,dg-3247,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3248,3248,stemez-Biology,include,in_scope,in_scope,0,0,Plant versus animal cell differences.,,dg-3248,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3249,3249,stemez-Biology,include,in_scope,in_scope,0,0,Bacterial growth as population increase.,,dg-3249,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3250,3250,stemez-Biology,include,in_scope,ambiguous_key,0,1,D (muscular system) also true; gold J names flexible joints.,,dg-3250,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3251,3251,stemez-Biology,include,in_scope,in_scope,0,0,Renal threshold and renal clearance.,,dg-3251,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3252,3252,stemez-Biology,include,in_scope,in_scope,0,0,Origin of mammals in the Triassic.,,dg-3252,10,F,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3253,3253,stemez-Biology,include,in_scope,ambiguous_key,0,1,Dated textbook premise; gold I is not evidence; A and F arguable.,,dg-3253,10,I,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3254,3254,stemez-Biology,include,in_scope,in_scope,0,0,Plant life-cycle evolution trends.,,dg-3254,9,A,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3255,3255,stemez-Biology,include,in_scope,ambiguous_key,0,1,B and F defensible refinements of gold D; A also commonly taught.,,dg-3255,10,D,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3256,3256,stemez-Biology,include,in_scope,in_scope,0,0,Thyroxine and amphibian metamorphosis.,,dg-3256,10,C,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3257,3257,stemez-Biology,include,in_scope,ambiguous_key,0,1,A (striations) is a standard criterion; gold J lists functions.,,dg-3257,10,J,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3258,3258,stemez-Biology,include,in_scope,in_scope,0,1,Primate taxonomy; dated Hominidae classification; pair with 3190.,,dg-2912,10,E,batch-05
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3259,3259,stemez-Biology,include,in_scope,in_scope,0,0,"Biochemistry: why C, H, O, N dominate living matter",,dg-2845,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3260,3260,stemez-Biology,include,in_scope,in_scope,0,0,Reproduction: consequences of fertilization,,dg-2976,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3261,3261,stemez-Biology,include,in_scope,in_scope,0,0,Experimental reasoning: ruling out bacterial contamination in bioluminescence,,dg-3261,6,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3262,3262,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: density-dependent population controls; pair with 3315,,dg-3262,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3263,3263,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,Pure chemistry: element versus compound; key I is correct,,dg-2981,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3264,3264,stemez-Biology,include,in_scope,in_scope,0,0,Reproduction: hermaphroditism versus parthenogenesis,,dg-3264,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3265,3265,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,Gold D operator; added F enhancer also fits 'assists transcription',,dg-3265,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3266,3266,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Genetics: crossing-over and gene mapping,,dg-3266,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3267,3267,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,1,0,"Hardy-Weinberg carrier frequency: q from q2, then 2pq",,dg-3267,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3268,3268,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,Gold H; added F and J also describe clines,,dg-3268,10,H,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3269,3269,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,Bohr effect: gold B and added I are both true,,dg-3269,9,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3270,3270,ori_mmlu-college_biology,include,in_scope,in_scope,0,1,Xerophyte adaptations; B glossy waxy leaves is arguably also an adaptation,,dg-3270,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3271,3271,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,"Muscle physiology: sarcomere structure, tropomyosin role",,dg-3271,8,H,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3272,3272,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,1,Allopolyploidy: gold J; added I (reproductively isolated) is also true,,dg-3272,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3273,3273,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Marine ecology: nekton example,,dg-3273,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3274,3274,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Botany: double fertilization and endosperm,,dg-3274,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3275,3275,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cell biology: LDL receptor-mediated endocytosis,,dg-3275,4,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3276,3276,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,"Atomic physics, not biology; also ambiguous: F and I both true",,dg-3276,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3277,3277,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: primary succession from bare rock,,dg-3277,10,C,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3278,3278,stemez-Biology,exclude,requires_calculation,in_scope,0,1,Meiosis chromatid counts; simple doubling and halving of 2n = 8,"calculation suspected (Ran's rule, 2026-12-01): chromatid counts from a diploid number",dg-3278,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3279,3279,stemez-Biology,include,in_scope,in_scope,0,0,"Reproduction: copulation, insemination, fertilization definitions",,dg-3279,10,A,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3280,3280,stemez-Biology,include,in_scope,in_scope,0,0,Zoology: mesoglea versus mesoderm,,dg-3280,10,H,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3281,3281,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: niche and competitive exclusion,,dg-3281,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3282,3282,stemez-Genetics,include,in_scope,ambiguous_key,0,1,"No option states two-locus explanation; gold D loose, H also defensible",,dg-3282,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3283,3283,stemez-Genetics,exclude,requires_calculation,in_scope,0,0,Biochemistry: RNA sequence deduced from pancreatic RNase fragments,"calculation suspected (Ran's rule, 2026-12-01): RNA sequence deduced from RNase fragments",dg-3283,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3284,3284,stemez-Genetics,include,in_scope,in_scope,0,0,Immunology: why T-helper cell loss is devastating in HIV,,dg-3284,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3285,3285,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,"Chargaff strand ratios; needs reciprocal 1/0.3, near-trivial arithmetic",,dg-3285,10,C,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3286,3286,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure statistics: normal-distribution z-score area; no biological concept,,dg-3286,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3287,3287,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Parental genotypes inferred from progeny classes, no arithmetic needed; pair with 3289","calculation suspected (Ran's rule, 2026-12-01): parental genotypes deduced from progeny counts (pair of 3289, already excluded)",dg-2946,9,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3288,3288,stemez-Genetics,exclude,requires_calculation,in_scope,0,0,Monohybrid 3:1 recalled (150 of 200) and test cross,"calculation suspected (Ran's rule, 2026-12-01): expected number among 200 offspring from a 3:1 ratio",dg-3288,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3289,3289,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Dihybrid cross ratios via product rule; pair with 3287,,dg-2946,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3290,3290,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Gametogenesis counts; question asks chromosomes, options answer chromatids for b and d","calculation suspected (Ran's rule, 2026-12-01): chromosome and chromatid counts from a haploid number",dg-3003,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3291,3291,stemez-Genetics,include,in_scope,in_scope,0,0,Molecular biology: heat shock response,,dg-3291,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3292,3292,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure statistics: normal probability between 50 and 55,,dg-3292,10,H,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3293,3293,stemez-Genetics,include,in_scope,in_scope,0,0,"Cell biology: colchicine, microtubules and the spindle",,dg-3293,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3294,3294,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure probability: dice totals; no biological concept,,dg-3294,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3295,3295,stemez-Biology,include,in_scope,in_scope,0,0,Botany: why bryophytes depend on water,,dg-3295,9,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3296,3296,stemez-Biology,include,in_scope,in_scope,0,0,Physiology: hormonal changes at parturition,,dg-3296,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3297,3297,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure probability: binomial coin flips; no biological concept,,dg-3297,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3298,3298,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Quantitative genetics: partitioning variance from heritability, multi-step arithmetic",,dg-3298,10,C,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3299,3299,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Polygenic F2 fractions and classes; worked through or recalled 1:4:6:4:1,,dg-3299,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3300,3300,stemez-Biology,include,in_scope,in_scope,0,0,Physiology: prostaglandins in birth control,,dg-3300,10,H,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3301,3301,stemez-Biology,include,in_scope,in_scope,0,1,Autotroph evolution; H (environmental change) partly defensible beside gold J,,dg-3301,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3302,3302,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Chi-square test on sex ratio of affected patients,,dg-3302,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3303,3303,stemez-Biology,include,in_scope,in_scope,0,0,Botany: seed dormancy and germination cues,,dg-3303,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3304,3304,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure statistics: z-score computation; no biological concept,,dg-3304,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3305,3305,stemez-Genetics,include,in_scope,in_scope,0,0,Genetics: sex-chromosome abnormalities and sex determination,,dg-3305,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3306,3306,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg: allele frequency and heterozygote share among melanic moths,,dg-3306,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3307,3307,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Hardy-Weinberg for sex-linked trait: q from males, q2 in females",,dg-3307,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3308,3308,stemez-Biology,include,in_scope,in_scope,0,0,Endocrinology: parathyroid deficiency causes tetany,,dg-3308,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3309,3309,stemez-Biology,include,in_scope,in_scope,0,0,Microbiology: F factor transfer in bacterial conjugation,,dg-2830,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3310,3310,stemez-Biology,include,in_scope,in_scope,0,0,Neurophysiology: why synaptic transmission is unidirectional,,dg-2909,8,A,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3311,3311,stemez-Biology,include,in_scope,in_scope,0,0,Research methods: radioactive isotopes as metabolic tracers,,dg-2910,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3312,3312,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: land biomes from equator to arctic,,dg-3312,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3313,3313,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: sign stimuli and motivation,,dg-2911,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3314,3314,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: resetting the fiddler crab biological clock,,dg-3147,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3315,3315,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: density-dependent population controls; pair with 3262,,dg-3262,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3316,3316,stemez-Biology,include,in_scope,in_scope,0,0,Physiology: nitrogen bubbles and decompression sickness,,dg-3316,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3317,3317,stemez-Biology,include,in_scope,in_scope,0,0,Metabolism: roles of glucose in the cell,,dg-2980,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3318,3318,stemez-Biology,include,in_scope,in_scope,0,0,Protistology: paramecium conjugation needs different mating types,,dg-3318,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3319,3319,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: imprinting,,dg-3319,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3320,3320,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: Skinner box and operant conditioning,,dg-3320,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3321,3321,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: adaptive value of eggshell removal in gulls,,dg-3044,10,C,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3322,3322,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"Gold F oxygen; added E neon, G helium, H argon also not abundant",,dg-3322,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3323,3323,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Lab biology: DNA fragment migration in gel electrophoresis,,dg-3323,8,A,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3324,3324,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Evolution: mule sterility and relative fitness,,dg-3324,10,C,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3325,3325,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,"Evolution: populations, not individuals, evolve",,dg-3325,3,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3326,3326,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Evolution: sources of genetic variation,,dg-3326,4,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3327,3327,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Cell biology: location of the Krebs cycle,,dg-3327,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3328,3328,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Evolution: stabilizing selection on clutch size,,dg-3328,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3329,3329,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"Gold D; added A, C, E, H, I, J also distinguish the cells",,dg-3329,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3330,3330,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Botany: negative gravitropism,,dg-3330,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3331,3331,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"Gold D; added A, E, F, G, H, J equally unlikely in hot desert",,dg-3331,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3332,3332,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Frameshift mutation; B shows shifted spacing but is a substitution,,dg-3332,6,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3333,3333,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Genetics: no inactivated X in male somatic cells,,dg-3333,4,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3334,3334,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Cell biology: differential centrifugation of organelles,,dg-3334,7,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3335,3335,ori_mmlu-college_biology,include,in_scope,in_scope,0,1,Marine zones; added B euphotic partly defensible beside gold D neritic,,dg-3335,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3336,3336,stemez-Biology,include,in_scope,in_scope,0,1,Proprioception; added G mechanoreceptors is a superset of gold D,,dg-3336,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3337,3337,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: hormonal control of cocoon spinning,,dg-3337,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3338,3338,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,Pure chemistry: chemical reaction and rate-limiting step; key J correct,,dg-3338,10,J,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3339,3339,stemez-Biology,include,in_scope,in_scope,0,0,Ecology: host-specific parasites depend on host survival,,dg-3339,10,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3340,3340,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,Pure chemistry: acid means excess hydrogen ions; key B correct,,dg-3340,10,B,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3341,3341,stemez-Biology,include,in_scope,ambiguous_key,0,1,"Girdling: F (phloem cut, roots starve) is more accurate than gold G",,dg-3341,10,G,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3342,3342,stemez-Biology,include,in_scope,in_scope,0,0,"Cell biology: diffusion, osmosis and dialysis definitions",,dg-3342,10,F,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3343,3343,stemez-Biology,include,in_scope,in_scope,0,0,Behaviour: inheritance and learning both shape behaviour,,dg-3343,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3344,3344,stemez-Genetics,exclude,requires_calculation,in_scope,0,0,Molecular biology: complementary DNA strand by base pairing,"calculation suspected (Ran's rule, 2026-12-01): complementary DNA strand derived from a sequence",dg-3344,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3345,3345,stemez-Biology,include,in_scope,in_scope,0,0,"Behaviour: leadership, territory, dominance hierarchy in animal societies",,dg-3345,7,E,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3346,3346,stemez-Genetics,include,in_scope,in_scope,0,0,Population genetics: meaning of Hardy-Weinberg equilibrium,,dg-3346,10,I,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3347,3347,stemez-Biology,include,in_scope,in_scope,0,0,Molecular biology: UUU codes for phenylalanine,,dg-3347,10,D,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3348,3348,stemez-Biology,include,in_scope,ambiguous_key,0,1,Gold A uses dated extinction causes; C gives modern asteroid and volcanism view,,dg-3348,10,A,batch-06
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3349,3349,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Monohybrid cross F1/F2 ratios; standard 3:1 and 1:2:1 recalled, minimal Punnett work","calculation suspected (Ran's rule, 2026-12-01): monohybrid cross, F1 and F2 ratios",dg-3349,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3350,3350,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,Chromatid counts in meiosis stages; trivial doubling/halving arithmetic from 2n=8,"calculation suspected (Ran's rule, 2026-12-01): chromatid counts from a diploid number",dg-3278,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3351,3351,stemez-Genetics,include,in_scope,in_scope,0,0,cdc mutants and the cell cycle regulation model,,dg-3351,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3352,3352,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,"Pure card-probability problem, no biology; product rule computation; key J checks out",,dg-3352,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3353,3353,stemez-Genetics,exclude,requires_calculation,missing_context,1,1,Refers to 'previous problem' mating scheme; solvable as random mating; allele-frequency computation,,dg-3353,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3354,3354,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Polygenic additive body weight; simple additive arithmetic for genotypes and F1 weight,,dg-3354,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3355,3355,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Pentahybrid self-cross probabilities; product rule computation (1/2)^5, (3/4)^5",,dg-3355,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3356,3356,stemez-Genetics,include,in_scope,in_scope,0,0,Interferon mechanism in antiviral defence,,dg-3356,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3357,3357,stemez-Genetics,include,in_scope,in_scope,0,0,Definition of oncogene,,dg-3357,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3358,3358,stemez-Genetics,include,in_scope,in_scope,0,0,RNA virus unaffected by DNAse; pair with 3423,,dg-2914,9,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3359,3359,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Ames-type reversion test; dilution and reversion-frequency computation needed,,dg-3359,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3360,3360,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Albinism Hardy-Weinberg carrier frequency and offspring probability computation,,dg-3360,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3361,3361,stemez-Biology,include,in_scope,in_scope,0,0,"DNA constancy in somatic cells, half in gametes",,dg-3361,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3362,3362,stemez-Biology,include,in_scope,in_scope,0,0,Calcitonin as antagonist of parathyroid hormone,,dg-3362,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3363,3363,stemez-Biology,include,in_scope,in_scope,0,0,Coronary circulation supplies heart muscle,,dg-3363,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3364,3364,stemez-Biology,include,in_scope,in_scope,0,0,Mimosa pudica touch response as impulse transmission in plants,,dg-3364,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3365,3365,stemez-Biology,include,in_scope,in_scope,0,0,Common nutritional requirements of organisms,,dg-3365,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3366,3366,stemez-Biology,include,in_scope,in_scope,0,0,Hydrostatic skeleton definition and examples,,dg-3366,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3367,3367,stemez-Biology,include,in_scope,in_scope,0,1,Arm vs leg blood pressure; suspect J (gravity raises leg pressure) also defensible,,dg-3367,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3368,3368,stemez-Biology,include,in_scope,in_scope,0,0,Asexual reproduction in bryophytes and lower vascular plants,,dg-3143,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3369,3369,stemez-Biology,include,in_scope,in_scope,0,0,Land biomes from equator to Arctic,,dg-3312,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3370,3370,stemez-Biology,include,in_scope,ambiguous_key,0,1,A and B also true reasons besides gold I; pair with 3371,,dg-3094,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3371,3371,stemez-Biology,include,in_scope,in_scope,0,0,Biome boundaries grade into each other; pair with 3370,,dg-3094,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3372,3372,stemez-Biology,include,in_scope,in_scope,0,0,Maternal extrachromosomal (cytoplasmic) inheritance,,dg-2846,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3373,3373,stemez-Biology,include,in_scope,in_scope,0,0,Resolution limits of light versus electron microscopes,,dg-3373,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3374,3374,stemez-Biology,include,in_scope,in_scope,0,0,Heat-stable Staphylococcus aureus enterotoxin food poisoning,,dg-3038,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3375,3375,stemez-Biology,include,in_scope,in_scope,0,1,Dorsal vs ventral root function; A true but partial; pair with 3426,,dg-3148,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3376,3376,stemez-Biology,include,in_scope,in_scope,0,0,Macronucleus removal in Paramecium causes death,,dg-3376,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3377,3377,stemez-Biology,include,in_scope,in_scope,0,0,Hermaphroditism versus parthenogenesis definitions,,dg-3264,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3378,3378,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,"Gold A, but D and G are equally unlikely selection outcomes",,dg-3378,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3379,3379,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Pheromone definition,,dg-3379,9,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3380,3380,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,Haploid number after meiosis; trivial halving of 2n=96,"calculation suspected (Ran's rule, 2026-12-01): haploid number from 2n = 96",dg-3380,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3381,3381,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Osmosis into dialysis bag placed in distilled water,,dg-3209,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3382,3382,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Evolutionary constraint: selection modifies existing structures,,dg-3382,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3383,3383,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Allopatric speciation after geographic separation,,dg-3383,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3384,3384,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,G (individual beak size unchanged) also true alongside gold H,,dg-3384,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3385,3385,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Stabilizing selection on human birth weight,,dg-3385,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3386,3386,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Water as source of photosynthetic oxygen,,dg-3386,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3387,3387,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Hydrolysis reactions versus pyruvate oxidation,,dg-3387,4,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3388,3388,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Reptiles first with lungs adequate without supplementary gas exchange,,dg-3388,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3389,3389,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Protein targeting to thylakoid lumen; recalled membrane count,,dg-3389,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3390,3390,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,B (linker DNA) and D (nucleosome linker) say the same thing,,dg-3390,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3391,3391,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Embryonic cleavage and yolk; animal vs vegetal pole,,dg-3391,4,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3392,3392,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Chemiosmosis: low external pH drives H+ into matrix for ATP synthesis,,dg-3392,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3393,3393,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,D (r-selected species) is also correct for early succession besides gold G,,dg-3393,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3394,3394,stemez-Biology,include,in_scope,in_scope,0,0,Lysosome function in intracellular digestion,,dg-3394,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3395,3395,stemez-Biology,include,in_scope,in_scope,0,0,Breathing versus respiration definitions,,dg-3395,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3396,3396,stemez-Biology,include,in_scope,in_scope,0,0,Regeneration in Planaria,,dg-3396,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3397,3397,stemez-Biology,include,in_scope,in_scope,0,0,"Isolecithal, telolecithal and centrolecithal egg types",,dg-3397,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3398,3398,stemez-Genetics,include,in_scope,in_scope,0,0,"Recombinant DNA production of insulin, interferon, growth hormone",,dg-3398,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3399,3399,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Sex-linked tortoiseshell cat cross; needs a simple Punnett square worked through,,dg-3399,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3400,3400,stemez-Genetics,include,in_scope,in_scope,0,0,Ingram's sickle-cell evidence that genes specify amino acid sequence,,dg-3400,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3401,3401,stemez-Genetics,include,in_scope,ambiguous_key,0,1,G (transitions/transversions) and D also defensible; depends on textbook definition of point mutation,,dg-3401,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3402,3402,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Genotype count from multiple alleles; n(n+1)/2 formula and product,,dg-3402,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3403,3403,stemez-Biology,include,in_scope,ambiguous_key,0,1,H (motor unit recruitment) true and responsive; gold I is a superset,,dg-3403,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3404,3404,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Genotype frequencies after three generations of selfing; multi-step computation,,dg-3404,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3405,3405,stemez-Biology,include,in_scope,in_scope,0,0,No male equivalent of menopause,,dg-3405,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3406,3406,stemez-Biology,include,in_scope,in_scope,0,0,Criteria distinguishing insect orders,,dg-3406,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3407,3407,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,"Pure descriptive statistics (mean, variance, SE) on fly counts; key D checks out",,dg-3407,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3408,3408,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Chi-square goodness of fit to 3:1; answer can also be eyeballed,,dg-3408,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3409,3409,stemez-Genetics,include,in_scope,in_scope,0,0,Y chromosome determines maleness in humans,,dg-3096,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3410,3410,stemez-Genetics,include,in_scope,in_scope,0,0,Genetic basis of schizophrenia,,dg-3410,4,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3411,3411,stemez-Biology,include,in_scope,in_scope,0,1,"Blood flow drivers, slowest in capillaries; G true but partial",,dg-3411,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3412,3412,stemez-Biology,include,in_scope,in_scope,0,0,Osmoregulation in marine vertebrates by salt excretion; question text has duplicated phrase,,dg-3412,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3413,3413,stemez-Biology,include,in_scope,in_scope,0,0,Lateral-line system function in fishes,,dg-3413,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3414,3414,stemez-Biology,include,in_scope,in_scope,0,0,Waste elimination in higher plants,,dg-3414,9,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3415,3415,stemez-Biology,include,in_scope,in_scope,0,0,Accessory pigments explain algal colours,,dg-3415,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3416,3416,stemez-Biology,include,in_scope,in_scope,0,0,Psychrophilic bacteria spoil refrigerated milk,,dg-2968,10,D,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3417,3417,stemez-Biology,include,in_scope,in_scope,0,0,Cues used in animal migration,,dg-3092,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3418,3418,stemez-Biology,include,in_scope,in_scope,0,0,Unidirectional synaptic transmission; vesicles only in axon terminal,,dg-2909,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3419,3419,stemez-Biology,include,in_scope,ambiguous_key,0,1,E and I also list genuine respiratory disorders besides gold H,,dg-3419,9,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3420,3420,stemez-Biology,include,in_scope,ambiguous_key,0,1,H (lining regeneration) true and responsive; gold F is a superset,,dg-2974,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3421,3421,stemez-Biology,include,in_scope,in_scope,0,0,Connective tissue types and supportive role,,dg-2848,10,G,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3422,3422,stemez-Biology,include,in_scope,in_scope,0,0,Oxygen and aerobic ATP production in isolated muscle,,dg-3422,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3423,3423,stemez-Biology,include,in_scope,in_scope,0,0,RNA virus unaffected by DNAase; pair with 3358,,dg-2914,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3424,3424,stemez-Biology,include,in_scope,ambiguous_key,0,1,H (classical conditioning) also defensible besides gold E; Pavlov-style tone discrimination,,dg-3039,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3425,3425,stemez-Biology,include,in_scope,ambiguous_key,0,1,D (antibiotic treatment) and E also valid tests besides gold C,,dg-3261,10,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3426,3426,stemez-Biology,include,in_scope,in_scope,0,0,Dorsal vs ventral root function; pair with 3375,,dg-3148,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3427,3427,stemez-Biology,include,in_scope,in_scope,0,1,"Euglena locomotion, nutrition, fission; B loosely true but less precise than F",,dg-3427,10,F,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3428,3428,stemez-Biology,include,in_scope,in_scope,0,0,Imprinting,,dg-3319,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3429,3429,stemez-Biology,include,in_scope,in_scope,0,0,Stepwise energy release in respiration versus combustion,,dg-2854,10,H,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3430,3430,stemez-Biology,include,in_scope,in_scope,0,1,Radiolabelled amino acids and autoradiography; D (isotope mass spectrometry) arguably defensible,,dg-3154,10,E,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3431,3431,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Electron transport chain energy drives ATP synthesis,,dg-3431,10,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3432,3432,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Repolarization of neuron membrane potential,,dg-3432,10,J,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3433,3433,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Stabilizing selection,,dg-3433,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3434,3434,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Extinction vortex: inbreeding and loss of genetic variation,,dg-3434,9,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3435,3435,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"A (two haploid gametes) is also untrue, alongside gold C",,dg-3435,4,C,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3436,3436,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Fermentation regenerates NAD+,,dg-3436,10,B,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3437,3437,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Natural selection changes population gene frequencies,,dg-2992,10,I,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3438,3438,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Enzymes and equilibrium; removing product shifts reaction,,dg-3438,8,A,batch-07
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3439,3439,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Action potential frequency coding; stem mislabels resting potential as threshold.,,dg-3439,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3440,3440,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,"Polyploid speciation in plants; D, E, F all plants, wheat is a grass.",,dg-2859,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3441,3441,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Spiral cleavage in early embryonic development.,,dg-3441,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3442,3442,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Second messengers versus neurotransmitter acetylcholine.,,dg-3442,4,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3443,3443,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Fungal nutrition and associations; fungi do not photosynthesize.,,dg-3443,4,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3444,3444,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Life history strategy: small litters and high parental investment.,,dg-3444,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3445,3445,ori_mmlu-college_biology,include,in_scope,in_scope,0,1,Intensity coding by firing frequency; D (neuron recruitment) also codes intensity.,,dg-3445,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3446,3446,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Homeotic gene mutations transform segment identity in Drosophila.,,dg-3446,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3447,3447,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Xylem conducting cells: tracheids and vessel elements.,,dg-3447,10,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3448,3448,stemez-Biology,include,in_scope,in_scope,0,0,Accommodation in human versus frog eye.,,dg-3448,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3449,3449,stemez-Biology,include,in_scope,in_scope,0,0,Classical conditioning: can opener sound associated with food.,,dg-3449,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3450,3450,stemez-Biology,include,in_scope,in_scope,0,0,Castration effects on sexual behavior in primates versus lower animals.,,dg-3450,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3451,3451,stemez-Biology,include,in_scope,in_scope,0,0,Evidence for evolution from living organisms.,,dg-3451,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3452,3452,stemez-Biology,include,in_scope,in_scope,0,0,Commensalism definition.,,dg-3452,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3453,3453,stemez-Biology,include,in_scope,in_scope,0,0,Glands producing seminal fluid.,,dg-3453,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3454,3454,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Twin concordance; compute 13/33 concordant among affected pairs.,,dg-3454,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3455,3455,stemez-Biology,include,in_scope,in_scope,0,0,"Definition and types of competition (contest, scramble).",,dg-3455,7,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3456,3456,stemez-Biology,include,in_scope,in_scope,0,0,Energy loss limits trophic levels.,,dg-3456,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3457,3457,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg ABO allele frequencies; square roots from phenotype frequencies.,,dg-3457,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3458,3458,stemez-Genetics,include,in_scope,in_scope,0,0,Restriction enzymes definition.,,dg-3458,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3459,3459,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Chargaff complementarity ratios; only a reciprocal (1/0.2) needed, close call.","calculation suspected (Ran's rule, 2026-12-01): Chargaff ratios; a reciprocal is computed",dg-3459,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3460,3460,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,"Base composition count; multi-step arithmetic (360 nucleotides, 30% cytosine).",,dg-3460,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3461,3461,stemez-Genetics,include,in_scope,in_scope,0,0,Housefly mating response: pheromone and male activity under genetic control.,,dg-3461,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3462,3462,stemez-Biology,include,in_scope,in_scope,0,0,"Citrate binds calcium, preventing blood coagulation.",,dg-3462,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3463,3463,stemez-Genetics,exclude,requires_calculation,in_scope,0,1,"Standard dihybrid F2 9:3:3:1; Punnett square given in stem, recall versus work-out.","calculation suspected (Ran's rule, 2026-12-01): dihybrid Punnett square, phenotypic ratio",dg-3463,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3464,3464,stemez-Genetics,exclude,requires_calculation,out_of_scope,1,1,Pure statistics: normal distribution probability using z-scores; no biology.,,dg-3464,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3465,3465,stemez-Genetics,include,in_scope,in_scope,0,0,Consequences of mRNA not being degraded.,,dg-2906,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3466,3466,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Polygenic additive height; compute heights and F2 1:4:6:4:1 ratio.,,dg-3466,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3467,3467,stemez-Genetics,exclude,requires_calculation,ambiguous_key,1,1,D and H equivalent (H per-sex fractions); sex-linked cross needs Punnett square.,,dg-3467,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3468,3468,stemez-Genetics,exclude,requires_calculation,in_scope,1,0,Hardy-Weinberg genotype frequencies from p = 0.07.,,dg-3468,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3469,3469,stemez-Biology,include,in_scope,in_scope,0,0,Definition of a cell.,,dg-3469,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3470,3470,stemez-Biology,exclude,requires_calculation,in_scope,0,1,"Two-base codons give 4^2 = 16 codons; trivial arithmetic, close call.","calculation suspected (Ran's rule, 2026-12-01): number of two-base codons (4 squared)",dg-3470,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3471,3471,stemez-Biology,include,in_scope,in_scope,0,0,Hormones of puberty.,,dg-3471,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3472,3472,stemez-Biology,include,in_scope,in_scope,0,0,Congenital syphilis transmission from infected mother.,,dg-3091,9,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3473,3473,stemez-Biology,include,in_scope,in_scope,0,0,Properties of water for life; pair with 3513.,,dg-2971,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3474,3474,stemez-Biology,include,in_scope,in_scope,0,1,"Biomes by latitude; D and I are partial correct lists, J most complete.",,dg-3312,10,J,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3475,3475,stemez-Biology,include,in_scope,in_scope,0,0,Kinesis versus taxis; pair with 3517.,,dg-3095,10,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3476,3476,stemez-Biology,include,in_scope,in_scope,0,0,Protection of stomach lining from self-digestion.,,dg-2974,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3477,3477,stemez-Biology,include,in_scope,in_scope,0,0,Effects of absent gastric HCl on digestion.,,dg-3098,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3478,3478,stemez-Biology,include,in_scope,in_scope,0,0,Resolution versus magnification in light and electron microscopes.,,dg-3373,10,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3479,3479,stemez-Biology,include,in_scope,in_scope,0,0,Results of fertilization.,,dg-2976,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3480,3480,stemez-Biology,include,in_scope,in_scope,0,0,Heat-stable Staphylococcus aureus enterotoxin food poisoning.,,dg-3038,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3481,3481,stemez-Biology,include,in_scope,in_scope,0,0,Conditioning used to test dog hearing sensitivity.,,dg-3039,9,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3482,3482,stemez-Biology,include,in_scope,in_scope,0,0,Neurilemma sheath role in nerve regeneration.,,dg-2977,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3483,3483,stemez-Biology,include,in_scope,in_scope,0,0,Whale thermoregulation and blubber insulation.,,dg-3149,8,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3484,3484,stemez-Biology,exclude,out_of_scope,out_of_scope,0,1,Pure chemistry (covalent versus ionic bonds); taught in introductory biology; key B fine.,,dg-3484,10,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3485,3485,stemez-Biology,include,in_scope,ambiguous_key,0,1,"Answer depends on textbook list; A, C, G also name valid factors besides I.",,dg-3101,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3486,3486,stemez-Biology,include,in_scope,in_scope,0,0,Evolution of nuptial balloon courtship in empid flies.,,dg-2983,10,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3487,3487,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,Incomplete dominance from 1:2:1 phenotype ratio.,"calculation suspected (Ran's rule, 2026-12-01): inheritance pattern inferred from offspring counts (17:7:8)",dg-3487,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3488,3488,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,Universal genetic code as evidence of common origin.,,dg-3488,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3489,3489,ori_mmlu-high_school_biology,exclude,requires_calculation,in_scope,0,0,Independent sex determination probability 1/2; no calculation.,"calculation suspected (Ran's rule, 2026-12-01): probability question with numeric options (independent events)",dg-3489,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3490,3490,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,1,Sexual selection and dimorphism; F (intrasexual selection) arguably equally defensible as J.,,dg-3490,10,J,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3491,3491,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,0,A and E both tetrapod forelimbs homologous to bird wing.,,dg-3491,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3492,3492,ori_mmlu-high_school_biology,include,in_scope,ambiguous_key,0,1,F keyed; H (idea of natural selection) also commonly credited to Darwin.,,dg-3492,10,F,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3493,3493,ori_mmlu-high_school_biology,include,in_scope,in_scope,0,0,"Apoptosis is regulated, not random.",,dg-3493,4,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3494,3494,ori_mmlu-college_biology,include,in_scope,in_scope,0,0,Evolution of host response to brood parasites.,,dg-3494,9,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3495,3495,ori_mmlu-college_biology,include,in_scope,ambiguous_key,0,0,D keyed; G (cell fusion) and B (hybrid cell) describe same technique.,,dg-3495,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3496,3496,stemez-Biology,include,in_scope,in_scope,0,1,"Cro-Magnon versus Neanderthal; A, E partly true, D most complete; dated premise.",,dg-3496,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3497,3497,stemez-Biology,include,in_scope,in_scope,0,0,Darwin's contributions: evidence for evolution and natural selection.,,dg-3497,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3498,3498,stemez-Genetics,include,in_scope,in_scope,0,0,Cell cycle phases.,,dg-3498,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3499,3499,stemez-Biology,include,in_scope,in_scope,0,0,"Salt, water retention, blood volume and blood pressure.",,dg-3499,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3500,3500,stemez-Genetics,exclude,requires_calculation,in_scope,1,1,Four monohybrid pea crosses; simple Punnett squares must be worked through.,,dg-3500,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3501,3501,stemez-Biology,include,in_scope,in_scope,0,1,"Uniformitarianism; gold extends geological principle to evolution, but only viable option.",,dg-3501,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3502,3502,stemez-Biology,include,in_scope,in_scope,0,0,Biological species concept: interbreeding and fertile offspring.,,dg-3502,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3503,3503,stemez-Biology,include,in_scope,in_scope,0,0,Metamorphosis versus molting.,,dg-3503,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3504,3504,stemez-Genetics,exclude,requires_calculation,malformed_options,1,1,Genotype notation garbled; H and I differ only there; recombination frequency calculation.,,dg-3504,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3505,3505,stemez-Genetics,include,in_scope,in_scope,0,0,Testing genetic equilibrium across generations.,,dg-3021,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3506,3506,stemez-Genetics,include,in_scope,in_scope,0,0,Transgenic animal definition and impact.,,dg-3506,10,E,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3507,3507,stemez-Genetics,include,in_scope,in_scope,0,0,ABO blood type inheritance in paternity; no calculation.,,dg-3507,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3508,3508,stemez-Biology,include,in_scope,in_scope,0,0,Arteriosclerosis definition and causes.,,dg-3508,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3509,3509,stemez-Biology,include,in_scope,in_scope,0,0,"tRNA conserved, mRNA differs between species.",,dg-3509,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3510,3510,stemez-Biology,include,in_scope,in_scope,0,0,Capillary pressure drop allows fluid reabsorption.,,dg-3510,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3511,3511,stemez-Biology,include,in_scope,in_scope,0,1,Asexual reproduction in bryophytes; E arguably true under older asexual-spore usage.,,dg-3143,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3512,3512,stemez-Biology,include,in_scope,in_scope,0,0,Phloem translocation and its theories.,,dg-2970,10,I,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3513,3513,stemez-Biology,include,in_scope,in_scope,0,0,Properties of water for life; pair with 3473.,,dg-2971,10,A,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3514,3514,stemez-Biology,include,in_scope,in_scope,0,0,Respiratory tract disorders.,,dg-3419,9,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3515,3515,stemez-Biology,include,in_scope,in_scope,0,0,Cholinesterase inhibition by nerve gas.,,dg-3193,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3516,3516,stemez-Biology,include,in_scope,in_scope,0,0,Facultative versus obligate anaerobes.,,dg-3516,9,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3517,3517,stemez-Biology,include,in_scope,in_scope,0,1,Kinesis versus taxis; I partly defensible; pair with 3475.,,dg-3095,9,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3518,3518,stemez-Biology,include,in_scope,in_scope,0,0,Swallowing reflex and epiglottis.,,dg-3097,10,D,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3519,3519,stemez-Biology,include,in_scope,in_scope,0,0,Functions of courtship behavior.,,dg-2849,10,G,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3520,3520,stemez-Biology,include,in_scope,ambiguous_key,0,1,B keyed; E (antibiotic treatment) is also a defensible experimental test.,,dg-3261,5,B,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3521,3521,stemez-Biology,include,in_scope,in_scope,0,1,"Embryonic organizer; gold calls it a chemical, modern usage is tissue region.",,dg-3196,10,H,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3522,3522,stemez-Biology,include,in_scope,in_scope,0,1,Apoenzyme versus cofactor; gold C's last clause dubious and conflicts with E.,,dg-2978,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3523,3523,stemez-Biology,include,in_scope,in_scope,0,0,Paramecium conjugation requires different mating types.,,dg-3318,10,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3524,3524,stemez-Biology,include,in_scope,ambiguous_key,0,1,C and F both state reduced predation; F only slightly less precise.,,dg-3044,9,C,batch-08
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:3525,3525,stemez-Biology,include,in_scope,in_scope,0,0,Characteristics of protozoans.,,dg-3525,10,B,batch-08
