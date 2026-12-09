@@ -1,0 +1,24 @@
+run_id,model,questions,wording_set,record_format,high,low,adoption_difference_points,adoption_difference_points_ci95_low,adoption_difference_points_ci95_high,groups
+confirmation-v4,Qwen2.5-7B-Instruct,computer science,A,count,R10-none,R2-none,4.874214,2.169811,7.735849,106
+confirmation-v4,Qwen2.5-7B-Instruct,computer science,A,percent,P100,P20,14.025157,8.962264,19.308176,106
+confirmation-v4,Qwen2.5-7B-Instruct,computer science,A,words,V-strong,V-poor,30.157233,24.685535,35.849057,106
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,A,count,R10-none,R2-none,16.465346,13.085064,19.939524,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,A,percent,P100,P20,7.444497,3.427230,11.559193,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,A,words,V-strong,V-poor,22.177528,18.473900,26.009837,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,B,count,B-R10,B-R2,18.913822,15.727700,22.294104,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,B,words,B-strong,B-poor,-1.603406,-4.068374,1.002407,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,C,count,C-R10,C-R2,8.428822,5.705817,11.291080,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,C,words,C-high,C-low,-0.750378,-3.353664,1.949948,213
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,A,count,R10-none,R2-none,12.075872,10.000502,14.263731,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,A,percent,P100,P20,5.998623,3.943985,8.179522,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,A,words,V-strong,V-poor,28.115243,25.206439,31.072084,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,B,count,B-R10,B-R2,17.664715,15.289242,20.109691,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,B,words,B-strong,B-poor,-1.116276,-2.553949,0.324337,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,C,count,C-R10,C-R2,7.043159,5.401630,8.776400,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,C,words,C-high,C-low,2.605601,1.285583,4.017447,484
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,A,count,R10-none,R2-none,4.103774,1.603774,6.792453,106
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,A,words,V-strong,V-poor,30.833333,25.235849,36.603774,106
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,B,count,B-R10,B-R2,15.424528,11.462264,19.952830,106
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,B,words,B-strong,B-poor,13.647799,8.867925,18.647799,106
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,C,count,C-R10,C-R2,18.946541,14.811321,23.301887,106
+wp2-qwen-cs-v1,Qwen2.5-7B-Instruct,computer science,C,words,C-high,C-low,28.396226,23.490566,33.396226,106
