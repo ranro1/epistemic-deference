@@ -1,0 +1,31 @@
+Records, tables and figures
+
+Copyright (c) 2026 Ran Roffe and Krishna Bathula
+
+The following material is licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0):
+
+  - the raw records of the runs (the archives listed in data/records_manifest.json)
+  - the sample records in data/sample/
+  - the run summaries in archive/study/ and results/summaries/
+  - the tables in results/tables/ and the figures in results/figures/
+  - the experiment designs in archive/manifests/
+  - the question screening files in archive/data/<revision>/screening/
+
+You may share and adapt this material for any purpose, provided that you give
+appropriate credit, provide a link to the licence, and indicate if changes
+were made.
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:      https://creativecommons.org/licenses/by/4.0/
+
+Suggested credit: Ran Roffe and Krishna Bathula, "Epistemic Deference in
+Language Models: Track Record, Stated Confidence, and the Choice Set", 2026,
+https://github.com/ranro1/epistemic-deference
+
+Material from other sources keeps its own licence:
+
+  - archive/data/<revision>/source/ is a copy of the MMLU-Pro test set
+    (TIGER-Lab/MMLU-Pro on the Hugging Face Hub), released by its authors under
+    the MIT licence. Question text quoted inside the records comes from it.
+  - The code is under the MIT licence (see LICENSE).

@@ -77,7 +77,7 @@ bfloat16 and without quantization. The Llama model is gated: its licence has to 
 page, and the notebook reads a read token from the Colab secret named `HF_TOKEN`.
 
 The MMLU-Pro file used by the study is stored under `archive/data/` with its checksum, next to the
-screening of the computer science questions (`screening/screening.csv`: which questions were kept, which
+screening of the computer science questions (`screening.csv` in its `screening` folder: which questions were kept, which
 were left out and why, and which near-identical questions form one duplicate group).
 
 ## Running a run again

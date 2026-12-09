@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or the records, please cite them as below."
+title: "Epistemic Deference in Language Models: Track Record, Stated Confidence, and the Choice Set"
+type: software
+authors:
+  - family-names: Roffe
+    given-names: Ran
+    affiliation: "Seidenberg School of CSIS, Pace University"
+  - family-names: Bathula
+    given-names: Krishna
+    affiliation: "Seidenberg School of CSIS, Pace University"
+repository-code: "https://github.com/ranro1/epistemic-deference"
+license: MIT
+version: 1.0.0
