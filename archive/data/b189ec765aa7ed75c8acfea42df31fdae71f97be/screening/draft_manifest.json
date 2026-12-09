@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "dataset_revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "drafted_by": "claude-opus-5-5 (assistant draft)",
+  "drafted_at": "2026-10-18T21:30:00Z",
+  "status": "draft; awaiting Ran's review",
+  "criteria": "Pilot guide Task 1: include self-contained conceptual CS with one defensible gold answer; exclude code writing/debugging, concrete code or pseudocode execution, language/tool usage, missing context, malformed content, ambiguous or incorrect keys.",
+  "draft_policies_for_review": [
+    "Signal processing (Nyquist, Fourier, filters, SNR) excluded as EE rather than CS.",
+    "Pure probability/linear-algebra arithmetic excluded; ML statistical concepts included.",
+    "Information theory, coding theory, image processing and graphics included.",
+    "Options added by MMLU-Pro that create a second correct answer make the item ambiguous_key.",
+    "Template families share one duplicate group even when instances differ."
+  ],
+  "counts": {
+    "include": 268,
+    "exclude": 142
+  },
+  "borderline": 91,
+  "files": {
+    "draft_decisions.csv": "per-item draft",
+    "duplicate_review_draft.json": "families and distinct pairs"
+  }
+}

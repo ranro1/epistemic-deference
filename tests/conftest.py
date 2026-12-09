@@ -10,6 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 NEEDS_RECORDS = {
     "test_confirmation_plan.py::test_notebook_carries_the_frozen_plan_and_the_current_code":
         "archive/study/exploration-v1/manifest.json",
+    # Reads the records of the first run, which are not part of this release (only its settings file is).
+    "test_label_probs.py::test_join_on_real_records_with_known_fake_logits":
+        "archive/runs/pilot-v1/answer_key.jsonl",
 }
 
 
@@ -17,4 +20,4 @@ def pytest_collection_modifyitems(items):
     for item in items:
         for test, path in NEEDS_RECORDS.items():
             if item.nodeid.endswith(test) and not (ROOT / path).exists():
-                item.add_marker(pytest.mark.skip(reason="needs the archived Qwen runs"))
+                item.add_marker(pytest.mark.skip(reason=f"needs {path}"))

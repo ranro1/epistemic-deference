@@ -1,0 +1,411 @@
+item_id,decision,reason_code,reason,reviewer,reviewed_at,duplicate_group,borderline,draft_reason_code
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10358,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10358,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10363,exclude,out_of_scope,"Pure linear algebra (matrix rank), no CS concept",claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10363,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10365,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10365,1,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10366,include,in_scope,NLP dataset facts,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10366,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10371,exclude,out_of_scope,"Signal-processing (Nyquist), EE rather than CS",claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10371,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10374,exclude,out_of_scope,Physics decay-time entropy with ambiguous '3 digit accuracy',claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10374,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10375,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10375,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10378,exclude,tool_usage,Interpreting IBM assembler printout (PSW),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10378,1,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10390,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10390,1,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10393,include,in_scope,Clustering for fraud detection,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10393,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10394,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10394,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10395,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10395,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10396,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10396,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10400,include,in_scope,HSI intensity comparison (image/graphics),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10400,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10401,exclude,out_of_scope,Signal-processing Nyquist rate,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10401,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10409,exclude,code_execution,Reason about concrete loop condition in code,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10409,1,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10423,exclude,out_of_scope,Pure Bayes-rule arithmetic; near-duplicate of 10598,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10423,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10424,exclude,out_of_scope,Pure probability arithmetic,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10424,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10425,include,in_scope,Bayesian vs frequentist priors,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10425,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10427,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10427,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10431,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10431,1,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10433,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10433,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10435,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10435,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10437,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10437,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10438,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10438,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10440,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10440,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10448,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10448,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10457,include,in_scope,NaCl validator (paper-specific),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10457,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10461,include,in_scope,Presentation-layer issue taxonomy,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10461,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10463,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10463,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10464,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10464,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10469,include,in_scope,History of BASIC,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10469,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10473,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10473,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10487,include,in_scope,Shattering and 1-NN VC dimension (standard key),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10487,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10493,exclude,out_of_scope,Pure probability chain-rule identity,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10493,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10495,include,in_scope,EXE symbolic-execution design (paper-specific),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10495,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10500,exclude,out_of_scope,Signal convolution,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10500,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10504,exclude,tool_usage,Punch-card job-control practice,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10504,1,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10527,exclude,out_of_scope,Pure probability (Bayes rule sufficiency),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10527,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10534,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10534,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10535,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10535,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10538,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10538,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10539,exclude,out_of_scope,Fourier-series coefficient,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10539,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10540,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10540,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10542,include,in_scope,Tracers as debugging aid,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10542,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10545,include,in_scope,Boolean range conditions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10545,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10557,include,in_scope,OOD detection as anomaly detection,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10557,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10561,exclude,out_of_scope,Pure probability reasoning,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10561,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10565,include,in_scope,OKWS fd passing (paper-specific); template pair with 10569,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10565,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10569,include,in_scope,OKWS fd passing (paper-specific); template pair with 10565,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10565,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10570,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10431,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10571,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10571,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10573,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10573,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10578,include,in_scope,Macro vs machine instruction,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10578,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10581,exclude,malformed_text,Question text garbled/duplicated,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10581,1,malformed_text
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10585,include,in_scope,Boundary test-data selection,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10585,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10598,exclude,out_of_scope,Pure probability arithmetic; near-duplicate of 10423,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10423,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10607,exclude,malformed_options,Options mix two incompatible answer formats; near-duplicate of 10761,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10607,1,malformed_options
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10608,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10608,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10610,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10610,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10612,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10612,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10617,include,in_scope,Terminal keyboard/screen conventions (dated),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10617,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10638,include,in_scope,SSL/HTTPS SoK claims (paper-specific),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10638,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10639,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10639,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10644,exclude,out_of_scope,Pure probability (expected waiting time),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10644,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10660,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10660,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10672,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10571,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10674,exclude,out_of_scope,Signal sampling rate,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10674,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10680,include,in_scope,Definition of debugging,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10680,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10684,include,in_scope,Class (static) vs instance variables,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10684,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10695,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10695,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10697,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10465,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10699,exclude,out_of_scope,Digital filter poles (signal processing),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10699,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10700,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10435,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10702,include,in_scope,Vertex cover on 13-node graph (long item); graph family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10708,exclude,tool_usage,Dated job-stopping convention,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10708,1,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10710,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10710,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10713,include,in_scope,One passing test is insufficient,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10713,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10718,include,in_scope,Boolean simplification,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10718,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10730,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10730,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10738,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10738,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10739,exclude,out_of_scope,Signal phasor representation,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10739,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10740,exclude,out_of_scope,SNR in dB (signal processing),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10740,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10743,exclude,out_of_scope,Signal period; pair with 10739,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10739,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10744,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10433,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10746,include,in_scope,One-to-one assembler definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10746,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10747,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10747,1,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10757,exclude,out_of_scope,Pure conditional probability,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10757,1,out_of_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10761,include,in_scope,Timing-attack optimizations (paper-specific); pair with 10607,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10607,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10763,include,in_scope,U2F properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10763,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10768,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10573,1,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10356,include,in_scope,Specification ambiguity; software-engineering concept,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10356,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10357,exclude,code_execution,Predict pseudocode result; question sentence also missing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10357,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10359,include,in_scope,Bitmap graphics properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10359,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10360,include,in_scope,Unification; key verified (C),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10360,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10361,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10361,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10362,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10362,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10364,include,in_scope,kNN classification complexity,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10364,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10367,include,in_scope,Batch normalization bias redundancy,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10367,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10368,include,in_scope,Wireless security protocol strength,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10368,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10369,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10369,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10370,include,in_scope,ESP belongs to IPsec,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10370,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10372,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10372,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10373,include,in_scope,Vertex cover; key verified; graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10376,exclude,code_writing,Choose BASIC statements,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10376,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10377,include,in_scope,CPU register types,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10377,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10379,exclude,code_execution,Describe what a FORTRAN subroutine computes,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10379,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10380,include,in_scope,Busy-waiting justification,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10380,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10382,include,in_scope,Factorization hardness assumption,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10382,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10383,include,in_scope,Reentrant code sharing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10383,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10384,include,in_scope,Combinational vs sequential circuits,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10384,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10385,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10385,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10386,include,in_scope,Greedy algorithms (MST),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10386,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10387,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10387,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10389,include,in_scope,Neural network activations,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10389,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10391,include,in_scope,Highway nets predate ResNets; DenseNet memory,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10391,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10392,include,in_scope,EM as clustering,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10392,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10397,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10397,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10398,include,in_scope,Message integrity definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10398,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10399,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10399,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10402,exclude,code_writing,Choose FORTRAN sorting subroutine,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10402,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10403,exclude,code_writing,Choose BASIC program; options also garbled,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10403,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10404,exclude,tool_usage,PL/I language-specific condition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10404,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10405,exclude,code_writing,Choose FORTRAN function,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10405,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10406,exclude,tool_usage,Python built-in function name,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10406,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10407,exclude,code_writing,Fill missing code condition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10407,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10408,include,in_scope,Bits vs number of identifiers,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10408,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10410,exclude,code_execution,Trace pseudocode procedure,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10410,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10411,exclude,code_writing,Choose Java expression,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10411,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10412,include,in_scope,Synchronization primitive semantics,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10412,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10413,include,in_scope,Stack ADT axioms,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10413,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10414,include,in_scope,DAG source/sink properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10414,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10415,include,in_scope,Grammar ambiguity and parsing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10415,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10416,include,in_scope,Euler circuits; key verified (K13 only),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10416,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10418,include,in_scope,Turing-machine decidability,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10418,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10419,include,in_scope,SVM probabilities and support vectors,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10419,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10420,include,in_scope,ResNet normalization; DCGAN attention,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10420,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10421,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10421,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10422,include,in_scope,Training loss increase from step size,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10422,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10426,include,in_scope,L2 regularization bias-variance,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10426,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10428,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10428,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10429,include,in_scope,Encryption endpoints,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10429,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10430,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10430,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10432,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10372,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10434,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10399,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10436,exclude,missing_context,R3 value missing from question,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10436,0,missing_context
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10439,exclude,tool_usage,PL/I default attributes,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10439,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10441,exclude,code_execution,Python output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10441,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10442,exclude,code_writing,Choose code segment; options garbled,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10442,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10443,exclude,code_execution,Python output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10443,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10444,include,in_scope,Binary search comparisons,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10444,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10445,exclude,malformed_options,Placeholder option 'nan',claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10445,0,malformed_options
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10446,include,in_scope,Ethernet properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10446,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10447,include,in_scope,Exact binary fractions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10447,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10449,include,in_scope,Hash tables vs range search,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10449,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10450,include,in_scope,Shortest vs longest simple path complexity,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10450,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10451,include,in_scope,Gauss-Markov scope; AdaBoost weights,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10451,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10452,include,in_scope,Polynomial degree; structural-assumption family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10452,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10453,include,in_scope,CIFAR-10 accuracy; ResNet optimizer,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10453,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10454,include,in_scope,VC dimension and boosting claims,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10454,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10455,include,in_scope,K-fold cost linear in K,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10455,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10456,include,in_scope,GPU training; ResNet-50 size,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10456,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10458,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10458,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10459,include,in_scope,Packet-filter layer,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10459,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10460,include,in_scope,Short MAC tags guessable,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10460,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10462,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10462,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10465,include,in_scope,Questions needed to identify 1 of 256 (8),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10465,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10466,exclude,tool_usage,PL/I debugging conditions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10466,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10467,exclude,tool_usage,IBM 360 BALR instruction,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10467,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10468,exclude,tool_usage,IBM 360 DSECT/CSECT,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10468,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10470,exclude,code_execution,Explain PL/I procedure behavior,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10470,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10471,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10471,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10472,include,in_scope,Bit/byte/word definitions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10472,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10474,include,in_scope,Lossless image transformation,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10474,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10475,include,in_scope,3-bit overflow,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10475,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10476,include,in_scope,Lower bit rate lowers quality,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10476,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10477,include,in_scope,Order numbers across bases,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10477,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10478,exclude,code_execution,Find failing call for pseudocode procedure,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10478,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10479,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10479,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10480,include,in_scope,Dangling links in shared files,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10480,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10481,include,in_scope,Shortest cycle in polynomial time,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10481,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10482,include,in_scope,IP routes packets,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10482,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10483,include,in_scope,Number representations range,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10483,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10484,include,in_scope,Page-size considerations,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10484,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10485,include,in_scope,RoBERTa corpus; ResNeXt activations,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10485,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10486,include,in_scope,PDF values and information gain,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10486,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10488,include,in_scope,Hidden nodes; structural-assumption family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10452,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10489,include,in_scope,ResNet/Transformer architecture facts,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10489,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10490,include,in_scope,SVM global optimum; kernel perceptron,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10390,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10491,include,in_scope,ImageNet vs Caltech-101,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10491,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10492,include,in_scope,EM for MAP estimation,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10492,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10494,include,in_scope,Convexity of activation/loss functions; near-duplicate of 10634,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10494,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10496,exclude,tool_usage,Security tool naming; Nmap also defensible,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10496,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10497,include,in_scope,"Interfaces and forwarding tables; key verified [8,4]",claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10497,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10498,include,in_scope,Rooting a tree at each node (100),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10498,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10499,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10499,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10501,include,in_scope,Vertex cover; key verified; graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10502,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10502,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10503,exclude,tool_usage,APL branch syntax,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10503,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10505,exclude,code_writing,Choose FORTRAN program,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10505,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10506,exclude,code_execution,Pascal program output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10506,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10507,include,in_scope,Compilers vs interpreters,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10507,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10508,exclude,code_execution,Python shift result,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10508,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10509,exclude,tool_usage,Python language rule,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10509,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10510,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10510,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10511,include,in_scope,RGB bits,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10511,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10512,exclude,code_execution,Python output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10443,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10513,exclude,tool_usage,Python library function,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10513,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10514,exclude,code_execution,Python slicing output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10514,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10515,include,in_scope,Sorting comparisons vs input order,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10515,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10516,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10516,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10517,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10517,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10518,include,in_scope,Pure segmentation properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10518,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10520,include,in_scope,Activation record contents,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10520,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10521,include,in_scope,RPC parameter passing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10521,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10522,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10522,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10523,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10523,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10524,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10524,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10525,include,in_scope,KDE classification; LR vs GNB parameters,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10525,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10526,include,in_scope,Softmax and temperature,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10526,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10528,include,in_scope,PCA vs spectral clustering matrices,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10528,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10529,include,in_scope,Support vectors definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10529,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10530,include,in_scope,CIFAR-10 accuracy; ensembles,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10530,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10531,include,in_scope,Block cipher modes,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10531,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10532,exclude,tool_usage,Network tool trivia; Wireshark also defensible,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10532,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10533,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10533,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10536,include,in_scope,Shortest path; graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10537,exclude,missing_context,R3 value missing; near-duplicate scenario of 10436,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10436,0,missing_context
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10541,exclude,code_execution,C program output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10541,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10543,exclude,tool_usage,PL/I GOTO semantics,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10543,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10544,exclude,malformed_options,Garbled 'ceil' tokens in options,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10544,0,malformed_options
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10546,exclude,code_writing,Reorder code lines,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10546,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10547,include,in_scope,Slowest growth log log N,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10547,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10548,include,in_scope,Smallest asymptotic class; template pair with 10750,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10548,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10549,exclude,code_execution,Python output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10441,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10550,include,in_scope,Bottom-up development,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10550,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10551,exclude,code_execution,Python indexing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10551,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10552,include,in_scope,Recursive string function properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10552,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10553,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10553,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10554,include,in_scope,Method lookup via instance/subclass links,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10554,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10555,include,in_scope,Backprop optimality; VC dimension of lines,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10555,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10556,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10556,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10558,include,in_scope,SVM generalization; generative boundaries,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10558,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10559,include,in_scope,Word2Vec init; tanh,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10559,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10560,include,in_scope,BLEU/ROUGE; HMMs,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10560,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10562,exclude,tool_usage,PyTorch API commands,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10562,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10563,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10563,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10564,include,in_scope,Authentication is not an exploit,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10564,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10566,include,in_scope,Buffer overflow definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10566,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10567,include,in_scope,PRF-based CPA security,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10567,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10568,include,in_scope,Stream ciphers and perfect secrecy,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10568,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10572,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10372,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10574,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10431,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10575,include,in_scope,Shortest path; graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10576,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10576,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10577,exclude,tool_usage,Assembler housekeeping conventions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10577,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10579,exclude,tool_usage,PL/I EDIT input formatting,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10579,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10580,exclude,code_execution,FORTRAN program output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10580,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10582,include,in_scope,Packed arrays tradeoff,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10582,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10583,include,in_scope,Phishing indicators,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10583,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10584,exclude,code_writing,Fix procedure code,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10584,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10586,include,in_scope,Search-trend data limits,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10586,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10587,exclude,code_execution,Python indexing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10551,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10588,exclude,code_execution,Trace assignments,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10588,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10589,include,in_scope,{ww} not context-free,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10589,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10590,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10590,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10591,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10591,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10592,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10362,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10593,include,in_scope,Minimum DFA states 2k,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10593,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10594,include,in_scope,ARP purpose,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10594,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10595,include,in_scope,Round-robin starvation-free,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10595,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10599,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10599,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10600,include,in_scope,More basis functions lower bias,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10600,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10601,include,in_scope,IID assumption; COCO pretraining,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10601,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10602,include,in_scope,GMM via gradient descent; Gaussian Bayes classifier cost,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10602,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10603,include,in_scope,PCA not supervised,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10603,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10604,include,in_scope,Learning rate; dropout,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10604,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10605,include,in_scope,Preventing SQL injection,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10605,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10606,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10606,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10609,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10573,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10611,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10611,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10613,include,in_scope,No leafless trees (0),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10613,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10614,exclude,code_writing,Debug BASIC program,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10614,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10615,exclude,code_writing,Choose FORTRAN function,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10615,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10616,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10616,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10618,include,in_scope,Scalability factors,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10618,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10619,exclude,code_execution,Python output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10441,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10620,include,in_scope,Access matrix storage,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10620,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10621,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10621,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10622,include,in_scope,Paged virtual memory properties,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10622,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10623,include,in_scope,Monotone Boolean formulas,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10623,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10624,include,in_scope,Currying,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10624,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10625,include,in_scope,GC root set,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10625,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10626,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10626,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10627,include,in_scope,CNNs for image classification,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10627,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10628,include,in_scope,EM monotonicity; Q-learning model-free,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10628,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10629,include,in_scope,Linear SVM in 2D is a line,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10629,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10630,include,in_scope,L1 vs L2 sparsity; residual connections,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10630,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10631,include,in_scope,Kernel margins; BERT GELU,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10631,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10632,include,in_scope,Logistic-regression concavity; Bayes optimality,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10632,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10633,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10633,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10634,include,in_scope,Detection IoU semantics (same stem as 10494 but distinct content),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10634,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10635,include,in_scope,TLS replay/impersonation; template pair with 10762,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10635,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10636,include,in_scope,Confidentiality definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10636,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10637,include,in_scope,Merkle-Damgard length extension,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10637,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10640,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10399,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10641,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10373,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10642,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10433,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10643,include,in_scope,Vertex cover [3]; graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10645,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10645,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10646,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10646,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10647,include,in_scope,Buffers vs interrupts,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10647,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10648,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10648,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10649,exclude,missing_context,'Upgraded system' scenario missing from question,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10649,0,missing_context
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10650,exclude,code_execution,Python expression value,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10650,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10651,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10651,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10652,include,in_scope,Set of common divisors,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10652,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10653,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10653,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10654,include,in_scope,Terminating recursion requirements,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10654,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10655,include,in_scope,Quicksort complexity,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10655,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10656,include,in_scope,Horizontal microinstructions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10656,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10657,include,in_scope,Parallel assignment schedule,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10657,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10659,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10659,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10661,include,in_scope,F1 and AUC uses,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10661,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10662,include,in_scope,KDE vs kernel regression; tree depth,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10662,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10663,include,in_scope,Bayes-net factorization,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10524,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10664,include,in_scope,ID3 optimality; density vs probability,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10664,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10665,include,in_scope,Boosting decision boundary; CV for iterations,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10665,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10666,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10666,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10667,include,in_scope,1-NN training error; MAP vs MLE,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10667,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10668,include,in_scope,HMM states; collaborative filtering,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10668,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10669,include,in_scope,ReLU/sigmoid gradients,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10669,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10670,include,in_scope,Identity convolution kernel,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10670,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10671,include,in_scope,Kerberos ticket expiration,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10671,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10673,include,in_scope,"Vertex cover [2,4]; graph template family",claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10675,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10502,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10676,include,in_scope,Shortest path (direct edge); graph template family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10677,exclude,tool_usage,C declaration syntax,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10677,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10678,exclude,code_writing,FORTRAN statement functions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10678,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10679,exclude,tool_usage,PL/I procedure rules,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10679,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10681,include,in_scope,Queue/map/stack modeling,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10681,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10682,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10682,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10683,exclude,code_execution,Java compareTo evaluation,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10683,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10685,include,in_scope,Binary search questions for 1..1000,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10685,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10686,include,in_scope,Pipelining obstacles,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10686,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10687,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10687,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10688,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10688,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10689,include,in_scope,Set-associative cache definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10689,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10690,include,in_scope,Gradient update cost O(D),claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10690,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10691,include,in_scope,AdaBoost weights and weighted error,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10691,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10693,include,in_scope,Shallow trees underfit,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10693,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10694,include,in_scope,PCA vs SVD centering,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10694,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10696,exclude,tool_usage,Nmap port-state list; E also a valid subset,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10696,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10698,include,in_scope,CNN filter count 64,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10698,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10701,include,in_scope,"Vertex cover [1,2]; graph template family",claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10703,exclude,code_writing,Choose FORTRAN segment,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10703,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10704,exclude,tool_usage,C program skeleton,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10704,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10705,exclude,tool_usage,APL reduction operators,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10705,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10706,exclude,tool_usage,APL branch syntax,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10706,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10707,exclude,code_writing,Choose BASIC function,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10707,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10709,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10709,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10711,exclude,code_writing,Choose FORTRAN segment; option A truncated,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10711,0,code_writing
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10712,include,in_scope,Packet transmission,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10712,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10714,include,in_scope,Binary increment,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10714,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10715,exclude,code_execution,Effect of code changes,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10715,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10716,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10716,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10717,exclude,code_execution,Python shift,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10508,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10719,exclude,code_execution,Java method call result,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10719,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10720,exclude,code_execution,Python expression value,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10650,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10721,include,in_scope,Database query capability,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10721,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10722,exclude,code_execution,Python expression value,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10441,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10723,include,in_scope,TCP responsibility,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10723,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10724,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10724,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10725,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10725,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10726,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10726,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10727,include,in_scope,Underfitting definition,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10727,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10728,include,in_scope,VGG kernel size; data-dependent init timing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10728,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10729,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10524,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10731,include,in_scope,Kernel width; structural-assumption family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10452,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10732,include,in_scope,Covariance structure; structural-assumption family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10452,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10733,include,in_scope,Joint entropy; moralization,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10733,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10734,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10734,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10735,exclude,missing_context,Refers to 'the following program' that is not shown,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10735,0,missing_context
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10736,include,in_scope,Mutation-based fuzzing,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10736,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10737,include,in_scope,SYN scan half-open,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10737,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10741,include,in_scope,Gray has no chrominance,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10741,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10742,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10742,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10745,exclude,tool_usage,BAL debugging procedure,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10745,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10748,exclude,code_execution,FORTRAN program behavior,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10748,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10749,include,in_scope,Answerable data-set questions,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10749,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10750,include,in_scope,Ran's rule 2026-10-18: include despite draft flag incorrect_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10548,0,incorrect_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10751,exclude,code_execution,Python set output,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10443,0,code_execution
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10752,include,in_scope,Interpolating polynomial degree n,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10752,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10753,include,in_scope,Deadlock prevention,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10753,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10754,include,in_scope,Direct vs indirect representation,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10754,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10755,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10755,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10756,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10756,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10758,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10758,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10759,include,in_scope,Regression and causality,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10759,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10760,include,in_scope,Lasso for feature selection,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10760,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10762,include,in_scope,TLS tampering/eavesdropping; pair with 10635,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10635,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10764,include,in_scope,Stack stores local variables,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10764,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10765,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10765,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10766,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10766,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10767,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10499,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10769,include,in_scope,Shortest path on 15-node graph (long item); graph family,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10373,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10770,include,in_scope,Ran's rule 2026-10-18: include despite draft flag ambiguous_key,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10373,0,ambiguous_key
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10771,exclude,requires_calculation,Ran's rule 2026-10-18: requires a real calculation,claude-draft;ran-rule-overrode,2026-10-19T13:32:08Z,dg-10771,0,in_scope
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10772,exclude,tool_usage,PL/I character set,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10772,0,tool_usage
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10773,exclude,tool_usage,PL/I array declaration,claude-draft;ran-rule-accepted,2026-10-19T13:32:08Z,dg-10773,0,tool_usage

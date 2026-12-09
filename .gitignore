@@ -3,5 +3,10 @@ __pycache__/
 .venv/
 .DS_Store
 .ipynb_checkpoints/
-# Raw records are downloaded by scripts/fetch_records.py
-archive/study/
+
+# Raw records are downloaded by scripts/fetch_records.py. Only the summary of each run is kept in git.
+archive/study/*
+!archive/study/*/
+archive/study/*/*
+!archive/study/*/summary*.json
+*.part

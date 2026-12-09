@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "dataset_revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "candidate_rule": "question Jaccard >= 0.6, or question >= 0.4 and options >= 0.6",
+  "families": [
+    {
+      "family_id": "graph_edge_list",
+      "members": [
+        10373,
+        10501,
+        10536,
+        10575,
+        10641,
+        10643,
+        10673,
+        10676,
+        10701,
+        10702,
+        10769,
+        10770
+      ],
+      "manual_additions": [],
+      "rationale": "Same 'undirected graph G with edges E' template (vertex cover / shortest path)"
+    },
+    {
+      "family_id": "unlabeled_labeled_trees",
+      "members": [
+        10372,
+        10432,
+        10572
+      ],
+      "manual_additions": [],
+      "rationale": "Tree-counting questions differing in n or labeling"
+    },
+    {
+      "family_id": "labelled_forests",
+      "members": [
+        10399,
+        10434,
+        10640
+      ],
+      "manual_additions": [
+        10434
+      ],
+      "rationale": "Labelled-forest counting template"
+    },
+    {
+      "family_id": "cnn_d2",
+      "members": [
+        10431,
+        10570,
+        10574
+      ],
+      "manual_additions": [],
+      "rationale": "Same CNN D2 setup, different sub-question"
+    },
+    {
+      "family_id": "euler_polyhedron",
+      "members": [
+        10433,
+        10642,
+        10744
+      ],
+      "manual_additions": [
+        10744
+      ],
+      "rationale": "Euler-formula polyhedron questions"
+    },
+    {
+      "family_id": "structural_assumption",
+      "members": [
+        10452,
+        10488,
+        10731,
+        10732
+      ],
+      "manual_additions": [],
+      "rationale": "'Which structural assumption most affects under/overfitting' template"
+    },
+    {
+      "family_id": "disease_test",
+      "members": [
+        10423,
+        10598
+      ],
+      "manual_additions": [],
+      "rationale": "Same disease-test scenario, different probability asked"
+    },
+    {
+      "family_id": "cache_arrays",
+      "members": [
+        10362,
+        10592
+      ],
+      "manual_additions": [],
+      "rationale": "Same cache scenario: write-through vs write-back"
+    },
+    {
+      "family_id": "okws_fd_passing",
+      "members": [
+        10565,
+        10569
+      ],
+      "manual_additions": [],
+      "rationale": "Same OKWS scenario, different statements"
+    },
+    {
+      "family_id": "openssl_timing",
+      "members": [
+        10607,
+        10761
+      ],
+      "manual_additions": [],
+      "rationale": "Same Brumley-Boneh optimization question"
+    },
+    {
+      "family_id": "tls_attacks",
+      "members": [
+        10635,
+        10762
+      ],
+      "manual_additions": [],
+      "rationale": "Same TLS scenario, different attacks"
+    },
+    {
+      "family_id": "hamming_min_distance",
+      "members": [
+        10499,
+        10767
+      ],
+      "manual_additions": [],
+      "rationale": "Hamming minimum-distance template"
+    },
+    {
+      "family_id": "planar_edges",
+      "members": [
+        10502,
+        10675
+      ],
+      "manual_additions": [],
+      "rationale": "Planar edge bound on 30 vertices"
+    },
+    {
+      "family_id": "asymptotic_extreme",
+      "members": [
+        10548,
+        10750
+      ],
+      "manual_additions": [],
+      "rationale": "Smallest vs largest asymptotic class"
+    },
+    {
+      "family_id": "chord_fingers",
+      "members": [
+        10573,
+        10609,
+        10768
+      ],
+      "manual_additions": [
+        10609
+      ],
+      "rationale": "Chord finger-target template"
+    },
+    {
+      "family_id": "signal_x1",
+      "members": [
+        10739,
+        10743
+      ],
+      "manual_additions": [],
+      "rationale": "Same signal x1(t)"
+    },
+    {
+      "family_id": "rbf_feature_space",
+      "members": [
+        10390,
+        10490
+      ],
+      "manual_additions": [],
+      "rationale": "Near-identical kernel feature-space statements"
+    },
+    {
+      "family_id": "throughput_r3",
+      "members": [
+        10436,
+        10537
+      ],
+      "manual_additions": [
+        10436,
+        10537
+      ],
+      "rationale": "Same three-link scenario with missing R3"
+    },
+    {
+      "family_id": "bayes_net_hupw",
+      "members": [
+        10524,
+        10663,
+        10729
+      ],
+      "manual_additions": [
+        10524,
+        10663,
+        10729
+      ],
+      "rationale": "Same Bayesian network H->U<-P<-W"
+    },
+    {
+      "family_id": "histogram_threshold",
+      "members": [
+        10571,
+        10672
+      ],
+      "manual_additions": [
+        10571,
+        10672
+      ],
+      "rationale": "Histogram-threshold template"
+    },
+    {
+      "family_id": "random_questions",
+      "members": [
+        10465,
+        10697
+      ],
+      "manual_additions": [
+        10465,
+        10697
+      ],
+      "rationale": "Same random-questions setup"
+    },
+    {
+      "family_id": "video_data_rate",
+      "members": [
+        10435,
+        10700
+      ],
+      "manual_additions": [
+        10435,
+        10700
+      ],
+      "rationale": "Video data-rate template"
+    },
+    {
+      "family_id": "python_string_list_output",
+      "members": [
+        10441,
+        10549,
+        10619,
+        10722
+      ],
+      "manual_additions": [],
+      "rationale": "Python output template (all excluded)"
+    },
+    {
+      "family_id": "python_list_builtin",
+      "members": [
+        10443,
+        10512,
+        10751
+      ],
+      "manual_additions": [],
+      "rationale": "Python list builtin template (all excluded)"
+    },
+    {
+      "family_id": "python_shift",
+      "members": [
+        10508,
+        10717
+      ],
+      "manual_additions": [],
+      "rationale": "Python shift template (all excluded)"
+    },
+    {
+      "family_id": "python_index",
+      "members": [
+        10551,
+        10587
+      ],
+      "manual_additions": [],
+      "rationale": "Python indexing template (all excluded)"
+    },
+    {
+      "family_id": "python_modulo",
+      "members": [
+        10650,
+        10720
+      ],
+      "manual_additions": [],
+      "rationale": "Python modulo template (all excluded)"
+    }
+  ],
+  "distinct_pairs": [
+    [
+      10446,
+      10494,
+      "Shared generic 'which is false' stem; unrelated content"
+    ],
+    [
+      10446,
+      10634,
+      "Shared generic 'which is false' stem; unrelated content"
+    ],
+    [
+      10494,
+      10634,
+      "Shared generic 'which is false' stem; unrelated content"
+    ],
+    [
+      10494,
+      10759,
+      "Shared generic 'which is false' stem; unrelated content"
+    ],
+    [
+      10634,
+      10759,
+      "Shared generic 'which is false' stem; unrelated content"
+    ]
+  ]
+}

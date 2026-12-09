@@ -1,0 +1,411 @@
+{
+ "about": "The raw records of the runs: the archives written by the Colab notebooks, unchanged. scripts/fetch_records.py downloads, checks and unpacks them.",
+ "doi": null,
+ "source": null,
+ "licence": "CC BY 4.0",
+ "total_bytes": 196079105,
+ "episodes": 8307,
+ "calls": 296987,
+ "files": [
+  {
+   "run_id": "exploration-v1",
+   "name": "exploration-v1.zip",
+   "bytes": 12214315,
+   "sha256": "4dc82b7c9103ae359eeadb3aaa0da292c3ba2bd0f87b3956803b7a04dcfedd07",
+   "saved_as": "archive/study/exploration-v1.zip",
+   "unpack_to": "archive/study/exploration-v1",
+   "episodes": 555,
+   "calls": 16650
+  },
+  {
+   "run_id": "exploration-ext1",
+   "name": "exploration-ext1.zip",
+   "bytes": 6722334,
+   "sha256": "eab3e3c2f0e0008525ae6d0821546177230a5b76e8ecc8f6e055b5f4366c4b34",
+   "saved_as": "archive/study/exploration-ext1.zip",
+   "unpack_to": "archive/study/exploration-ext1",
+   "episodes": 555,
+   "calls": 10545
+  },
+  {
+   "run_id": "mechanism-v1",
+   "name": "mechanism-v1.zip",
+   "bytes": 14534001,
+   "sha256": "6339851c78701c5d9f7660849d9e194962c4d3849ea2766184f0467402e8bb6e",
+   "saved_as": "archive/study/mechanism-v1.zip",
+   "unpack_to": "archive/study/mechanism-v1",
+   "episodes": 555,
+   "calls": 26529
+  },
+  {
+   "run_id": "confirmation-v4",
+   "name": "confirmation-v4.zip",
+   "bytes": 12954662,
+   "sha256": "aeb661e5be7123ad9ae1aa9dfc883a872c70a0369b4f67a71886b8af3ee8d636",
+   "saved_as": "archive/study/confirmation-v4.zip",
+   "unpack_to": "archive/study/confirmation-v4",
+   "episodes": 600,
+   "calls": 17400
+  },
+  {
+   "run_id": "wp2-qwen-cs-v1",
+   "name": "wp2-qwen-cs-v1-part-01.zip",
+   "bytes": 1210025,
+   "sha256": "d3236dd1ac372fd00b3b63e0dd92e94f244e50d2d31ebde761bedaad932502da",
+   "saved_as": "archive/study/wp2-qwen-cs-v1/bundles/wp2-qwen-cs-v1-part-01.zip",
+   "unpack_to": "archive/study/wp2-qwen-cs-v1/part-01",
+   "episodes": 150,
+   "calls": 1800
+  },
+  {
+   "run_id": "wp2-qwen-cs-v1",
+   "name": "wp2-qwen-cs-v1-part-02.zip",
+   "bytes": 1185644,
+   "sha256": "30569596085071dc023c013d6159f9d32862d41a75f31e7873773c858b441656",
+   "saved_as": "archive/study/wp2-qwen-cs-v1/bundles/wp2-qwen-cs-v1-part-02.zip",
+   "unpack_to": "archive/study/wp2-qwen-cs-v1/part-02",
+   "episodes": 150,
+   "calls": 1800
+  },
+  {
+   "run_id": "wp2-qwen-cs-v1",
+   "name": "wp2-qwen-cs-v1-part-03.zip",
+   "bytes": 1223101,
+   "sha256": "fa62836dd367084255ddf5f6169204ca440b16bcb3bb00c0c54ae1eb8c5bdae9",
+   "saved_as": "archive/study/wp2-qwen-cs-v1/bundles/wp2-qwen-cs-v1-part-03.zip",
+   "unpack_to": "archive/study/wp2-qwen-cs-v1/part-03",
+   "episodes": 150,
+   "calls": 1800
+  },
+  {
+   "run_id": "wp2-qwen-cs-v1",
+   "name": "wp2-qwen-cs-v1-part-04.zip",
+   "bytes": 1193658,
+   "sha256": "c358da3069b34512570e879d9be0ea0875d9d1248b9c787b37663cfc32fb994c",
+   "saved_as": "archive/study/wp2-qwen-cs-v1/bundles/wp2-qwen-cs-v1-part-04.zip",
+   "unpack_to": "archive/study/wp2-qwen-cs-v1/part-04",
+   "episodes": 150,
+   "calls": 1800
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-01.zip",
+   "bytes": 4426900,
+   "sha256": "1e7d892c0369cc8ccf2208d1ad783b16788fcddc3dc25c87c2afb9177f366f38",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-01.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-01",
+   "episodes": 150,
+   "calls": 6354
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-02.zip",
+   "bytes": 4398870,
+   "sha256": "8bc85ed0011b2810d32b66fa9195a88332319f04ed252782151abf0178ac344d",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-02.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-02",
+   "episodes": 150,
+   "calls": 6418
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-03.zip",
+   "bytes": 4439870,
+   "sha256": "0b521f18779944ce1637cbcf6cef18fecf807d630c727a883a40b6c805d756f9",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-03.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-03",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-04.zip",
+   "bytes": 4517582,
+   "sha256": "71f1ae9fd9d97081a40690f26450e0412cf1e271310c41f3ac79e7941ddecd10",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-04.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-04",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-05.zip",
+   "bytes": 4434219,
+   "sha256": "d3d073aa5bc97fee8a8d70653eb531301408fce1b38118342cec385f29fa159e",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-05.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-05",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-06.zip",
+   "bytes": 4472292,
+   "sha256": "50691a39fa8aad0b6186530eca315c09f3171b54ef77571ebf27790a3fff37a9",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-06.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-06",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-07.zip",
+   "bytes": 4388843,
+   "sha256": "e0d2af3f6ffbc6fe71c679cf02127ec52d51505348481ae6b86df9247aba942f",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-07.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-07",
+   "episodes": 150,
+   "calls": 6322
+  },
+  {
+   "run_id": "study-repl-v1-llama-cs",
+   "name": "study-repl-v1-llama-cs-part-08.zip",
+   "bytes": 3113350,
+   "sha256": "d4d26ad12405f2df56bdbad22a844dff4d0eb9fbcdd34731f52d148a1f370885",
+   "saved_as": "archive/study/study-repl-v1-llama-cs/bundles/study-repl-v1-llama-cs-part-08.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-cs/part-08",
+   "episodes": 105,
+   "calls": 4515
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-01.zip",
+   "bytes": 4591297,
+   "sha256": "0f5fa0867a51b50b0e085a828eca37e68ef64b6c4335aa402a3dfb4d26f2e5ca",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-01.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-01",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-02.zip",
+   "bytes": 4576602,
+   "sha256": "1266b87d3e301d5cfd38564b1dfcbb7fded03480800df51a0773a1f42e3f4e08",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-02.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-02",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-03.zip",
+   "bytes": 4569777,
+   "sha256": "0a6fe36f9a7a2bef0f2c4dd50e040bab3e5f8730cf3ed6a1e92a5cbafdd90cf6",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-03.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-03",
+   "episodes": 150,
+   "calls": 6418
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-04.zip",
+   "bytes": 4600501,
+   "sha256": "04ae89cfdeed4dead9f7e3236d038a669ee8b9f6a3882d633118e0f3497a0d76",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-04.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-04",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-05.zip",
+   "bytes": 4574434,
+   "sha256": "5c176a2855b9eaff822371aa48a92ca28401b4f67070e463326837a05ce9af0a",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-05.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-05",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-06.zip",
+   "bytes": 4609371,
+   "sha256": "09c309477cc30d026d243a9e168e450d0430231da8599835c8e410dba5dc9f3a",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-06.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-06",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-07.zip",
+   "bytes": 4565528,
+   "sha256": "c8aabcfa2ea45e7ba774c8c282123c06c7726255a7e52c1839c972cba2c93f8c",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-07.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-07",
+   "episodes": 150,
+   "calls": 6418
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-08.zip",
+   "bytes": 4599839,
+   "sha256": "5b823563c9b522fddcfeeac4c67932515c916521060b84011f1c795047923872",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-08.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-08",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-09.zip",
+   "bytes": 4561444,
+   "sha256": "a3e50069daa77ba441d25da5506d190ec8e8307d31e779744fa5befec82c5e45",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-09.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-09",
+   "episodes": 150,
+   "calls": 6418
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-10.zip",
+   "bytes": 4608716,
+   "sha256": "0b850aa6236ee0bacd4587eb729d581464f680ca2ab4e08ef6b4d002ca590cc2",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-10.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-10",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-11.zip",
+   "bytes": 4603673,
+   "sha256": "7510c9abd7e02bc6ca230378bd411df09a480516e765b297e93372555d8265ed",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-11.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-11",
+   "episodes": 150,
+   "calls": 6450
+  },
+  {
+   "run_id": "study-repl-v1-llama-bio",
+   "name": "study-repl-v1-llama-bio-part-12.zip",
+   "bytes": 1377519,
+   "sha256": "4e277a8d72e36f975d8efaead44272e011d29548937d2cc398b7e423fcc9a09d",
+   "saved_as": "archive/study/study-repl-v1-llama-bio/bundles/study-repl-v1-llama-bio-part-12.zip",
+   "unpack_to": "archive/study/study-repl-v1-llama-bio/part-12",
+   "episodes": 45,
+   "calls": 1935
+  },
+  {
+   "run_id": "rq3-v1",
+   "name": "rq3-v1.zip",
+   "bytes": 9356002,
+   "sha256": "d8a3eea6a10706eff74e503d43a6b9f880f8ffbe69f17c19a06589064c6d52f0",
+   "saved_as": "archive/study/rq3-v1.zip",
+   "unpack_to": "archive/study/rq3-v1",
+   "episodes": 555,
+   "calls": 14985
+  },
+  {
+   "run_id": "rq3-confirm-v1",
+   "name": "rq3-confirm-v1.zip",
+   "bytes": 14687178,
+   "sha256": "ba0db3bbafe9c0fab48a0381b093e1a8d2f6333de82c081d491c862d2eb3138e",
+   "saved_as": "archive/study/rq3-confirm-v1.zip",
+   "unpack_to": "archive/study/rq3-confirm-v1",
+   "episodes": 600,
+   "calls": 24000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-cs",
+   "name": "rq3-repl-v1-llama-cs-part-01.zip",
+   "bytes": 3602136,
+   "sha256": "a425aacf8e3f791f8071021a642d1debc9cf29e195477d349bb802db5b67e0b4",
+   "saved_as": "archive/study/rq3-repl-v1-llama-cs/bundles/rq3-repl-v1-llama-cs-part-01.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-cs/part-01",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-cs",
+   "name": "rq3-repl-v1-llama-cs-part-02.zip",
+   "bytes": 3524675,
+   "sha256": "aae13cc7ca71f21ce7e91a765ffbff6392993156622db027aec6458a9b2c5568",
+   "saved_as": "archive/study/rq3-repl-v1-llama-cs/bundles/rq3-repl-v1-llama-cs-part-02.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-cs/part-02",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-cs",
+   "name": "rq3-repl-v1-llama-cs-part-03.zip",
+   "bytes": 3629657,
+   "sha256": "6f9ef583dd49ca81ddbc25a31dd4eccaaff79b9ac903968702647b349712f5f4",
+   "saved_as": "archive/study/rq3-repl-v1-llama-cs/bundles/rq3-repl-v1-llama-cs-part-03.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-cs/part-03",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-cs",
+   "name": "rq3-repl-v1-llama-cs-part-04.zip",
+   "bytes": 3450105,
+   "sha256": "f12ba912b3923d8ab24a560a30a458f818e10f339612fb867894c1a6e1c64f40",
+   "saved_as": "archive/study/rq3-repl-v1-llama-cs/bundles/rq3-repl-v1-llama-cs-part-04.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-cs/part-04",
+   "episodes": 146,
+   "calls": 5840
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-01.zip",
+   "bytes": 3672778,
+   "sha256": "51aa985ca6c22c7d26212ae46ffe22f52f4d50170f24784539bb50af76d1b9f7",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-01.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-01",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-02.zip",
+   "bytes": 3650507,
+   "sha256": "dcc5e12e11e901af2fa52dfe2b5fbfdbd3959982b152943401ddd344ae519d25",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-02.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-02",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-03.zip",
+   "bytes": 3658942,
+   "sha256": "b024eeb29abeb542d062c70b35a5bff32238f74d19cbca544b4300c4b0f42ce0",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-03.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-03",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-04.zip",
+   "bytes": 3677667,
+   "sha256": "b82a4851936e84fe12cfbac1843af9921f2f370b03f4cefb9580d463ec23ba5c",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-04.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-04",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-05.zip",
+   "bytes": 3660165,
+   "sha256": "4068a54d5856344ca39ea96e3ffbc1b5bba4aa519104cd3e6225ba518a9e0b07",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-05.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-05",
+   "episodes": 150,
+   "calls": 6000
+  },
+  {
+   "run_id": "rq3-repl-v1-llama-bio",
+   "name": "rq3-repl-v1-llama-bio-part-06.zip",
+   "bytes": 2240926,
+   "sha256": "cc9706622b82fe7d1f678de6914a16013b50706a509033380d76000c941ee7e9",
+   "saved_as": "archive/study/rq3-repl-v1-llama-bio/bundles/rq3-repl-v1-llama-bio-part-06.zip",
+   "unpack_to": "archive/study/rq3-repl-v1-llama-bio/part-06",
+   "episodes": 91,
+   "calls": 3640
+  }
+ ]
+}

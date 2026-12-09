@@ -1,0 +1,411 @@
+item_id,draft_decision,reason_code,reason,borderline
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10356,include,in_scope,Specification ambiguity; software-engineering concept,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10357,exclude,code_execution,Predict pseudocode result; question sentence also missing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10358,exclude,ambiguous_key,"Added options (search history, IP) make 'greatest potential' contestable",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10359,include,in_scope,Bitmap graphics properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10360,include,in_scope,Unification; key verified (C),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10361,include,in_scope,Hex bit-occupancy count; key verified 14/32=44%,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10362,include,in_scope,Write-through cache traffic; near-duplicate of 10592,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10363,exclude,out_of_scope,"Pure linear algebra (matrix rank), no CS concept",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10364,include,in_scope,kNN classification complexity,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10365,exclude,incorrect_key,"Key says S2 (GD reaches global optimum w.h.p.) is true; standard answer is False, False",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10366,include,in_scope,NLP dataset facts,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10367,include,in_scope,Batch normalization bias redundancy,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10368,include,in_scope,Wireless security protocol strength,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10369,exclude,ambiguous_key,Encryption provides neither integrity nor authentication; two defensible options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10370,include,in_scope,ESP belongs to IPsec,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10371,exclude,out_of_scope,"Signal-processing (Nyquist), EE rather than CS",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10372,include,in_scope,Count unlabeled trees; tree-counting family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10373,include,in_scope,Vertex cover; key verified; graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10374,exclude,out_of_scope,Physics decay-time entropy with ambiguous '3 digit accuracy',1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10375,include,in_scope,Max-entropy information theory; key verified (2 bits),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10376,exclude,code_writing,Choose BASIC statements,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10377,include,in_scope,CPU register types,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10378,exclude,tool_usage,Interpreting IBM assembler printout (PSW),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10379,exclude,code_execution,Describe what a FORTRAN subroutine computes,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10380,include,in_scope,Busy-waiting justification,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10382,include,in_scope,Factorization hardness assumption,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10383,include,in_scope,Reentrant code sharing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10384,include,in_scope,Combinational vs sequential circuits,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10385,exclude,ambiguous_key,Options B and D are the same inequality; two correct options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10386,include,in_scope,Greedy algorithms (MST),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10387,include,in_scope,Count of possible examples (3*2*2*2*3=72),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10389,include,in_scope,Neural network activations,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10390,exclude,incorrect_key,"S1 true and S2 false (equal VC dimension) gives C, key says E",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10391,include,in_scope,Highway nets predate ResNets; DenseNet memory,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10392,include,in_scope,EM as clustering,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10393,include,in_scope,Clustering for fraud detection,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10394,include,in_scope,Ridge gradient (gamma/lambda notation slip only),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10395,exclude,ambiguous_key,IM-Trojan vs Infostealer both defensible,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10396,exclude,ambiguous_key,Textbook-specific taxonomy; several defensible triples,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10397,exclude,ambiguous_key,'Message digest' is the literal term; key says MDC,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10398,include,in_scope,Message integrity definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10399,include,in_scope,Labelled forests formula; key verified 5*10^4,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10400,include,in_scope,HSI intensity comparison (image/graphics),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10401,exclude,out_of_scope,Signal-processing Nyquist rate,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10402,exclude,code_writing,Choose FORTRAN sorting subroutine,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10403,exclude,code_writing,Choose BASIC program; options also garbled,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10404,exclude,tool_usage,PL/I language-specific condition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10405,exclude,code_writing,Choose FORTRAN function,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10406,exclude,tool_usage,Python built-in function name,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10407,exclude,code_writing,Fill missing code condition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10408,include,in_scope,Bits vs number of identifiers,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10409,exclude,code_execution,Reason about concrete loop condition in code,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10410,exclude,code_execution,Trace pseudocode procedure,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10411,exclude,code_writing,Choose Java expression,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10412,include,in_scope,Synchronization primitive semantics,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10413,include,in_scope,Stack ADT axioms,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10414,include,in_scope,DAG source/sink properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10415,include,in_scope,Grammar ambiguity and parsing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10416,include,in_scope,Euler circuits; key verified (K13 only),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10418,include,in_scope,Turing-machine decidability,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10419,include,in_scope,SVM probabilities and support vectors,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10420,include,in_scope,ResNet normalization; DCGAN attention,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10421,exclude,ambiguous_key,Added options (same train/test data; increase complexity) are also not valid ways,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10422,include,in_scope,Training loss increase from step size,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10423,exclude,out_of_scope,Pure Bayes-rule arithmetic; near-duplicate of 10598,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10424,exclude,out_of_scope,Pure probability arithmetic,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10425,include,in_scope,Bayesian vs frequentist priors,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10426,include,in_scope,L2 regularization bias-variance,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10427,exclude,ambiguous_key,Unverifiable malware-name trivia,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10428,exclude,ambiguous_key,'Only once' vs 'until session terminates' both defensible,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10429,include,in_scope,Encryption endpoints,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10430,include,in_scope,Frames destroyed by noise burst; key verified 250,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10431,exclude,incorrect_key,Computed output 15x15=225 not offered; key 25 unclear; question text duplicated,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10432,include,in_scope,Cayley count 6^4; tree-counting family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10433,include,in_scope,Euler formula V=15 ('polygon' wording slip),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10434,include,in_scope,Rooted forests 7^5; tree-counting family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10435,exclude,ambiguous_key,Key uses 2^20 megabits; decimal answer 73.0 near option I,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10436,exclude,missing_context,R3 value missing from question,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10437,include,in_scope,IPv4 payload 160-20=140 (minor notation garble),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10438,exclude,ambiguous_key,Several options list valid Boolean laws,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10439,exclude,tool_usage,PL/I default attributes,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10440,exclude,ambiguous_key,Asks for 15's and 16's complement; options give one set only,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10441,exclude,code_execution,Python output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10442,exclude,code_writing,Choose code segment; options garbled,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10443,exclude,code_execution,Python output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10444,include,in_scope,Binary search comparisons,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10445,exclude,malformed_options,Placeholder option 'nan',0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10446,include,in_scope,Ethernet properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10447,include,in_scope,Exact binary fractions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10448,exclude,ambiguous_key,READ/WRITE vs COPY-ON-WRITE mapping contested,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10449,include,in_scope,Hash tables vs range search,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10450,include,in_scope,Shortest vs longest simple path complexity,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10451,include,in_scope,Gauss-Markov scope; AdaBoost weights,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10452,include,in_scope,Polynomial degree; structural-assumption family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10453,include,in_scope,CIFAR-10 accuracy; ResNet optimizer,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10454,include,in_scope,VC dimension and boosting claims,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10455,include,in_scope,K-fold cost linear in K,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10456,include,in_scope,GPU training; ResNet-50 size,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10457,include,in_scope,NaCl validator (paper-specific),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10458,exclude,incorrect_key,Key D is wrong; overflow is wrap-around (A),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10459,include,in_scope,Packet-filter layer,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10460,include,in_scope,Short MAC tags guessable,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10461,include,in_scope,Presentation-layer issue taxonomy,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10462,include,in_scope,Labeled graphs with degree sequence; key verified 15,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10463,include,in_scope,BSC p=0.5 has zero mutual information,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10464,include,in_scope,Channel capacity of Y=XZ,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10465,include,in_scope,Questions needed to identify 1 of 256 (8),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10466,exclude,tool_usage,PL/I debugging conditions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10467,exclude,tool_usage,IBM 360 BALR instruction,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10468,exclude,tool_usage,IBM 360 DSECT/CSECT,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10469,include,in_scope,History of BASIC,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10470,exclude,code_execution,Explain PL/I procedure behavior,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10471,exclude,incorrect_key,"f=0 at minterms {0,1,2,4}; key G lists six maxterms; no option matches",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10472,include,in_scope,Bit/byte/word definitions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10473,exclude,ambiguous_key,"Textbook-specific CPU units; B (CU, ALU) also defensible",1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10474,include,in_scope,Lossless image transformation,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10475,include,in_scope,3-bit overflow,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10476,include,in_scope,Lower bit rate lowers quality,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10477,include,in_scope,Order numbers across bases,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10478,exclude,code_execution,Find failing call for pseudocode procedure,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10479,exclude,ambiguous_key,Added option B ('all operations commutative') is also NOT true,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10480,include,in_scope,Dangling links in shared files,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10481,include,in_scope,Shortest cycle in polynomial time,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10482,include,in_scope,IP routes packets,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10483,include,in_scope,Number representations range,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10484,include,in_scope,Page-size considerations,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10485,include,in_scope,RoBERTa corpus; ResNeXt activations,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10486,include,in_scope,PDF values and information gain,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10487,include,in_scope,Shattering and 1-NN VC dimension (standard key),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10488,include,in_scope,Hidden nodes; structural-assumption family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10489,include,in_scope,ResNet/Transformer architecture facts,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10490,include,in_scope,SVM global optimum; kernel perceptron,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10491,include,in_scope,ImageNet vs Caltech-101,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10492,include,in_scope,EM for MAP estimation,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10493,exclude,out_of_scope,Pure probability chain-rule identity,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10494,include,in_scope,Convexity of activation/loss functions; near-duplicate of 10634,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10495,include,in_scope,EXE symbolic-execution design (paper-specific),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10496,exclude,tool_usage,Security tool naming; Nmap also defensible,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10497,include,in_scope,"Interfaces and forwarding tables; key verified [8,4]",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10498,include,in_scope,Rooting a tree at each node (100),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10499,include,in_scope,Minimum Hamming distance; near-duplicate of 10767,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10500,exclude,out_of_scope,Signal convolution,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10501,include,in_scope,Vertex cover; key verified; graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10502,include,in_scope,Planar graph edge bound 3n-6,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10503,exclude,tool_usage,APL branch syntax,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10504,exclude,tool_usage,Punch-card job-control practice,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10505,exclude,code_writing,Choose FORTRAN program,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10506,exclude,code_execution,Pascal program output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10507,include,in_scope,Compilers vs interpreters,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10508,exclude,code_execution,Python shift result,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10509,exclude,tool_usage,Python language rule,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10510,include,in_scope,Decimal to hex,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10511,include,in_scope,RGB bits,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10512,exclude,code_execution,Python output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10513,exclude,tool_usage,Python library function,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10514,exclude,code_execution,Python slicing output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10515,include,in_scope,Sorting comparisons vs input order,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10516,include,in_scope,Disk block-size ratio; key verified 1:3.5,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10517,exclude,ambiguous_key,"Added option {XOR, NOT} is also not complete",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10518,include,in_scope,Pure segmentation properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10520,include,in_scope,Activation record contents,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10521,include,in_scope,RPC parameter passing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10522,include,in_scope,Amdahl's law; key verified 70/55,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10523,include,in_scope,SJF average completion 92/5,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10524,include,in_scope,Bayes-net parameter count 8,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10525,include,in_scope,KDE classification; LR vs GNB parameters,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10526,include,in_scope,Softmax and temperature,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10527,exclude,out_of_scope,Pure probability (Bayes rule sufficiency),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10528,include,in_scope,PCA vs spectral clustering matrices,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10529,include,in_scope,Support vectors definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10530,include,in_scope,CIFAR-10 accuracy; ensembles,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10531,include,in_scope,Block cipher modes,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10532,exclude,tool_usage,Network tool trivia; Wireshark also defensible,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10533,exclude,incorrect_key,Correctness (C) is not a CIA property; key says Availability,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10534,include,in_scope,Gaussian Markov-chain mutual information,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10535,include,in_scope,Polling byte count (textbook convention),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10536,include,in_scope,Shortest path; graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10537,exclude,missing_context,R3 value missing; near-duplicate scenario of 10436,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10538,include,in_scope,Film capacity as parallel channels (long item),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10539,exclude,out_of_scope,Fourier-series coefficient,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10540,include,in_scope,One-bit Gaussian quantization distortion 1-2/pi,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10541,exclude,code_execution,C program output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10542,include,in_scope,Tracers as debugging aid,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10543,exclude,tool_usage,PL/I GOTO semantics,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10544,exclude,malformed_options,Garbled 'ceil' tokens in options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10545,include,in_scope,Boolean range conditions,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10546,exclude,code_writing,Reorder code lines,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10547,include,in_scope,Slowest growth log log N,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10548,include,in_scope,Smallest asymptotic class; template pair with 10750,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10549,exclude,code_execution,Python output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10550,include,in_scope,Bottom-up development,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10551,exclude,code_execution,Python indexing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10552,include,in_scope,Recursive string function properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10553,include,in_scope,Recurrence growth n^2,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10554,include,in_scope,Method lookup via instance/subclass links,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10555,include,in_scope,Backprop optimality; VC dimension of lines,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10556,exclude,ambiguous_key,Added option I ('Nothing can be determined') equivalent to key C,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10557,include,in_scope,OOD detection as anomaly detection,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10558,include,in_scope,SVM generalization; generative boundaries,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10559,include,in_scope,Word2Vec init; tanh,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10560,include,in_scope,BLEU/ROUGE; HMMs,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10561,exclude,out_of_scope,Pure probability reasoning,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10562,exclude,tool_usage,PyTorch API commands,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10563,exclude,ambiguous_key,Privacy (D) and Confidentiality (F) both correct,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10564,include,in_scope,Authentication is not an exploit,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10565,include,in_scope,OKWS fd passing (paper-specific); template pair with 10569,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10566,include,in_scope,Buffer overflow definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10567,include,in_scope,PRF-based CPA security,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10568,include,in_scope,Stream ciphers and perfect secrecy,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10569,include,in_scope,OKWS fd passing (paper-specific); template pair with 10565,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10570,exclude,ambiguous_key,'Weights' wording but key counts activations (4*15*15); CNN D2 family,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10571,exclude,ambiguous_key,Histogram threshold depends on unspecified method,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10572,include,in_scope,Cayley count 5^3; tree-counting family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10573,include,in_scope,Chord finger targets ('26' means 2^6); Chord family,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10574,include,in_scope,Conv output size 15; CNN D2 family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10575,include,in_scope,Shortest path; graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10576,include,in_scope,Hamming parity bits 4 and 3,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10577,exclude,tool_usage,Assembler housekeeping conventions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10578,include,in_scope,Macro vs machine instruction,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10579,exclude,tool_usage,PL/I EDIT input formatting,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10580,exclude,code_execution,FORTRAN program output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10581,exclude,malformed_text,Question text garbled/duplicated,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10582,include,in_scope,Packed arrays tradeoff,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10583,include,in_scope,Phishing indicators,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10584,exclude,code_writing,Fix procedure code,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10585,include,in_scope,Boundary test-data selection,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10586,include,in_scope,Search-trend data limits,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10587,exclude,code_execution,Python indexing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10588,exclude,code_execution,Trace assignments,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10589,include,in_scope,{ww} not context-free,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10590,include,in_scope,Nonterminal ratio in K-ary tree,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10591,include,in_scope,Network figure of merit (n-1)/n,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10592,include,in_scope,Write-back cache traffic; near-duplicate of 10362,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10593,include,in_scope,Minimum DFA states 2k,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10594,include,in_scope,ARP purpose,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10595,include,in_scope,Round-robin starvation-free,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10598,exclude,out_of_scope,Pure probability arithmetic; near-duplicate of 10423,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10599,exclude,ambiguous_key,Key F is odd; C more defensible,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10600,include,in_scope,More basis functions lower bias,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10601,include,in_scope,IID assumption; COCO pretraining,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10602,include,in_scope,GMM via gradient descent; Gaussian Bayes classifier cost,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10603,include,in_scope,PCA not supervised,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10604,include,in_scope,Learning rate; dropout,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10605,include,in_scope,Preventing SQL injection,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10606,exclude,incorrect_key,DES round subkeys are 48 bits; key says 56,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10607,exclude,malformed_options,Options mix two incompatible answer formats; near-duplicate of 10761,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10608,include,in_scope,Optimal ternary-binary prefix code,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10609,include,in_scope,Chord finger targets; Chord family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10610,include,in_scope,Jacobson RTO computation,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10611,include,in_scope,Cascaded BSC capacity tends to 0,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10612,include,in_scope,Fading channel capacity 0 (info theory),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10613,include,in_scope,No leafless trees (0),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10614,exclude,code_writing,Debug BASIC program,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10615,exclude,code_writing,Choose FORTRAN function,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10616,include,in_scope,Row-major displacements; key verified,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10617,include,in_scope,Terminal keyboard/screen conventions (dated),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10618,include,in_scope,Scalability factors,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10619,exclude,code_execution,Python output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10620,include,in_scope,Access matrix storage,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10621,include,in_scope,Linear probing; key verified (3),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10622,include,in_scope,Paged virtual memory properties,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10623,include,in_scope,Monotone Boolean formulas,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10624,include,in_scope,Currying,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10625,include,in_scope,GC root set,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10626,include,in_scope,"CPU-bound send rate 100,000 B/s",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10627,include,in_scope,CNNs for image classification,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10628,include,in_scope,EM monotonicity; Q-learning model-free,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10629,include,in_scope,Linear SVM in 2D is a line,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10630,include,in_scope,L1 vs L2 sparsity; residual connections,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10631,include,in_scope,Kernel margins; BERT GELU,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10632,include,in_scope,Logistic-regression concavity; Bayes optimality,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10633,exclude,ambiguous_key,Added option C ('may decrease or increase testing error') is also true,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10634,include,in_scope,Detection IoU semantics (same stem as 10494 but distinct content),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10635,include,in_scope,TLS replay/impersonation; template pair with 10762,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10636,include,in_scope,Confidentiality definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10637,include,in_scope,Merkle-Damgard length extension,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10638,include,in_scope,SSL/HTTPS SoK claims (paper-specific),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10639,exclude,ambiguous_key,Session vs application layer both defensible,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10640,include,in_scope,Labelled forests 5*8^2=320; tree-counting family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10641,exclude,ambiguous_key,"Two shortest paths of length 3 ([4,1,2,0] and [4,3,2,0])",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10642,include,in_scope,Euler formula F=26; pair with 10433,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10643,include,in_scope,Vertex cover [3]; graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10644,exclude,out_of_scope,Pure probability (expected waiting time),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10645,include,in_scope,Slotted ALOHA throughput; key verified 0.452,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10646,include,in_scope,AWGN capacity with output-power constraint,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10647,include,in_scope,Buffers vs interrupts,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10648,exclude,incorrect_key,"Key J describes a compiler, not assembly language",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10649,exclude,missing_context,'Upgraded system' scenario missing from question,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10650,exclude,code_execution,Python expression value,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10651,include,in_scope,Storage estimate in terabytes,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10652,include,in_scope,Set of common divisors,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10653,include,in_scope,k-means centroids,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10654,include,in_scope,Terminating recursion requirements,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10655,include,in_scope,Quicksort complexity,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10656,include,in_scope,Horizontal microinstructions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10657,include,in_scope,Parallel assignment schedule,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10659,include,in_scope,Pipeline throughput vs latency,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10660,include,in_scope,Real-time instruction budget,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10661,include,in_scope,F1 and AUC uses,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10662,include,in_scope,KDE vs kernel regression; tree depth,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10663,include,in_scope,Bayes-net factorization,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10664,include,in_scope,ID3 optimality; density vs probability,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10665,include,in_scope,Boosting decision boundary; CV for iterations,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10666,exclude,incorrect_key,S1 is true and S2 false (F); key says D; option A malformed,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10667,include,in_scope,1-NN training error; MAP vs MLE,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10668,include,in_scope,HMM states; collaborative filtering,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10669,include,in_scope,ReLU/sigmoid gradients,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10670,include,in_scope,Identity convolution kernel,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10671,include,in_scope,Kerberos ticket expiration,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10672,include,in_scope,Iterative histogram threshold; key verified 4; pair with 10571,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10673,include,in_scope,"Vertex cover [2,4]; graph template family",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10674,exclude,out_of_scope,Signal sampling rate,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10675,include,in_scope,Triangle-free planar bound 2n-4; pair with 10502,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10676,include,in_scope,Shortest path (direct edge); graph template family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10677,exclude,tool_usage,C declaration syntax,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10678,exclude,code_writing,FORTRAN statement functions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10679,exclude,tool_usage,PL/I procedure rules,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10680,include,in_scope,Definition of debugging,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10681,include,in_scope,Queue/map/stack modeling,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10682,exclude,incorrect_key,Algorithm II is always correct (C); key D is wrong,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10683,exclude,code_execution,Java compareTo evaluation,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10684,include,in_scope,Class (static) vs instance variables,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10685,include,in_scope,Binary search questions for 1..1000,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10686,include,in_scope,Pipelining obstacles,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10687,include,in_scope,Recurrence O(log^2 N),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10688,include,in_scope,Ternary digits for 256 values,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10689,include,in_scope,Set-associative cache definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10690,include,in_scope,Gradient update cost O(D),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10691,include,in_scope,AdaBoost weights and weighted error,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10693,include,in_scope,Shallow trees underfit,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10694,include,in_scope,PCA vs SVD centering,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10695,exclude,ambiguous_key,'Boundary checks' vs 'buffer checks' both defensible,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10696,exclude,tool_usage,Nmap port-state list; E also a valid subset,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10697,include,in_scope,Random questions error probability,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10698,include,in_scope,CNN filter count 64,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10699,exclude,out_of_scope,Digital filter poles (signal processing),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10700,exclude,ambiguous_key,Key uses 2^30 bytes; decimal answer 448 near option G,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10701,include,in_scope,"Vertex cover [1,2]; graph template family",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10702,include,in_scope,Vertex cover on 13-node graph (long item); graph family,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10703,exclude,code_writing,Choose FORTRAN segment,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10704,exclude,tool_usage,C program skeleton,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10705,exclude,tool_usage,APL reduction operators,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10706,exclude,tool_usage,APL branch syntax,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10707,exclude,code_writing,Choose BASIC function,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10708,exclude,tool_usage,Dated job-stopping convention,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10709,exclude,incorrect_key,Key J lists 10000's complements in reversed order,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10710,include,in_scope,1's and 2's complements (multi-part),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10711,exclude,code_writing,Choose FORTRAN segment; option A truncated,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10712,include,in_scope,Packet transmission,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10713,include,in_scope,One passing test is insufficient,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10714,include,in_scope,Binary increment,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10715,exclude,code_execution,Effect of code changes,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10716,include,in_scope,Binary search on 120 items (7),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10717,exclude,code_execution,Python shift,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10718,include,in_scope,Boolean simplification,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10719,exclude,code_execution,Java method call result,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10720,exclude,code_execution,Python expression value,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10721,include,in_scope,Database query capability,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10722,exclude,code_execution,Python expression value,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10723,include,in_scope,TCP responsibility,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10724,exclude,ambiguous_key,xz and xyzy are also not generated; three correct options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10725,include,in_scope,Diskless vs local disk ratio 5/4,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10726,include,in_scope,Number of functions n^m,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10727,include,in_scope,Underfitting definition,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10728,include,in_scope,VGG kernel size; data-dependent init timing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10729,include,in_scope,Full joint parameters 2^4-1,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10730,exclude,ambiguous_key,Weak classifiers vs sampling with replacement both defensible,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10731,include,in_scope,Kernel width; structural-assumption family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10732,include,in_scope,Covariance structure; structural-assumption family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10733,include,in_scope,Joint entropy; moralization,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10734,include,in_scope,MLP parameter count; key verified 111021,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10735,exclude,missing_context,Refers to 'the following program' that is not shown,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10736,include,in_scope,Mutation-based fuzzing,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10737,include,in_scope,SYN scan half-open,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10738,exclude,ambiguous_key,Textbook-specific list; several near-equivalent options,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10739,exclude,out_of_scope,Signal phasor representation,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10740,exclude,out_of_scope,SNR in dB (signal processing),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10741,include,in_scope,Gray has no chrominance,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10742,include,in_scope,CSMA/CD minimum frame scaling,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10743,exclude,out_of_scope,Signal period; pair with 10739,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10744,include,in_scope,Pentagons on truncated icosahedron (Euler formula),1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10745,exclude,tool_usage,BAL debugging procedure,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10746,include,in_scope,One-to-one assembler definition,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10747,exclude,ambiguous_key,Depth convention ambiguous (D also defensible); odd formula,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10748,exclude,code_execution,FORTRAN program behavior,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10749,include,in_scope,Answerable data-set questions,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10750,exclude,incorrect_key,O(2^n) is largest; key O(n^2) from pre-expansion options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10751,exclude,code_execution,Python set output,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10752,include,in_scope,Interpolating polynomial degree n,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10753,include,in_scope,Deadlock prevention,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10754,include,in_scope,Direct vs indirect representation,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10755,exclude,ambiguous_key,E (<) implies G (<=); two correct options,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10756,include,in_scope,Two's-complement overflow; key verified D,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10757,exclude,out_of_scope,Pure conditional probability,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10758,include,in_scope,Availability 99.8%,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10759,include,in_scope,Regression and causality,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10760,include,in_scope,Lasso for feature selection,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10761,include,in_scope,Timing-attack optimizations (paper-specific); pair with 10607,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10762,include,in_scope,TLS tampering/eavesdropping; pair with 10635,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10763,include,in_scope,U2F properties,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10764,include,in_scope,Stack stores local variables,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10765,include,in_scope,24-bit RGB color count,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10766,include,in_scope,Noisy typewriter capacity log2(13),0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10767,include,in_scope,Minimum Hamming distance 3; pair with 10499,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10768,include,in_scope,Chord finger targets ('25' means 2^5); Chord family,1
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10769,include,in_scope,Shortest path on 15-node graph (long item); graph family,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10770,exclude,ambiguous_key,"Two shortest paths [2,8,10] and [2,6,10]",0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10771,include,in_scope,Slot collision fraction; key verified 0.572,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10772,exclude,tool_usage,PL/I character set,0
+b189ec765aa7ed75c8acfea42df31fdae71f97be:test:10773,exclude,tool_usage,PL/I array declaration,0

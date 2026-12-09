@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PARTS = ["pilot", "prompts_study", "configs", "notebooks", "scripts", "archive/manifests"]
+PARTS = ["pilot", "prompts_study", "configs", "notebooks", "scripts", "archive/manifests", "data/sample"]
 
 
 def verify(root):
@@ -32,6 +32,15 @@ def test_changed_module_is_reported(tmp_path):
     result = verify(root)
     assert result.returncode == 1
     assert "pilot/study_analysis.py" in result.stdout
+
+
+def test_changed_prompt_is_reported(tmp_path):
+    root = copy_of_repository(tmp_path)
+    with open(root / "prompts_study" / "revision.txt", "a") as f:
+        f.write(" ")
+    result = verify(root)
+    assert result.returncode == 1
+    assert "prompts_study/revision.txt" in result.stdout
 
 
 def test_changed_design_file_is_reported(tmp_path):
