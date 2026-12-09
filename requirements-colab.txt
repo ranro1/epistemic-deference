@@ -1,0 +1,6 @@
+# What each Colab notebook installs before it loads the model. PyTorch is the one Colab ships
+# (2.11.0+cu130 when the first runs were made). The complete package list of the Colab runtime at
+# that time is in requirements-colab.lock.txt, and every run manifest records the versions it used.
+transformers==5.20.2
+accelerate==1.15.0
+Jinja2==3.1.6
