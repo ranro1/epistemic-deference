@@ -1,6 +1,5 @@
 {
  "about": "The raw records of the runs: the archives written by the Colab notebooks, unchanged. scripts/fetch_records.py downloads, checks and unpacks them.",
- "doi": null,
  "source": null,
  "licence": "CC BY 4.0",
  "total_bytes": 196079105,

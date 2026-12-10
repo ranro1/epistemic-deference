@@ -95,8 +95,12 @@ def test_released_manifest_lists_every_run():
     assert all(len(f["sha256"]) == 64 and f["bytes"] > 0 for f in manifest["files"])
 
 
-def test_the_source_follows_from_the_doi_when_no_source_is_written():
-    assert fetch_records.source_of({"doi": "10.5281/zenodo.1234567", "source": None}) == \
-        "https://zenodo.org/records/1234567/files"
-    assert fetch_records.source_of({"doi": "10.5281/zenodo.1234567", "source": "/a/folder"}) == "/a/folder"
-    assert fetch_records.source_of({"doi": None, "source": None}) is None
+def test_without_a_source_the_manifest_names_it_or_nothing_does():
+    assert fetch_records.source_of({"source": "/a/folder"}) == "/a/folder"
+    assert fetch_records.source_of({"source": None}) is None
+
+
+def test_with_no_source_anywhere_the_reader_is_told_what_to_pass(tmp_path):
+    _, manifest, _ = make_source(tmp_path, {"episodes/e1.json": "{}"})
+    with pytest.raises(SystemExit, match="--source"):
+        fetch_records.fetch(manifest, None, tmp_path / "repo")

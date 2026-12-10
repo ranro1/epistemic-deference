@@ -100,16 +100,12 @@ def test_the_screening_rules_are_written_down():
         assert words in section, words
 
 
-def test_the_readme_says_whether_the_records_are_published():
-    """With no DOI in the manifest the README may not say that the records are published."""
-    import json
-    doi = json.loads((ROOT / "data" / "records_manifest.json").read_text(encoding="utf-8"))["doi"]
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    if doi:
-        assert f"https://doi.org/{doi}" in readme and "will be published" not in readme
-    else:
-        assert "are published on Zenodo" not in readme and "published separately" not in readme
-        assert "The records are not published yet." in readme
+def test_the_readme_does_not_say_that_the_records_are_published():
+    """The archives are kept outside the repository; the README says how to ask for them and what runs without."""
+    readme = " ".join((ROOT / "README.md").read_text(encoding="utf-8").split())      # Line breaks are not fixed.
+    assert "published" not in readme.split("## Records")[1].split("## Models and data")[0]
+    assert "available from the authors on request" in readme and "--source FOLDER" in readme
+    assert "Faculty advisor: Prof. Krishna Bathula" in readme
 
 
 def test_every_row_of_the_frozen_plans_is_in_a_table_of_the_readme():

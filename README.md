@@ -1,10 +1,12 @@
 # Epistemic Deference in Language Models: Track Record, Stated Confidence, and the Choice Set
 
-Ran Roffe and Krishna Bathula, Seidenberg School of CSIS, Pace University
+Ran Roffe\
+Faculty advisor: Prof. Krishna Bathula (kbathula@pace.edu)\
+Seidenberg School of CSIS, Pace University, New York, NY, USA
 
 This repository holds the code, the experiment designs, the analysis and a sample of the raw records
-of the study. The full records will be published on Zenodo (see [Records](#records)). Every number
-reported below can be recomputed from them on a CPU.
+of the study. The full records are kept outside the repository (see [Records](#records)). Every
+number reported below can be recomputed from them on a CPU.
 
 ## The study
 
@@ -288,7 +290,7 @@ when they are loaded. The commands below are run from the folder of the reposito
 
 ```bash
 python scripts/verify_frozen_code.py
-python scripts/fetch_records.py
+python scripts/fetch_records.py --source FOLDER
 python scripts/reproduce.py
 python scripts/make_tables.py
 python scripts/make_figures.py
@@ -306,11 +308,11 @@ the file in this repository. On a fresh clone it ends with:
 After `fetch_records.py` the same command also reads the manifests the runs wrote, and compares
 1,125 checksums in 73 files.
 
-`fetch_records.py` downloads 40 archives (196 MB, 692 MB when unpacked) and refuses an archive whose
-size or SHA-256 differs from `data/records_manifest.json`. The records are not published yet. Until
-their DOI is written in the manifest, `fetch_records.py` stops and says so, and `reproduce.py` and
-`make_tables.py` have no records to read. `verify_frozen_code.py`, `make_figures.py` and the tests
-run on a fresh clone.
+`fetch_records.py` reads the 40 record archives (196 MB, 692 MB when unpacked) from `FOLDER`, the
+folder that holds them, and refuses an archive whose size or SHA-256 differs from
+`data/records_manifest.json`. The archives are not in the repository (see [Records](#records)).
+Without them `verify_frozen_code.py`, `make_figures.py` and the tests run on a fresh clone, and
+`reproduce.py` and `make_tables.py` have no records to read.
 
 `reproduce.py` runs the analysis code of each run on its records and compares the result with the
 stored summary, number by number. It prints one line per run and takes about two minutes:
@@ -340,8 +342,9 @@ gives the steps.
 
 The records are the files the runs wrote: one JSON file per episode, with the saved conversation
 and, for every condition, the probability of each option label. 8,307 episodes and 296,987 model
-calls are stored. They will be published on Zenodo, and the DOI will be written here and in
-`data/records_manifest.json`.
+calls are stored, in 40 archives. The archives are kept outside the repository and are available
+from the authors on request: please open an issue. `data/records_manifest.json` lists the name, the
+size and the SHA-256 of every archive, so a copy can be checked.
 
 [docs/record_format.md](docs/record_format.md) describes every field. `data/sample/` holds three
 episodes of every run.

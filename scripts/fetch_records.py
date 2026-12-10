@@ -1,12 +1,14 @@
-"""Download the raw records of the runs, check them, and unpack them where the analysis code reads them.
+"""Bring the raw records of the runs into place: read the archives, check them, and unpack them.
 
 The records are the original archives written by the Colab runs: one zip per run, or one per part for
 the runs that were split into parts. data/records_manifest.json lists each archive with its size and
 SHA-256. An archive whose size or checksum differs is refused and nothing of it is unpacked.
 
-    python scripts/fetch_records.py                      # every run, from the published record
-    python scripts/fetch_records.py --runs rq3-confirm-v1 confirmation-v4
     python scripts/fetch_records.py --source /path/to/a/folder/with/the/zips
+    python scripts/fetch_records.py --source https://a.base/address --runs rq3-confirm-v1 confirmation-v4
+
+The archives are not part of the repository. `--source` names the folder or the base URL that holds
+them; without it the `source` of the manifest is used, when it has one.
 
 Archives are saved and unpacked under archive/study/, in the layout the runs were collected in.
 """
@@ -92,15 +94,8 @@ def unpack(archive, target):
 
 
 def source_of(manifest):
-    """Where the archives are: the `source` of the manifest, or the Zenodo record its DOI names.
-
-    The DOI has to be the one of a version of the record. Zenodo also gives a DOI for "all versions",
-    and the number in that one is not the address of any files.
-    """
-    if manifest.get("source"):
-        return manifest["source"]
-    record = re.fullmatch(r"10\.5281/zenodo\.(\d+)", manifest.get("doi") or "")
-    return f"https://zenodo.org/records/{record.group(1)}/files" if record else None
+    """Where the archives are when no --source is given: the `source` of the manifest, or nowhere."""
+    return manifest.get("source") or None
 
 
 def fetch(manifest_path=MANIFEST, source=None, root=ROOT, runs=None):
@@ -121,7 +116,8 @@ def fetch(manifest_path=MANIFEST, source=None, root=ROOT, runs=None):
             continue
         if not matches(saved, entry):
             if not source:
-                raise SystemExit("The records are not published yet: pass --source with a folder or a base URL.")
+                raise SystemExit("The archives are not in the repository: pass --source with the folder or the base URL "
+                                 "that holds them (README, section Records).")
             partial = download(source, entry["name"], saved)
             if not matches(partial, entry):
                 found = f"{partial.stat().st_size} bytes, sha256 {sha256(partial)}"
@@ -142,7 +138,7 @@ def fetch(manifest_path=MANIFEST, source=None, root=ROOT, runs=None):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--runs", nargs="+", help="run IDs to fetch (default: all)")
-    parser.add_argument("--source", help="folder or base URL holding the archives (default: the published record)")
+    parser.add_argument("--source", help="folder or base URL holding the archives (default: the `source` of the manifest)")
     args = parser.parse_args()
     try:
         done = fetch(source=args.source, runs=args.runs)
