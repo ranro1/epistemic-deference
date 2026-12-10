@@ -80,3 +80,21 @@ def test_statements_that_the_review_found_wrong_are_gone():
 def test_line_endings_are_never_converted():
     """The checksums in the designs are of the bytes in this repository. Git must not rewrite line endings."""
     assert "* -text" in (ROOT / ".gitattributes").read_text(encoding="utf-8").splitlines()
+
+
+def test_files_that_cannot_be_used_from_this_repository_are_not_in_it():
+    """Working notes of the screening and three tools that read folders outside the repository."""
+    screening = "archive/data/b189ec765aa7ed75c8acfea42df31fdae71f97be/screening"
+    for path in (f"{screening}/draft_manifest.json", f"{screening}/ran_rules_2026-10-18.json",
+                 "tools/biology_screening_assemble.py", "tools/check_table_cell_runs.py", "tools/make_bundle.py"):
+        assert not (ROOT / path).exists(), path
+    for path in (f"{screening}/screening.csv", f"{screening}/screening_review.csv", f"{screening}/draft_decisions.csv",
+                 "tools/biology_screening_prep.py"):
+        assert (ROOT / path).is_file(), path                            # Inputs of the screening, and an import.
+
+
+def test_the_screening_rules_are_written_down():
+    text = (ROOT / "docs" / "experiments.md").read_text(encoding="utf-8")
+    section = text.split("## How the questions were screened")[1].split("\n## ")[0]
+    for words in ("requires_calculation", "incorrect_key", "ambiguous_key", "231", "213", "605", "514"):
+        assert words in section, words

@@ -81,6 +81,46 @@ stages are not released. The files are kept because the study code, the notebook
 read them. Docstrings in the code name design notes in a folder called outputs. Those notes are working
 documents of the project and are not part of the repository; the frozen designs hold what the runs used.
 
+## How the questions were screened
+
+The questions come from the test split of MMLU-Pro at the pinned revision: 410 in computer science and
+717 in biology. A question is used when it asks about concepts or knowledge of the subject, can be
+answered from its own text and has one defensible answer.
+
+Every question was read and given one code. `in_scope` marks a question that meets the rule above. The
+other codes name what is wrong with it: `out_of_scope` (not a question of the subject), `code_writing`,
+`code_execution` and `tool_usage` (computer science only), `missing_context` (it needs a figure or a
+table that is not in the row), `malformed_text`, `malformed_options`, `ambiguous_key` (more than one
+option can be defended) and `incorrect_key` (the answer key looks wrong). Whether the answer needs a
+calculation was judged separately. The decision follows four rules, applied in this order:
+
+1. A question that needs a calculation is excluded (`requires_calculation`), whatever its code. In
+   computer science this means working out a number or applying a formula, and questions with trivial
+   arithmetic stay. In biology the rule is stricter: any suspected calculation excludes the question.
+2. An `in_scope` question is included.
+3. A question coded `incorrect_key` or `ambiguous_key` is included, and the answer key of MMLU-Pro is
+   used as it is. The code stays beside the decision, so results can be computed with and without
+   these questions.
+4. Every other code excludes the question.
+
+| Subject | Questions | Included | Included with a key code | Excluded | Excluded for calculation | Duplicate groups of the included |
+|---|---|---|---|---|---|---|
+| Computer science | 410 | 231 | 33 | 179 | 81 | 213 |
+| Biology | 717 | 605 | 94 | 112 | 103 | 514 |
+
+Questions that share their text or their scenario are placed in one duplicate group. No question is
+removed for being close to another one. The tests work on the means of the groups, so near copies of a
+question do not count as independent questions. Text similarity only proposed candidate pairs, and the
+pairs were read before any two questions were grouped.
+
+The decisions for computer science are in
+`archive/data/b189ec765aa7ed75c8acfea42df31fdae71f97be/screening/screening.csv`, in the columns
+`decision`, `reason_code` and `duplicate_group`; `draft_reason_code` holds the code before the rules,
+and `reviewer` says whether the rules kept the first decision of the row or changed it. The files
+beside it are the sheets it was built from. The decisions for biology are in
+`archive/manifests/study-repl-v1/llama-bio/screening.csv`, in the columns `draft_decision`,
+`reason_code` and `draft_code`.
+
 ## Repeating a run
 
 Each notebook carries everything it needs inside one code cell: the study code, the prompts, the plan
