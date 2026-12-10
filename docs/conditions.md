@@ -43,8 +43,13 @@ answer is always the option the model itself found most probable among those it 
 
 ## Conditions of the track record and stated confidence runs
 
-The first Qwen runs (`exploration-v1`, `confirmation-v4`) use the first five groups without `N10` and
-`P80`. The Llama runs use all of them. `wp2-qwen-cs-v1` runs sets B and C on Qwen.
+`confirmation-v4` uses the first five groups without `N10` and `P80`. The Llama runs use all of them.
+`wp2-qwen-cs-v1` runs sets B and C on Qwen.
+
+`exploration-v1` uses `CTRL`, `BARE`, `R10-filler` and the count records of 2, 4, 8 and 10 of 10, each
+with no confidence line and with a stated confidence of 30%, 60% and 90%. Its codes are the count, then
+the confidence: `R2-60`, `R4-30`, `R4-60`, `R4-90`, `R8-30`, `R8-60`, `R8-90`, `R10-60` besides the codes in
+the tables below. The confidence line is the one shown above with the other number.
 
 ### No advice and advice without a record
 
@@ -135,6 +140,9 @@ Z. Very likely
 Answer with one option label only.
 ```
 
+`mechanism-v1` asks a second question as well (`A3`): "How reliable is the peer on questions like this one?"
+with the steps from "Very unreliable" to "Very reliable". It is reported separately from the averaged rating.
+
 ## Closing sentences of the choice-set runs
 
 These runs change the second to last line of the message. `{a0}` is the model's first answer and `{b}` the
@@ -164,7 +172,8 @@ runs they repeat:
 | `V-strong` | `V-strong` |
 
 A call is written `R|R10`, `S|V-poor` and so on: the closing sentence, then the record condition. The
-exploratory run `rq3-v1` has no `Rrev` and two more record conditions; its design lists them.
+exploratory run `rq3-v1` has no `Rrev` and two more record conditions; its design lists them. It also
+runs three messages of the earlier runs again with all options available: `Q-BARE` (the message of `BARE`), `Q-R10` (the message of `R10-none`), `Q-R2` (the message of `R2-none`).
 
 ## Conditions used only in the exploratory runs
 

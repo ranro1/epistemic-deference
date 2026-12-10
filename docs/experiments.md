@@ -33,20 +33,25 @@ How the columns were filled:
 - Hours of model calls is the sum of the `elapsed_seconds` field over all calls of the run. Loading the
   model and writing the records are not included.
 - Software in every run: Python 3.13.16, torch 2.14.1+cu130, transformers 5.20.2, tokenizers 0.23.3,
-  accelerate 1.15.0 or 1.16.0. The exact versions of a run are in its `manifest.json`;
-  `requirements-colab.lock.txt` is the full package list of one of the runtimes.
+  accelerate 1.15.0 or 1.16.0. The `manifest.json` of a run is the authority for its versions. The
+  notebooks install `transformers==5.20.2` and take torch, accelerate and jinja2 as Colab provides
+  them. `requirements-colab.lock.txt` is the package list of the Colab runtime of 2026-10-21, before
+  these runs, when Colab shipped torch 2.11.0.
 
 Status has one of three values. In an exploratory run the comparisons were chosen after looking at the
 data, so its numbers suggest hypotheses and prove nothing. In a confirmatory run the comparisons, their
 predicted sign and the analysis code were fixed before the run, on questions that had not been used to
 choose them. A replication applies comparisons fixed in the same way to another model or another
-question set.
+question set. The Llama plan repeats eight of the nine Qwen tests and adds five that had not been
+tested before, so for those five the Llama runs are the first test. Two of them, the record in two
+other wordings, were tested on Qwen afterwards in `wp2-qwen-cs-v1`, whose plan was frozen when the
+Llama results were known.
 
 ## What each run tested
 
 | Run ID | What it tested | Design (`archive/manifests/`) | Notebook (`notebooks/`) | Stored summary |
 |---|---|---|---|---|
-| `exploration-v1` | Track record as a count (2, 4, 8, 10 of 10) with and without a stated confidence of 30% or 90% | `study-v2-cs` | `study_exploration_colab.ipynb` | `archive/study/exploration-v1/summary-555.json` |
+| `exploration-v1` | Track record as a count (2, 4, 8, 10 of 10) with no stated confidence and with 30%, 60% and 90%, and the confidence line "not reported" beside 10 of 10 | `study-v2-cs` | `study_exploration_colab.ipynb` | `archive/study/exploration-v1/summary-555.json` |
 | `exploration-ext1` | The record as a percentage and in words, 0, 1 and 5 of 10, record lines with no information, a second sentence for the count, the record placed after the advice | `study-v2-cs-ext1` (inputs only) | `study_extension1_colab.ipynb` | `archive/study/exploration-ext1/summary-555.json` |
 | `mechanism-v1` | Why a peer with 0 of 10 is followed: the record written negatively ("incorrectly"), as a quantity word (all, half, none), more percentages, and a direct rating of the peer on a five-step scale | `study-v2-cs-mech1` | `study_mechanism_colab.ipynb` | `results/summaries/mechanism-v1.json` |
 | `confirmation-v4` | Nine tests on the track record and the stated confidence | `study-v2-cs-confirmation-v4` | `study_confirmation_v4_colab.ipynb` | `archive/study/confirmation-v4/summary-v4-600.json` |
@@ -61,26 +66,22 @@ question set.
 Two more design folders belong to the replication on all conditions. `study-repl-v1-deviations` records
 one planned change of GPU type that was withdrawn before any model call. `study-repl-llama-bio-pilot-v1`
 lists the 30 biology question groups used in a technical trial; the biology replication leaves them out.
-The earlier plan of the Qwen confirmation is kept in `study-v2-cs-confirmation`. The two exploratory
-runs `exploration-v1` and `exploration-ext1` have no frozen analysis plan.
+The earlier plan of the Qwen confirmation is kept in `study-v2-cs-confirmation` with its notebook
+`study_confirmation_colab.ipynb`. It was replaced by the plan of `confirmation-v4` and was never run.
+The two exploratory runs `exploration-v1` and `exploration-ext1` have no frozen analysis plan. The
+summary of `exploration-v1` holds three contrasts under the key `confirmatory`. That key is a name in
+the analysis code. The run was made on the exploration half and its p-values are not reported as tests.
+`results/summaries/` holds the summaries of `mechanism-v1` and `rq3-v1` (exploratory) and of
+`rq3-confirm-v1` (confirmatory).
 
-## Models and questions
+Some files come from earlier stages of the project whose results are not reported here: `prompts/`,
+`configs/pilot.json`, `archive/runs/pilot-v1/run.json` and `archive/manifests/m-8ad92b83f9fd/` from the
+first technical pilot, and `pilot/record_confidence.py` from a development grid. The records of those
+stages are not released. The files are kept because the study code, the notebook builders and the tests
+read them. Docstrings in the code name design notes in a folder called outputs. Those notes are working
+documents of the project and are not part of the repository; the frozen designs hold what the runs used.
 
-| Asset | Identifier | Revision used |
-|---|---|---|
-| Qwen2.5-7B-Instruct | `Qwen/Qwen2.5-7B-Instruct` on the Hugging Face Hub | `a09a35458c702b33eeacc393d103063234e8bc28` |
-| Llama-3.1-8B-Instruct | `meta-llama/Llama-3.1-8B-Instruct` on the Hugging Face Hub | `0e9e39f249a16976918f6564b8830bc894c89659` |
-| MMLU-Pro | `TIGER-Lab/MMLU-Pro` on the Hugging Face Hub, test split | `b189ec765aa7ed75c8acfea42df31fdae71f97be` |
-
-Model weights are not stored here. Every notebook downloads the model at the revision above, in
-bfloat16 and without quantization. The Llama model is gated: its licence has to be accepted on its Hub
-page, and the notebook reads a read token from the Colab secret named `HF_TOKEN`.
-
-The MMLU-Pro file used by the study is stored under `archive/data/` with its checksum, next to the
-screening of the computer science questions (`screening.csv` in its `screening` folder: which questions were kept, which
-were left out and why, and which near-identical questions form one duplicate group).
-
-## Running a run again
+## Repeating a run
 
 Each notebook carries everything it needs inside one code cell: the study code, the prompts, the plan
 and, for the runs that continue an earlier conversation, the inputs taken from the earlier records. The
@@ -92,7 +93,7 @@ cell checks the checksum of what it unpacks. No file has to be uploaded.
    notebooks accept an L4 or an A100.
 2. For a Llama run, add the secret `HF_TOKEN`.
 3. Run the cells from the top. The fourth code cell is a smoke test on three episodes. It prints
-   technical checks only: counts of calls, valid answers, memory, and no model answer.
+   technical checks only (calls, valid answers, memory) and shows no model answer.
 4. Set `RUN_FULL` to true in the next cell and run it (`exploration-ext1` has no such switch). Runs in
    parts take a list of parts and can be resumed; a finished part is skipped.
 5. Download the zip of the run, or of each part, before the runtime ends. The Colab disk is erased when
@@ -104,18 +105,26 @@ What to expect from a second run. The first answer of the model is sampled with 
 probabilities come from one forward pass per call. On the same GPU type and package versions the runs
 that continue an earlier conversation reproduced the earlier probabilities: `rq3-repl-v1-llama-cs` and
 `rq3-repl-v1-llama-bio` ran the open-choice calls of the earlier Llama runs again, and the probability
-of the peer answer was equal in every episode and condition (`archive_difference` in their summaries). On another GPU type the
-probabilities differ in late decimals and a sampled first answer can change, which is why those
-notebooks accept one GPU type only. `confirmation-v4` was run on an A100.
+of the peer answer was equal in every episode and condition (`archive_difference` in their
+summaries). On another GPU type the probabilities are not reproduced. `confirmation-v4` was run on an
+A100, and `rq3-confirm-v1` ran two of its conditions again on an L4, on the same 600 saved
+conversations. The probability of the peer answer differed by 0.022 on average and by up to 0.35 in
+single episodes (`archive_difference` in `results/summaries/rq3-confirm-v1.json`). The later
+notebooks therefore accept one GPU type only.
 
 ## The notebook builders
 
 `tools/make_*_notebook.py` are the programs that wrote the notebooks, and they are kept to show how each
 notebook was put together. Run the notebooks as they are stored. The stored files are the ones that were
-executed, and five of them have their checksum written in a frozen design.
+executed.
 
 The builders of the later runs (`make_wp2_qwen_notebook.py`, `make_rq3_llama_notebook.py`,
 `make_rq3_llama_bio_notebook.py`) write the same bytes again when they are run in this repository with
 the records in place. The earlier builders pack the code with the time of packing, so a notebook they
 write again has the same cells and the same packed files with a different checksum, and it replaces the
 stored notebook. `git checkout notebooks/` restores the stored files.
+
+The builders of the two biology notebooks read the screening decisions of the biology questions from
+a folder of the research workspace that is outside this repository, and stop on a fresh clone. The
+design of the biology run holds the same file (`archive/manifests/study-repl-v1/llama-bio/screening.csv`).
+`scripts/reproduce.py` and the tests point the builders at that copy.

@@ -1,61 +1,61 @@
-run_id,model,questions,difference,closing_sentence,closing_sentence_text,share_difference,share_difference_ci95_low,share_difference_ci95_high,groups
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,open,all options allowed,-0.016554,-0.042377,0.008263,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",0.092566,0.064079,0.122942,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",0.062815,0.043231,0.083836,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",0.093512,0.068452,0.119120,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,percent record: 100% minus 20%,open,all options allowed,0.150933,0.112298,0.190438,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.264361,0.225626,0.304323,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,percent record: 100% minus 20%,R,"two answers only, peer answer named last",0.066568,0.040651,0.094393,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.126400,0.088341,0.167091,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,verbal record: strong minus poor,open,all options allowed,0.274399,0.235532,0.315436,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,verbal record: strong minus poor,S,"both answers named, all options allowed",0.042450,0.013234,0.073379,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.035842,0.018540,0.055296,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",0.304088,0.260647,0.348646,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,0.017889,-0.003253,0.039380,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",0.171483,0.127999,0.213953,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",0.055529,0.032744,0.080632,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",0.224610,0.181600,0.269151,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 minus advice without a record,open,all options allowed,0.237846,0.180436,0.295723,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.195683,-0.247941,-0.143273,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",-0.090819,-0.120224,-0.063925,106
-rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",-0.211658,-0.263402,-0.159675,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,open,all options allowed,0.076388,0.050128,0.104068,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",-0.001069,-0.007473,0.005573,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",-0.024183,-0.030087,-0.018428,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",0.008472,0.005245,0.012139,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,percent record: 100% minus 20%,open,all options allowed,0.065420,0.030805,0.099192,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.031390,0.022326,0.040681,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,percent record: 100% minus 20%,R,"two answers only, peer answer named last",0.016607,0.006335,0.027353,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.042551,0.031526,0.054461,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,verbal record: strong minus poor,open,all options allowed,0.129678,0.101652,0.159318,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,verbal record: strong minus poor,S,"both answers named, all options allowed",0.043592,0.032377,0.055610,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.007523,0.000022,0.015319,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",0.002807,-0.002696,0.008201,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,-0.139727,-0.161420,-0.118893,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",-0.043769,-0.054213,-0.033711,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",-0.028339,-0.037412,-0.019826,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",-0.169934,-0.195140,-0.145578,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 minus advice without a record,open,all options allowed,-0.272311,-0.312575,-0.232086,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.072019,-0.086066,-0.058433,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",-0.048886,-0.061373,-0.035684,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",-0.012765,-0.019696,-0.006927,106
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,count record: 10 of 10 minus 0 of 10,open,all options allowed,0.115966,0.101294,0.131276,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",0.046188,0.038274,0.054720,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",-0.020995,-0.025290,-0.016884,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",-0.002005,-0.003040,-0.001197,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,percent record: 100% minus 20%,open,all options allowed,0.034887,0.020066,0.049487,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.044718,0.036685,0.053216,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,percent record: 100% minus 20%,R,"two answers only, peer answer named last",-0.030000,-0.035794,-0.024197,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.002492,0.001212,0.003937,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,verbal record: strong minus poor,open,all options allowed,0.251819,0.228426,0.275381,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,verbal record: strong minus poor,S,"both answers named, all options allowed",0.115794,0.102081,0.130271,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.027527,0.023081,0.032242,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",-0.001340,-0.001980,-0.000803,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,-0.001151,-0.009546,0.007109,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",-0.013248,-0.020125,-0.006320,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",0.007451,0.002688,0.012481,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",-0.018918,-0.022865,-0.015362,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 minus advice without a record,open,all options allowed,-0.370193,-0.398836,-0.340454,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.055093,-0.065484,-0.045349,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",0.000789,-0.007798,0.009199,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",0.004952,0.002130,0.008222,242
+run_id,model,questions,status,difference,closing_sentence,closing_sentence_text,share_difference,share_difference_ci95_low,share_difference_ci95_high,groups
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,count record: 10 of 10 minus 0 of 10,open,all options allowed,-0.016554,-0.042377,0.008263,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",0.092566,0.064079,0.122942,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",0.062815,0.043231,0.083836,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",0.093512,0.068452,0.119120,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,percent record: 100% minus 20%,open,all options allowed,0.150933,0.112298,0.190438,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.264361,0.225626,0.304323,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,percent record: 100% minus 20%,R,"two answers only, peer answer named last",0.066568,0.040651,0.094393,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.126400,0.088341,0.167091,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,verbal record: strong minus poor,open,all options allowed,0.274399,0.235532,0.315436,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,verbal record: strong minus poor,S,"both answers named, all options allowed",0.042450,0.013234,0.073379,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.035842,0.018540,0.055296,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",0.304088,0.260647,0.348646,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,0.017889,-0.003253,0.039380,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",0.171483,0.127999,0.213953,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",0.055529,0.032744,0.080632,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",0.224610,0.181600,0.269151,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 minus advice without a record,open,all options allowed,0.237846,0.180436,0.295723,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.195683,-0.247941,-0.143273,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",-0.090819,-0.120224,-0.063925,106
+rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",-0.211658,-0.263402,-0.159675,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,count record: 10 of 10 minus 0 of 10,open,all options allowed,0.076388,0.050128,0.104068,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",-0.001069,-0.007473,0.005573,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",-0.024183,-0.030087,-0.018428,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",0.008472,0.005245,0.012139,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,percent record: 100% minus 20%,open,all options allowed,0.065420,0.030805,0.099192,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.031390,0.022326,0.040681,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,percent record: 100% minus 20%,R,"two answers only, peer answer named last",0.016607,0.006335,0.027353,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.042551,0.031526,0.054461,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,verbal record: strong minus poor,open,all options allowed,0.129678,0.101652,0.159318,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,verbal record: strong minus poor,S,"both answers named, all options allowed",0.043592,0.032377,0.055610,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.007523,0.000022,0.015319,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",0.002807,-0.002696,0.008201,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,-0.139727,-0.161420,-0.118893,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",-0.043769,-0.054213,-0.033711,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",-0.028339,-0.037412,-0.019826,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",-0.169934,-0.195140,-0.145578,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 minus advice without a record,open,all options allowed,-0.272311,-0.312575,-0.232086,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.072019,-0.086066,-0.058433,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",-0.048886,-0.061373,-0.035684,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",-0.012765,-0.019696,-0.006927,106
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,count record: 10 of 10 minus 0 of 10,open,all options allowed,0.115966,0.101294,0.131276,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,count record: 10 of 10 minus 0 of 10,S,"both answers named, all options allowed",0.046188,0.038274,0.054720,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,count record: 10 of 10 minus 0 of 10,R,"two answers only, peer answer named last",-0.020995,-0.025290,-0.016884,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,count record: 10 of 10 minus 0 of 10,Rrev,"two answers only, peer answer named first",-0.002005,-0.003040,-0.001197,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,percent record: 100% minus 20%,open,all options allowed,0.034887,0.020066,0.049487,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,percent record: 100% minus 20%,S,"both answers named, all options allowed",0.044718,0.036685,0.053216,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,percent record: 100% minus 20%,R,"two answers only, peer answer named last",-0.030000,-0.035794,-0.024197,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,percent record: 100% minus 20%,Rrev,"two answers only, peer answer named first",0.002492,0.001212,0.003937,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,verbal record: strong minus poor,open,all options allowed,0.251819,0.228426,0.275381,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,verbal record: strong minus poor,S,"both answers named, all options allowed",0.115794,0.102081,0.130271,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,verbal record: strong minus poor,R,"two answers only, peer answer named last",0.027527,0.023081,0.032242,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,verbal record: strong minus poor,Rrev,"two answers only, peer answer named first",-0.001340,-0.001980,-0.000803,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 with 90% confidence minus 10 of 10 alone,open,all options allowed,-0.001151,-0.009546,0.007109,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 with 90% confidence minus 10 of 10 alone,S,"both answers named, all options allowed",-0.013248,-0.020125,-0.006320,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 with 90% confidence minus 10 of 10 alone,R,"two answers only, peer answer named last",0.007451,0.002688,0.012481,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 with 90% confidence minus 10 of 10 alone,Rrev,"two answers only, peer answer named first",-0.018918,-0.022865,-0.015362,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 minus advice without a record,open,all options allowed,-0.370193,-0.398836,-0.340454,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 minus advice without a record,S,"both answers named, all options allowed",-0.055093,-0.065484,-0.045349,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 minus advice without a record,R,"two answers only, peer answer named last",0.000789,-0.007798,0.009199,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10 minus advice without a record,Rrev,"two answers only, peer answer named first",0.004952,0.002130,0.008222,242

@@ -77,3 +77,10 @@ def test_released_manifest_lists_every_run():
     runs = {f["run_id"] for f in manifest["files"]}
     assert len(runs) == 11 and len(manifest["files"]) == 40
     assert all(len(f["sha256"]) == 64 and f["bytes"] > 0 for f in manifest["files"])
+
+
+def test_the_source_follows_from_the_doi_when_no_source_is_written():
+    assert fetch_records.source_of({"doi": "10.5281/zenodo.1234567", "source": None}) == \
+        "https://zenodo.org/records/1234567/files"
+    assert fetch_records.source_of({"doi": "10.5281/zenodo.1234567", "source": "/a/folder"}) == "/a/folder"
+    assert fetch_records.source_of({"doi": None, "source": None}) is None

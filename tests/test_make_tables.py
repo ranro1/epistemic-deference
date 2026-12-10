@@ -47,3 +47,21 @@ def test_tested_contrasts_are_the_numbers_of_the_stored_summaries():
 def test_no_public_text_in_the_tables_uses_the_internal_question_labels():
     texts = [t for _, t, _ in tables.CONTRASTS.values()] + list(tables.CONFIDENCE_CONTRASTS) + list(tables.GAPS)
     assert not [t for t in texts if "rq" in t.lower().split() or "RQ" in t]
+
+
+def test_every_row_of_every_table_carries_the_status_of_its_run(tmp_path, monkeypatch):
+    """A reader of one CSV must see whether its rows come from a confirmatory or a replication run."""
+    monkeypatch.setattr(tables, "OUT", tmp_path)
+    tables.write("example", [{"run_id": "confirmation-v4", "model": "m", "questions": "q", "value": 1.0},
+                             {"run_id": "rq3-repl-v1-llama-bio", "model": "m", "questions": "q", "value": 2.0}])
+    lines = (tmp_path / "example.csv").read_text().splitlines()
+    assert lines[0] == "run_id,model,questions,status,value"
+    assert lines[1].split(",")[3] == "confirmatory" and lines[2].split(",")[3] == "replication"
+
+
+def test_the_stored_tables_have_a_status_in_every_row():
+    import csv
+    for path in sorted((ROOT / "results" / "tables").glob("*.csv")):
+        with open(path, newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        assert rows and all(r.get("status") in ("confirmatory", "replication") for r in rows), path.name

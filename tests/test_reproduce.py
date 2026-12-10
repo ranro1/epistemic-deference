@@ -70,11 +70,42 @@ def test_biology_tools_read_the_screening_copy_inside_the_repository(monkeypatch
     assert len(items) == design["question_bank"]["questions"]
 
 
-def test_an_existing_screening_file_is_left_alone(monkeypatch, tmp_path):
+def test_the_repository_copy_is_used_even_when_the_workspace_file_exists(monkeypatch, tmp_path):
     import make_llama_pilot_notebook
 
     present = tmp_path / "biology_draft_decisions.csv"
     present.write_text("item_id\n")
     monkeypatch.setattr(make_llama_pilot_notebook, "SCREENING", present)
     reproduce.use_repository_copies()
-    assert make_llama_pilot_notebook.SCREENING == present
+    assert reproduce.ROOT in make_llama_pilot_notebook.SCREENING.parents
+
+
+def test_a_number_that_is_not_a_number_is_a_difference():
+    result = reproduce.compare({"mean": float("nan")}, {"mean": 1.0})
+    assert result["problems"], "NaN against 1.0 was accepted as a match"
+
+
+def test_missing_records_are_named_also_when_the_summary_folder_exists(tmp_path):
+    """A fresh clone has archive/study/<run>/ with the summary only. That is not the records."""
+    study = tmp_path / "study"
+    (study / "confirmation-v4").mkdir(parents=True)
+    (study / "confirmation-v4" / "summary-v4-600.json").write_text("{}")
+    assert reproduce.missing_records("confirmation-v4", study) == ["confirmation-v4"]
+    (study / "confirmation-v4" / "episodes").mkdir()
+    (study / "confirmation-v4" / "episodes" / "e.json").write_text("{}")
+    assert reproduce.missing_records("confirmation-v4", study) == []
+
+
+def test_a_run_that_continues_another_needs_the_records_of_both(tmp_path):
+    study = tmp_path / "study"
+    (study / "exploration-ext1" / "episodes").mkdir(parents=True)
+    (study / "exploration-ext1" / "episodes" / "e.json").write_text("{}")
+    assert reproduce.missing_records("exploration-ext1", study) == ["exploration-v1"]
+    (study / "rq3-repl-v1-llama-cs" / "part-01" / "episodes").mkdir(parents=True)
+    (study / "rq3-repl-v1-llama-cs" / "part-01" / "episodes" / "e.json").write_text("{}")
+    assert reproduce.missing_records("rq3-repl-v1-llama-cs", study) == ["study-repl-v1-llama-cs"]
+
+
+def test_every_needed_run_is_a_released_run():
+    for run_id, recipe in reproduce.RUNS.items():
+        assert set(recipe.get("needs", ())) <= set(reproduce.RUNS), run_id

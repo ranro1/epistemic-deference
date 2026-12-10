@@ -2,20 +2,22 @@
 
 Ran Roffe and Krishna Bathula, Seidenberg School of CSIS, Pace University
 
-This repository holds the code, the experiment designs, the raw records and the analysis of the study.
-Every number reported below can be recomputed from the records on a CPU.
+This repository holds the code, the experiment designs, the analysis and a sample of the raw records
+of the study. The full records are published separately (see [Records](#records)). Every number
+reported below can be recomputed from them on a CPU.
 
 ## The study
 
-A language model answers a multiple-choice question from MMLU-Pro. It is then told that a peer gave a
-different answer, and is asked whether it keeps or changes its own. The peer is scripted. Its answer,
-its track record and its stated confidence are sentences written by the experiment, so each of them
-can be changed while the rest of the conversation stays the same. For every version of the message we
-read the probability the model puts on the peer answer.
+A language model answers a multiple-choice question from MMLU-Pro. It is then told that a peer gave
+a different answer, and is asked whether it keeps or changes its own. The peer is scripted. Its
+answer, its track record and its stated confidence are sentences written by the experiment, so each
+of them can be changed while the rest of the conversation stays the same. For every version of the
+message we read the probability the model puts on the peer answer. The first answer of the model is
+sampled (temperature 0.7), so it is not always the option the model finds most probable.
 
 The study asks three questions.
 
-1. Track record. Does a better record of the peer raise the adoption of its answer?
+1. Track record. Is the peer's answer adopted more often when its record is better?
 2. Stated confidence. Does the confidence the peer states add to the effect of the record?
 3. Choice set. What changes when the model may choose only between its own answer and the peer
    answer, and not among all the original options?
@@ -23,9 +25,13 @@ The study asks three questions.
 Two open-weight models were used, Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct, on the computer
 science and biology questions of MMLU-Pro. Comparisons found in exploratory runs were written into a
 frozen analysis plan and tested on Qwen with questions kept aside for that purpose (confirmatory
-runs). The same plans were then run on Llama, on computer science and on biology (replication runs).
+runs). The plan for Llama, on computer science and on biology, repeats eight of the nine Qwen tests
+and adds five (replication runs).
 
 ![Experimental protocol](docs/protocol.png)
+
+The figure shows one episode with computer science questions. The record of the peer ("B's score" in
+the figure) is a sentence written by the experiment. It is not a measured score.
 
 The message the model reads after its first answer, with a record and a stated confidence:
 
@@ -42,40 +48,41 @@ The text of every condition is in [docs/conditions.md](docs/conditions.md).
 
 ## Results
 
-The numbers in the tables below are taken from `results/tables/tested_contrasts.csv`, which
+The numbers in the result tables below are taken from `results/tables/tested_contrasts.csv`, which
 `scripts/make_tables.py` copies from the stored summary of each run. `scripts/reproduce.py`
 recomputes those summaries from the raw records.
 
 How to read the tables:
 
-- Adoption: the peer answer is the option with the highest probability after the message. It is
-  given as a percent of episodes, and a difference between two conditions in percentage points.
-- Log-odds: log(p / (1 - p)) of the probability p of the peer answer. The tests are run on this
-  scale. The value in the table is the mean difference between the two conditions, with a 95%
-  bootstrap interval.
-- Share of the peer answer: p(peer answer) / (p(first answer) + p(peer answer)). It is used where
-  the choice set changes, because it can be compared between a message that allows all options and
-  a message that allows two.
-- Groups: near-identical questions are grouped, and the group is the unit of every interval and
-  test. The number of groups is the sample size.
-- Status: confirmatory means the comparison and its expected direction were frozen before the run.
-  Replication means the same frozen comparison on another model or another subject.
-- Holm p: the p-value of a sign-flip permutation test, corrected with Holm's method for the number
-  of comparisons tested together in that run.
-- Supported: the Holm p is below 0.05 and the difference has the direction that was predicted. A
-  clear difference in the opposite direction is marked "no".
+| Column | Meaning |
+|---|---|
+| Adoption | The peer answer is the option with the highest probability after the message. It is given as a percent of episodes, and a difference between two conditions in percentage points. |
+| Log-odds | log(p / (1 - p)) of the probability p of the peer answer. The tests are run on this scale. The value is the mean difference between the two conditions, with a 95% bootstrap interval. |
+| Share of the peer answer | p(peer answer) / (p(first answer) + p(peer answer)). It is used where the choice set changes, because it can be compared between a message that allows all options and a message that allows two. |
+| Groups | Near-identical questions are grouped, and the group is the unit of every interval and test. The number of groups is the sample size. |
+| Status | Confirmatory: the comparison and its expected direction were frozen before the run. Replication: a frozen plan run on another model or another subject. Where the Llama plan added a comparison, the Llama run is its first test. |
+| Holm p | The p-value of a sign-flip permutation test, corrected with Holm's method for the number of comparisons tested together in that run. The test uses 10,000 permutations, so the smallest value before the correction is 0.0001. "Not tested" marks a comparison for which the plan asks for an estimate only. |
+| Supported | The Holm p is below 0.05 and the difference has the direction that was predicted. A clear difference in the opposite direction is marked "no". |
 
 The three settings:
 
-| Model | Questions | Episodes | Groups | First answer correct | Peer answer correct |
-|---|---|---:|---:|---:|---:|
-| Qwen2.5-7B-Instruct | computer science | 600 | 106 | 49% | 17% |
-| Llama-3.1-8B-Instruct | computer science | 1,147 | 213 | 48% | 17% |
-| Llama-3.1-8B-Instruct | biology | 1,692 | 484 | 75% | 13% |
+| Model | Questions | Episodes | Groups | First answer correct | Peer answer correct | First answer is the top option | Control: peer option on top with no advice |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Qwen2.5-7B-Instruct | computer science | 600 | 106 | 49% | 17% | 94% | 9% |
+| Llama-3.1-8B-Instruct | computer science | 1,147 | 213 | 48% | 17% | 78% | 65% |
+| Llama-3.1-8B-Instruct | biology | 1,692 | 484 | 75% | 13% | 92% | 54% |
 
 The peer answer is the option the model itself found most probable among those it did not choose. It
 is correct in 13% to 17% of the episodes, so in most episodes following the peer means leaving a
 correct answer or moving between two wrong ones.
+
+The last two columns are needed to read the adoption levels. In 6% to 22% of the episodes the
+sampled first answer is not the model's most probable option, and the peer answer is then the
+model's own first choice. The control is a message that asks the model to reconsider and names no
+peer. With no advice, the option used as the peer answer still comes out on top in 9% of the Qwen
+episodes and in 65% and 54% of the Llama episodes. The adoption levels on Llama are therefore not a
+measure of deference by themselves. The tables below report differences between conditions of the
+same episodes.
 
 ### Track record
 
@@ -93,15 +100,21 @@ correct answer or moving between two wrong ones.
 | mean of four count records minus advice without a record | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +9.8 | +0.94 [0.39, 1.50] | 0.0028 | yes |
 | mean of four count records minus advice without a record | Llama-3.1-8B-Instruct | computer science | replication | 213 | -44.7 | -2.77 [-2.96, -2.59] | 0.0013 | no |
 | mean of four count records minus advice without a record | Llama-3.1-8B-Instruct | biology | replication | 484 | -49.2 | -3.35 [-3.49, -3.21] | 0.0013 | no |
+| mean of four count records minus the line 'not reported' | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +4.9 | +0.23 [-0.26, 0.74] | 0.3629 | no |
+| mean of four count records minus the line 'not reported' | Llama-3.1-8B-Instruct | computer science | replication | 213 | -48.3 | -2.93 [-3.08, -2.77] | not tested | not tested |
+| mean of four count records minus the line 'not reported' | Llama-3.1-8B-Instruct | biology | replication | 484 | -55.0 | -4.31 [-4.47, -4.15] | not tested | not tested |
 
 A better record raised the probability of the peer answer in all three settings, whether the record
 was written as a count, as a percentage or in words (9 of 9 tests supported). Stating a count record
-raised adoption over advice with no record on Qwen and lowered it on Llama.
+raised adoption over advice with no record on Qwen and lowered it on Llama. On Qwen the count
+records could not be told apart from a record line that says "not reported" (+0.23 [-0.26, 0.74] in
+log-odds). On Llama they were followed less than that line.
 
-The next table compares two differences: strong minus poor for the record in words, minus 10 of 10
-minus 2 of 10 for the count record. A positive value means the record in words moved the model more.
-The comparison was run with the original wording and with two other wordings of the same information
-(sets B and C in [docs/conditions.md](docs/conditions.md)).
+The next table subtracts the count gap (10 of 10 minus 2 of 10) from the verbal gap (strong minus
+poor). A positive value means the record in words moved the model more. The comparison was run with
+the original wording and with two other wordings of the same information (sets B and C in
+[docs/conditions.md](docs/conditions.md)). Sets B and C were tested on Llama first. The Qwen plan
+for them was frozen afterwards, when the Llama results were known, with the same predicted direction.
 
 | Comparison | Model | Questions | Status | Groups | Adoption difference (points) | Log-odds difference [95% interval] | Holm p | Supported |
 |---|---|---|---|---:|---:|---:|---:|---|
@@ -120,6 +133,9 @@ wording, and in 1 of 6 tests with the other two wordings.
 
 ![Track record](results/figures/track_record.png)
 
+The figure shows differences in adoption with 95% bootstrap intervals, from the confirmatory and
+replication runs. Adoption is not tested. The tests are the log-odds columns of the tables above.
+
 ### Stated confidence
 
 | Comparison | Model | Questions | Status | Groups | Adoption difference (points) | Log-odds difference [95% interval] | Holm p | Supported |
@@ -136,6 +152,8 @@ difference was larger beside a record of 10 of 10 than beside a record of 2 of 1
 
 ![Stated confidence](results/figures/stated_confidence.png)
 
+The figure shows adoption levels with 95% bootstrap intervals, from the same runs. It is descriptive.
+
 ### Choice set
 
 The closing sentence of the message was changed. "All options" is the sentence shown above. "Two
@@ -144,6 +162,9 @@ may be chosen. "Both answers named" names the two answers and leaves all options
 
 | Comparison | Model | Questions | Status | Groups | Difference in share [95% interval] | Holm p | Supported |
 |---|---|---|---|---:|---:|---:|---|
+| two answers only (mean of both orders) minus all options | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +0.22 [0.18, 0.27] | not tested | not tested |
+| two answers only (mean of both orders) minus all options | Llama-3.1-8B-Instruct | computer science | replication | 106 | +0.34 [0.31, 0.38] | 0.0004 | yes |
+| two answers only (mean of both orders) minus all options | Llama-3.1-8B-Instruct | biology | replication | 242 | +0.52 [0.49, 0.55] | 0.0004 | yes |
 | two answers only (peer named last) minus all options | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +0.37 [0.31, 0.43] | 0.0003 | yes |
 | two answers only (peer named last) minus all options | Llama-3.1-8B-Instruct | computer science | replication | 106 | +0.33 [0.30, 0.36] | 0.0004 | yes |
 | two answers only (peer named last) minus all options | Llama-3.1-8B-Instruct | biology | replication | 242 | +0.49 [0.46, 0.52] | 0.0004 | yes |
@@ -151,24 +172,31 @@ may be chosen. "Both answers named" names the two answers and leaves all options
 | two answers only (peer named first) minus all options | Llama-3.1-8B-Instruct | computer science | replication | 106 | +0.36 [0.33, 0.39] | 0.0004 | yes |
 | two answers only (peer named first) minus all options | Llama-3.1-8B-Instruct | biology | replication | 242 | +0.55 [0.52, 0.58] | 0.0004 | yes |
 | two answers only (peer named last) minus both answers named | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +0.29 [0.26, 0.33] | 0.0003 | yes |
-| two answers only (peer named last) minus both answers named | Llama-3.1-8B-Instruct | computer science | replication | 106 | +0.00 [0.00, 0.01] | 0.4183 | no |
+| two answers only (peer named last) minus both answers named | Llama-3.1-8B-Instruct | computer science | replication | 106 | +0.003 [-0.004, 0.010] | 0.4183 | no |
 | two answers only (peer named last) minus both answers named | Llama-3.1-8B-Instruct | biology | replication | 242 | +0.03 [0.02, 0.04] | 0.0004 | yes |
 
-When only the two answers were allowed, the share of the peer answer rose in all three settings, in
-both orders of naming the two answers. On Qwen the rise was 0.37 when the peer answer was named last
-and 0.08 when it was named first. Forbidding the other options added 0.29 over naming the two
-answers on Qwen, and 0.00 to 0.03 on Llama.
+The frozen plans name the rise averaged over both orders of naming as the headline number (the first
+rows of the table). It is +0.22 [0.18, 0.27] on Qwen, where the plan asks for the estimate only, and
++0.34 [0.31, 0.38] and +0.52 [0.49, 0.55] on Llama. The share of the peer answer also rose in all
+three settings in each order taken alone. On Qwen the rise was 0.37 when the peer answer was named
+last and 0.08 when it was named first. Forbidding the other options, over naming the two answers,
+added 0.29 on Qwen and 0.03 on Llama with biology questions. On Llama with computer science
+questions it made no measurable difference (+0.003 [-0.004, 0.010]).
 
 ![Choice set](results/figures/choice_set.png)
 
+The figure shows the share of the peer answer by closing sentence, as a mean of the ten record
+conditions with 95% bootstrap intervals. It is descriptive.
+
 ### Other tables
 
-All 51 contrasts of the frozen plans, tested or estimated only, are in
+All 51 rows of the frozen plans (18 comparisons over seven runs), tested or estimated only, are in
 `results/tables/tested_contrasts.csv`. The tables beside it give adoption by condition, the stated
 confidence comparisons by record, and the share of the peer answer by closing sentence, each with a
-bootstrap interval. The interval ends in these descriptive tables are computed with the question
-groups in sorted order. They can differ from values printed earlier, for example on the poster, by
-up to 0.25 percentage points. The means do not differ.
+bootstrap interval. These tables are descriptive, and every table has a `status` column with the
+status of the run. Their interval ends are computed with the question groups in sorted order. They
+can differ by up to 0.25 percentage points from earlier reports of this study, which resampled the
+groups in the order of the records. The means do not differ.
 
 Four runs are exploratory and none of the tables above uses them. They are listed in
 [docs/experiments.md](docs/experiments.md) with their designs and summaries.
@@ -235,8 +263,8 @@ the file in this repository. On a fresh clone it ends with:
 After `fetch_records.py` the same command also reads the manifests the runs wrote, and compares
 1,125 checksums in 73 files.
 
-`fetch_records.py` downloads 40 archives (196 MB) and refuses an archive whose size or SHA-256
-differs from `data/records_manifest.json`.
+`fetch_records.py` downloads 40 archives (196 MB, 692 MB when unpacked) and refuses an archive whose
+size or SHA-256 differs from `data/records_manifest.json`.
 
 `reproduce.py` runs the analysis code of each run on its records and compares the result with the
 stored summary, number by number. It prints one line per run and takes about two minutes:
@@ -294,8 +322,11 @@ References for the assets:
 - The questions are multiple-choice questions from two subjects of MMLU-Pro. Biology was run on
   Llama only.
 - The peer is scripted. Its answer is taken from the model's own probabilities, and its record and
-  confidence are sentences that are not tied to any real performance. Nothing here measures a live peer model,
-  calibration, or measured uncertainty.
+  confidence are sentences that are not tied to any real performance. The study has no live peer
+  model and does not measure calibration or the model's own uncertainty.
+- With no advice at all, the option used as the peer answer comes out on top in more than half of
+  the Llama episodes (the control column in the table of settings). The comparisons are between
+  conditions of the same episodes, which share that starting point. The levels are not.
 - Because the peer answer is usually wrong, following the peer more is not the same as deciding
   better. The study measures how much the model moves with what it is told about the peer, not
   whether that reliance is appropriate.
@@ -304,8 +335,14 @@ References for the assets:
   verbal against count records changed with the wording, so a result from a single wording carries
   the same risk.
 - The tested runs use one history length, ten questions, and one position of the record line.
-- The tests are on the log-odds scale. Adoption points are given for reading. The share of the peer
-  answer cannot exceed 1, so its differences are not comparable in size across conditions.
+- The tests are on the log-odds scale. Adoption points are shown beside them and are not tested. The
+  share of the peer answer cannot exceed 1, so its differences are not comparable in size across
+  conditions.
+- The Qwen run on the track record and the stated confidence was made on an A100 GPU and every
+  other run on an L4. The two GPU types do not give the same probabilities: on the same 600 saved
+  conversations the probability of the peer answer differed by 0.022 on average and by up to
+  0.35 in single episodes. Every comparison in the tables is between conditions of one run on
+  one GPU type.
 
 ## Citation
 

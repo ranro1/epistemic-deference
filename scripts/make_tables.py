@@ -109,7 +109,12 @@ def columns(prefix, est, scale=1.0, positive=False):
 
 
 def write(name, rows):
+    """Write one table. Every row gets the status of its run (confirmatory or replication) after `questions`."""
     OUT.mkdir(parents=True, exist_ok=True)
+    if "status" not in rows[0]:
+        rows = [{k: v for key, value in row.items()
+                 for k, v in ([(key, value), ("status", SUMMARIES[row["run_id"]][2])] if key == "questions"
+                              else [(key, value)])} for row in rows]
     fields = list(rows[0])
     with open(OUT / f"{name}.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
@@ -275,7 +280,7 @@ def stated_confidence_contrasts():
                 for scale, (key, factor) in SCALES.items():
                     est = estimate(part, weighted(weights, key))
                     rows.append({"run_id": run_id, "model": model, "questions": questions, "contrast": name,
-                                 "status": status if subset == "all episodes" else "descriptive",
+                                 "kind": status if subset == "all episodes" else "descriptive",
                                  "episodes": subset, "scale": scale, **columns("difference", est, factor),
                                  "groups": est["groups"]})
     return rows

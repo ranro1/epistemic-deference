@@ -1,4 +1,5 @@
 """The README and the pages in docs/ point only at files that exist, and keep to the naming rules."""
+import json
 import re
 from pathlib import Path
 
@@ -42,3 +43,40 @@ def test_plain_text_rules(page):
     assert "—" not in text and "–" not in text and "·" not in text, "dash or middle-dot separator"
     if page.name == "README.md":
         assert not re.search(r"rq ?[1-3]", text, re.I), "internal question label in the README"
+
+
+def test_every_condition_code_in_the_records_is_explained():
+    """Each call of an episode is named by condition codes. docs/conditions.md has to explain all of them."""
+    codes = set()
+    for path in (ROOT / "data" / "sample").rglob("episodes/*.json"):
+        for key in json.loads(path.read_text(encoding="utf-8"))["calls"]:
+            if not re.fullmatch(r"h\d\d|target", key):
+                codes.update(key.split("|"))
+    text = (ROOT / "docs" / "conditions.md").read_text(encoding="utf-8")
+    missing = sorted(code for code in codes if f"`{code}`" not in text)
+    assert not missing, f"condition codes in the records that docs/conditions.md does not explain: {missing}"
+
+
+def test_readme_reports_the_headline_and_the_controls_of_the_plans():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "mean of both orders" in text, "the headline estimate of the choice-set plans"
+    assert "minus the line 'not reported'" in text, "the control contrast beside the count record"
+    assert "with no advice" in text, "the control condition without a peer"
+    limits = text.split("## Limits")[1].split("## Citation")[0]
+    assert "A100" in limits and "L4" in limits, "the GPU types of the runs"
+    assert "docs/protocol.png)\n\nThe figure" in text, "a caption under the protocol figure"
+
+
+def test_statements_that_the_review_found_wrong_are_gone():
+    experiments = (ROOT / "docs" / "experiments.md").read_text(encoding="utf-8")
+    assert "late decimals" not in experiments and "five of them" not in experiments
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "the raw records and the analysis" not in readme            # The repository holds a sample of them.
+    assert "The same plans were then run on Llama" not in readme       # The Llama plan adds five tests.
+    colab = (ROOT / "requirements-colab.txt").read_text(encoding="utf-8")
+    assert "when the first runs were made" not in colab and "accelerate==" not in colab
+
+
+def test_line_endings_are_never_converted():
+    """The checksums in the designs are of the bytes in this repository. Git must not rewrite line endings."""
+    assert "* -text" in (ROOT / ".gitattributes").read_text(encoding="utf-8").splitlines()

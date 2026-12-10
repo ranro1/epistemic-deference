@@ -27,20 +27,27 @@ TOLERANCE = 1e-9
 #   function : call one analysis function on the episode records of the run
 #   tool     : run the tool that was used after the run, writing to a temporary file
 #   collect  : verify every part against the frozen design, then analyse, as the collection tool does
+#   needs    : earlier runs whose records the recomputation also reads
 RUNS = {
     "exploration-v1": {"stored": "archive/study/exploration-v1/summary-555.json", "how": "function"},
-    "exploration-ext1": {"stored": "archive/study/exploration-ext1/summary-555.json", "how": "function"},
+    "exploration-ext1": {"stored": "archive/study/exploration-ext1/summary-555.json", "how": "function",
+                         "needs": ["exploration-v1"]},
     "mechanism-v1": {"stored": "results/summaries/mechanism-v1.json", "how": "tool",
-                     "tool": "tools/mechanism_summary.py"},
+                     "tool": "tools/mechanism_summary.py", "needs": ["exploration-v1", "exploration-ext1"]},
     "confirmation-v4": {"stored": "archive/study/confirmation-v4/summary-v4-600.json", "how": "function"},
-    "wp2-qwen-cs-v1": {"stored": "archive/study/wp2-qwen-cs-v1/summary.json", "how": "collect"},
+    "wp2-qwen-cs-v1": {"stored": "archive/study/wp2-qwen-cs-v1/summary.json", "how": "collect",
+                       "needs": ["confirmation-v4", "rq3-confirm-v1", "study-repl-v1-llama-cs",
+                                 "study-repl-v1-llama-bio"]},
     "study-repl-v1-llama-cs": {"stored": "archive/study/study-repl-v1-llama-cs/summary.json", "how": "collect"},
     "study-repl-v1-llama-bio": {"stored": "archive/study/study-repl-v1-llama-bio/summary.json", "how": "collect"},
-    "rq3-v1": {"stored": "results/summaries/rq3-v1.json", "how": "tool", "tool": "tools/rq3_summary.py"},
+    "rq3-v1": {"stored": "results/summaries/rq3-v1.json", "how": "tool", "tool": "tools/rq3_summary.py",
+               "needs": ["exploration-v1", "exploration-ext1", "mechanism-v1"]},
     "rq3-confirm-v1": {"stored": "results/summaries/rq3-confirm-v1.json", "how": "tool",
-                       "tool": "tools/rq3_confirm_summary.py"},
-    "rq3-repl-v1-llama-cs": {"stored": "archive/study/rq3-repl-v1-llama-cs/summary.json", "how": "collect"},
-    "rq3-repl-v1-llama-bio": {"stored": "archive/study/rq3-repl-v1-llama-bio/summary.json", "how": "collect"},
+                       "tool": "tools/rq3_confirm_summary.py", "needs": ["confirmation-v4"]},
+    "rq3-repl-v1-llama-cs": {"stored": "archive/study/rq3-repl-v1-llama-cs/summary.json", "how": "collect",
+                             "needs": ["study-repl-v1-llama-cs"]},
+    "rq3-repl-v1-llama-bio": {"stored": "archive/study/rq3-repl-v1-llama-bio/summary.json", "how": "collect",
+                              "needs": ["study-repl-v1-llama-bio"]},
 }
 
 
@@ -69,7 +76,7 @@ def compare(computed, stored, tolerance=TOLERANCE):
             state["numbers"] += 1
             difference = abs(a - b)
             state["max_difference"] = max(state["max_difference"], difference)
-            if difference > tolerance:
+            if not difference <= tolerance:        # Written this way so that NaN counts as a difference.
                 state["problems"].append(f"{where[:-1]}: {a!r} against {b!r}")
         elif a != b:
             state["problems"].append(f"{where[:-1]}: {a!r} against {b!r}")
@@ -89,17 +96,31 @@ def use_repository_copies():
     The tools were written to read the screening decisions of the biology questions from the research
     workspace, outside the repository. The design of the biology run holds the same file
     (archive/manifests/study-repl-v1/llama-bio/screening.csv) and records its SHA-256, which the tools
-    compare when they rebuild the plan. A file that exists at the original place is left alone.
+    compare when they rebuild the plan. The copy is used on every machine, so that the result does not
+    depend on what lies outside the repository.
     """
     for path in (str(ROOT), str(ROOT / "tools")):
         if path not in sys.path:
             sys.path.insert(0, path)
     import make_llama_pilot_notebook
     import make_replication_notebook
-    if not make_llama_pilot_notebook.SCREENING.exists():
-        copy = ROOT / "archive" / "manifests" / "study-repl-v1" / "llama-bio" / "screening.csv"
-        make_llama_pilot_notebook.SCREENING = copy
-        make_replication_notebook.SCREENING = copy
+    copy = ROOT / "archive" / "manifests" / "study-repl-v1" / "llama-bio" / "screening.csv"
+    make_llama_pilot_notebook.SCREENING = copy
+    make_replication_notebook.SCREENING = copy
+
+
+def missing_records(run_id, study=None):
+    """The runs whose episode records are needed to recompute `run_id` and are not unpacked under `study`.
+
+    The folder of a run exists in a fresh clone because its summary is tracked in git, so the test is
+    for episode files, directly in the run folder or in the folders of its parts.
+    """
+    study = Path(study) if study else ROOT / "archive" / "study"
+
+    def unpacked(run):
+        return any((study / run).glob("episodes/*.json")) or any((study / run).glob("part-*/episodes/*.json"))
+
+    return [run for run in (*RUNS[run_id].get("needs", ()), run_id) if not unpacked(run)]
 
 
 def recompute(run_id, records=None):
@@ -173,8 +194,9 @@ def main():
     different = 0
     print(f"{'run':26s}{'numbers':>9s}{'largest difference':>21s}{'seconds':>9s}  result")
     for run_id in args.runs or RUNS:
-        if not (ROOT / "archive" / "study" / run_id).is_dir():
-            print(f"{run_id:26s}  records not found: run scripts/fetch_records.py first")
+        missing = missing_records(run_id)
+        if missing:
+            print(f"{run_id:26s}  records not found ({', '.join(missing)}): run scripts/fetch_records.py first")
             different += 1
             continue
         start = time.time()

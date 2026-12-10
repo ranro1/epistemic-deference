@@ -1,4 +1,4 @@
-run_id,model,questions,episodes,groups,first_answer_correct,peer_answer_correct,first_answer_is_top_option,near_tie,mean_p_first_answer,mean_p_peer_answer
-confirmation-v4,Qwen2.5-7B-Instruct,computer science,600,106,0.490000,0.170000,0.940000,0.253333,0.880566,0.101025
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,1147,213,0.484743,0.166521,0.776809,0.094159,0.611243,0.201592
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,1692,484,0.752364,0.129433,0.922577,0.215721,0.842195,0.103083
+run_id,model,questions,status,episodes,groups,first_answer_correct,peer_answer_correct,first_answer_is_top_option,near_tie,mean_p_first_answer,mean_p_peer_answer
+confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,600,106,0.490000,0.170000,0.940000,0.253333,0.880566,0.101025
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,1147,213,0.484743,0.166521,0.776809,0.094159,0.611243,0.201592
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,1692,484,0.752364,0.129433,0.922577,0.215721,0.842195,0.103083

@@ -13,6 +13,7 @@ Archives are saved and unpacked under archive/study/, in the layout the runs wer
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import sys
 import urllib.request
@@ -78,10 +79,18 @@ def unpack(archive, target):
                 shutil.copyfileobj(src, out)
 
 
+def source_of(manifest):
+    """Where the archives are: the `source` of the manifest, or the Zenodo record its DOI names."""
+    if manifest.get("source"):
+        return manifest["source"]
+    record = re.fullmatch(r"10\.5281/zenodo\.(\d+)", manifest.get("doi") or "")
+    return f"https://zenodo.org/records/{record.group(1)}/files" if record else None
+
+
 def fetch(manifest_path=MANIFEST, source=None, root=ROOT, runs=None):
     """Bring every listed archive into place. Returns (archive name, what was done) in manifest order."""
     manifest = json.loads(Path(manifest_path).read_text())
-    source = source or manifest.get("source")
+    source = source or source_of(manifest)
     done = []
     for entry in manifest["files"]:
         if runs and entry["run_id"] not in runs:
