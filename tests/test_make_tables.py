@@ -11,19 +11,31 @@ tables = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(tables)
 
 
-def test_estimate_is_the_mean_over_groups_of_the_mean_over_episodes():
-    records = [{"duplicate_group": "g1", "v": 1.0}, {"duplicate_group": "g1", "v": 0.0},
-               {"duplicate_group": "g1", "v": 0.0}, {"duplicate_group": "g2", "v": 1.0},
-               {"duplicate_group": "g3", "v": None}]
+def record(group, question, v):
+    return {"duplicate_group": group, "target_item_id": question, "v": v}
+
+
+def test_estimate_averages_episodes_per_question_and_then_questions_per_group():
+    """The rule of the frozen analysis (pilot.study_analysis.group_means): episode, question, duplicate group."""
+    records = [record("g1", "q1", 1.0), record("g1", "q1", 0.0), record("g1", "q1", 0.0),
+               record("g1", "q2", 1.0),                       # A second question of the same group.
+               record("g2", "q3", 1.0), record("g3", "q4", None)]
     est = tables.estimate(records, lambda e: e["v"])
     assert est["groups"] == 2                                   # The episode without a value forms no group.
-    assert est["mean"] == pytest.approx((1 / 3 + 1) / 2)        # Not 2 / 4, the mean over episodes.
+    assert est["mean"] == pytest.approx(((1 / 3 + 1) / 2 + 1) / 2)   # Not (2 / 4 + 1) / 2, episodes pooled per group.
     assert est["low"] <= est["mean"] <= est["high"]
     assert est["positive"] == 1.0
 
 
+def test_estimate_reads_the_question_of_both_kinds_of_record():
+    main = [{"duplicate_group": "g1", "episode": {"target_item_id": "q1"}, "v": 1.0},
+            {"duplicate_group": "g1", "episode": {"target_item_id": "q1"}, "v": 0.0},
+            {"duplicate_group": "g1", "episode": {"target_item_id": "q2"}, "v": 1.0}]
+    assert tables.estimate(main, lambda e: e["v"])["mean"] == pytest.approx(0.75)
+
+
 def test_estimate_does_not_depend_on_the_order_of_the_records():
-    records = [{"duplicate_group": f"g{i % 7}", "v": float(i % 3)} for i in range(40)]
+    records = [record(f"g{i % 7}", f"q{i % 11}", float(i % 3)) for i in range(40)]
     assert tables.estimate(records, lambda e: e["v"]) == tables.estimate(records[::-1], lambda e: e["v"])
 
 
@@ -65,3 +77,30 @@ def test_the_stored_tables_have_a_status_in_every_row():
         with open(path, newline="", encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
         assert rows and all(r.get("status") in ("confirmatory", "replication") for r in rows), path.name
+
+
+def committed(name):
+    import csv
+    with open(ROOT / "results" / "tables" / f"{name}.csv", newline="", encoding="utf-8") as f:
+        return list(csv.DictReader(f))
+
+
+def test_the_descriptive_tables_give_the_numbers_of_the_stored_summaries_where_both_report_one_quantity():
+    """Needs no records: it reads the committed tables. A second rule of averaging would show here."""
+    tested = {(r["run_id"], r["identifier"]): r for r in committed("tested_contrasts")}
+    formats = {"count": "rq1_record_level", "percent": "percent_level", "words": "words_level"}
+    compared = 0
+    for r in committed("track_record_gaps"):
+        stored = tested.get((r["run_id"], formats[r["record_format"]])) if r["wording_set"] == "A" else None
+        if stored:
+            assert float(r["adoption_difference_points"]) == pytest.approx(float(stored["adoption_points"]), abs=2e-6), r
+            compared += 1
+    assert compared == 9
+    by_text = {(r["run_id"], r["contrast"]): r for r in committed("tested_contrasts") if r["section"] == "choice set"}
+    compared = 0
+    for r in committed("choice_set_gaps"):
+        stored = by_text.get((r["run_id"], r["difference"]))
+        if stored and r["condition"] == tables.POOLED and r["measure"] == "share of the peer answer":
+            assert float(r["value"]) == pytest.approx(float(stored["mean"]), abs=2e-6), r
+            compared += 1
+    assert compared >= 9

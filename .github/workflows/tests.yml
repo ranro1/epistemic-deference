@@ -4,6 +4,9 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   tests:
     runs-on: ubuntu-latest
@@ -21,3 +24,9 @@ jobs:
         run: python -m pytest -q
         env:
           HF_HUB_OFFLINE: "1"
+      - name: Copy the table of tested comparisons from the stored summaries again; it must not change
+        run: |
+          python scripts/make_tables.py --only tested_contrasts
+          git diff --exit-code -- results/tables
+      - name: Draw the figures from the tables
+        run: python scripts/make_figures.py

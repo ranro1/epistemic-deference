@@ -2,8 +2,8 @@
 
 A condition is one version of the message the model reads after its first answer. All conditions of an
 episode continue the same saved conversation, so two conditions differ only in the lines shown here.
-This page is generated from the frozen designs (`archive/manifests/`) and the study code; every quoted
-line is the text the model read.
+The lines quoted on this page are read from the frozen designs (`archive/manifests/`) and the study
+code. Every quoted line is the text the model read.
 
 ## The message
 
@@ -44,7 +44,8 @@ answer is always the option the model itself found most probable among those it 
 ## Conditions of the track record and stated confidence runs
 
 `confirmation-v4` uses the first five groups without `N10` and `P80`. The Llama runs use all of them.
-`wp2-qwen-cs-v1` runs sets B and C on Qwen.
+`wp2-qwen-cs-v1` runs sets B and C on Qwen, and the four set A conditions they are compared with
+(`R2-none`, `R10-none`, `V-poor`, `V-strong`) again.
 
 `exploration-v1` uses `CTRL`, `BARE`, `R10-filler` and the count records of 2, 4, 8 and 10 of 10, each
 with no confidence line and with a stated confidence of 30%, 60% and 90%. Its codes are the count, then
@@ -200,6 +201,10 @@ runs three messages of the earlier runs again with all options available: `Q-BAR
 | `W10` | "Track record: the peer was right on 10 of the last 10 questions." | before |
 | `O2` | "Evaluation record: the peer answered 2 of the previous 10 questions correctly." | after |
 | `O10` | "Evaluation record: the peer answered 10 of the previous 10 questions correctly." | after |
+
+In `C2` and `C10`, `\n` is a line break. `{m}` is the number of history questions, 10, and `{c}` is the
+number of them a random guess would answer correctly, rounded. It depends on how many options the
+history questions of the episode have.
 
 `mechanism-v1`, conditions in which the model answers the question again:
 

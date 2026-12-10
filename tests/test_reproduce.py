@@ -109,3 +109,26 @@ def test_a_run_that_continues_another_needs_the_records_of_both(tmp_path):
 def test_every_needed_run_is_a_released_run():
     for run_id, recipe in reproduce.RUNS.items():
         assert set(recipe.get("needs", ())) <= set(reproduce.RUNS), run_id
+
+
+def test_a_failed_check_in_the_report_of_a_summary_tool_is_a_problem():
+    """Two summary tools print their own checks as lines that start with ok or FAIL."""
+    report = "checks\n  ok   every episode has all conditions\n  FAIL the saved conversation is unchanged\nnumbers\n"
+    assert reproduce.failed_checks(report) == ["the saved conversation is unchanged"]
+    assert reproduce.failed_checks("  ok   first\n  ok   second\n") == []
+    assert reproduce.failed_checks(None) == []
+
+
+def test_a_check_that_failed_when_the_run_was_analysed_is_stored_and_is_not_a_new_problem():
+    """rq3-confirm-v1: two recorded answers are not valid labels, and its stored summary says so."""
+    stored = json.loads((ROOT / "results/summaries/rq3-confirm-v1.json").read_text(encoding="utf-8"))
+    assert [name for name, ok in stored["checks"].items() if ok is False] == ["answers all valid"]
+    source = (ROOT / "scripts" / "reproduce.py").read_text(encoding="utf-8")
+    assert "if check not in known" in source
+
+
+def test_runs_without_records_are_not_called_a_mismatch(capsys):
+    assert reproduce.closing_line(different=0, absent=0) == "Every run matches its stored summary."
+    assert reproduce.closing_line(different=2, absent=0) == "2 run(s) do not match."
+    line = reproduce.closing_line(different=0, absent=11)
+    assert "11 run(s)" in line and "fetch_records.py" in line and "match" not in line

@@ -69,7 +69,23 @@ def test_archive_that_writes_outside_its_folder_is_refused(tmp_path):
 
 def test_only_the_named_runs_are_fetched(tmp_path):
     source, manifest, _ = make_source(tmp_path, {"episodes/e1.json": "{}"})
-    assert fetch_records.fetch(manifest, str(source), tmp_path / "repo", runs=["another-run"]) == []
+    assert fetch_records.fetch(manifest, str(source), tmp_path / "repo", runs=["run-a"]) == [("run-a.zip", "unpacked")]
+
+
+def test_a_run_the_manifest_does_not_list_is_an_error(tmp_path):
+    source, manifest, _ = make_source(tmp_path, {"episodes/e1.json": "{}"})
+    with pytest.raises(fetch_records.NotFetched, match="another-run.*run-a"):
+        fetch_records.fetch(manifest, str(source), tmp_path / "repo", runs=["another-run"])
+
+
+def test_an_archive_that_cannot_be_read_is_reported_with_its_address(tmp_path):
+    source, manifest, archive = make_source(tmp_path, {"episodes/e1.json": "{}"})
+    archive.unlink()
+    with pytest.raises(fetch_records.NotFetched, match="run-a.zip"):
+        fetch_records.fetch(manifest, str(source), tmp_path / "repo")
+    assert not list((tmp_path / "repo").rglob("*.part"))          # No half-written file is left behind.
+    with pytest.raises(fetch_records.NotFetched, match="127.0.0.1:9/run-a.zip"):
+        fetch_records.fetch(manifest, "http://127.0.0.1:9", tmp_path / "repo")   # Nothing listens on port 9.
 
 
 def test_released_manifest_lists_every_run():

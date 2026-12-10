@@ -67,7 +67,7 @@ def test_readme_reports_the_headline_and_the_controls_of_the_plans():
     assert "docs/protocol.png)\n\nThe figure" in text, "a caption under the protocol figure"
 
 
-def test_statements_that_the_review_found_wrong_are_gone():
+def test_statements_corrected_before_the_release_stay_out():
     experiments = (ROOT / "docs" / "experiments.md").read_text(encoding="utf-8")
     assert "late decimals" not in experiments and "five of them" not in experiments
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -98,3 +98,26 @@ def test_the_screening_rules_are_written_down():
     section = text.split("## How the questions were screened")[1].split("\n## ")[0]
     for words in ("requires_calculation", "incorrect_key", "ambiguous_key", "231", "213", "605", "514"):
         assert words in section, words
+
+
+def test_the_readme_says_whether_the_records_are_published():
+    """With no DOI in the manifest the README may not say that the records are published."""
+    import json
+    doi = json.loads((ROOT / "data" / "records_manifest.json").read_text(encoding="utf-8"))["doi"]
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    if doi:
+        assert f"https://doi.org/{doi}" in readme and "will be published" not in readme
+    else:
+        assert "are published on Zenodo" not in readme and "published separately" not in readme
+        assert "The records are not published yet." in readme
+
+
+def test_every_row_of_the_frozen_plans_is_in_a_table_of_the_readme():
+    import csv
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    with open(ROOT / "results" / "tables" / "tested_contrasts.csv", newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 51
+    for r in rows:
+        line = f"| {r['contrast']} | {r['model']} | {r['questions']} | {r['status']} | {r['groups']} |"
+        assert line in readme, line

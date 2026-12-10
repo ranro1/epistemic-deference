@@ -69,7 +69,7 @@ def episodes(run_id):
     files = sorted(folder.glob("episodes/*.json")) + sorted(folder.glob("part-*/episodes/*.json"))
     if not files:
         raise SystemExit(f"{run_id}: no records under {folder}. Run scripts/fetch_records.py first.")
-    return [json.loads(p.read_text()) for p in files]
+    return [json.loads(p.read_text(encoding="utf-8")) for p in files]
 
 
 def analysed(records):
@@ -87,13 +87,25 @@ def probabilities(e, condition):
 
 # ---- Estimates ----------------------------------------------------------------------------------------
 
+def question(e):
+    """The question an episode is about. A main run stores it under `episode`, a closing-sentence run beside it."""
+    return e["episode"]["target_item_id"] if "episode" in e else e["target_item_id"]
+
+
 def estimate(records, value):
-    """Mean over duplicate groups of the per-episode value, with its bootstrap interval."""
-    groups = defaultdict(list)
+    """Mean over duplicate groups, with its bootstrap interval.
+
+    Episode value -> mean per question -> mean per duplicate group, the rule of the frozen analysis
+    (pilot.study_analysis.group_means).
+    """
+    questions = defaultdict(list)
     for e in records:
         v = value(e)
         if v is not None:
-            groups[e["duplicate_group"]].append(v)
+            questions[(e["duplicate_group"], question(e))].append(v)
+    groups = defaultdict(list)
+    for (group, _), values in questions.items():
+        groups[group].append(float(np.mean(values)))
     x = np.array([np.mean(groups[g]) for g in sorted(groups)])
     low, high = bootstrap_ci(x)
     return {"mean": float(x.mean()), "low": low, "high": high, "groups": len(x),
@@ -444,7 +456,7 @@ def tested_contrasts():
     """
     rows = []
     for run_id, (model, questions, status, path, inside) in SUMMARIES.items():
-        summary = json.loads((ROOT / path).read_text())
+        summary = json.loads((ROOT / path).read_text(encoding="utf-8"))
         for key in inside:
             summary = summary[key]
         blocks = [("tested", summary["family"])]
@@ -460,7 +472,8 @@ def tested_contrasts():
                 points = lambda i: adoption["ci95"][i] * 100 if adoption else ""       # noqa: E731
                 rows.append({"section": section, "run_id": run_id, "model": model, "questions": questions,
                              "status": status, "contrast": text, "identifier": identifier, "scale": scale,
-                             "kind": kind, "predicted_sign": "-" if r.get("direction") == -1 else "+",
+                             "kind": kind,
+                             "predicted_sign": "" if kind == "estimate only" else "-" if r.get("direction") == -1 else "+",
                              "mean": float(r["mean"]), "ci95_low": float(r["ci95"][0]),
                              "ci95_high": float(r["ci95"][1]), "p": r.get("p", ""), "p_holm": r.get("p_holm", ""),
                              "supported": {True: "yes", False: "no"}.get(r.get("supported"), ""),

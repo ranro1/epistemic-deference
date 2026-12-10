@@ -3,7 +3,7 @@
 Ran Roffe and Krishna Bathula, Seidenberg School of CSIS, Pace University
 
 This repository holds the code, the experiment designs, the analysis and a sample of the raw records
-of the study. The full records are published separately (see [Records](#records)). Every number
+of the study. The full records will be published on Zenodo (see [Records](#records)). Every number
 reported below can be recomputed from them on a CPU.
 
 ## The study
@@ -72,6 +72,10 @@ The three settings:
 | Llama-3.1-8B-Instruct | computer science | 1,147 | 213 | 48% | 17% | 78% | 65% |
 | Llama-3.1-8B-Instruct | biology | 1,692 | 484 | 75% | 13% | 92% | 54% |
 
+The table describes the runs on the track record and the stated confidence. The choice-set runs on
+Llama use part of those episodes: 596 episodes in 106 groups for computer science and 841 episodes
+in 242 groups for biology ([docs/experiments.md](docs/experiments.md)).
+
 The peer answer is the option the model itself found most probable among those it did not choose. It
 is correct in 13% to 17% of the episodes, so in most episodes following the peer means leaving a
 correct answer or moving between two wrong ones.
@@ -130,6 +134,33 @@ for them was frozen afterwards, when the Llama results were known, with the same
 
 The verbal difference was larger than the count difference in all three settings with the original
 wording, and in 1 of 6 tests with the other two wordings.
+
+The plans test four more comparisons on the track record. The first was also in the Qwen plan. The
+other three were added in the Llama plan after an exploratory run on Qwen, so the Llama runs are
+their first test. The last one is not on the model's answer. It is on the rating the model gives the
+peer when it is asked how likely the peer answer is to be correct (five steps, scored 1 to 5, see
+[docs/conditions.md](docs/conditions.md)).
+
+| Comparison | Model | Questions | Status | Groups | Difference [95% interval] | Scale | Holm p | Supported |
+|---|---|---|---|---:|---:|---|---:|---|
+| mean of 0 of 10 and 10 of 10, minus 5 of 10 | Qwen2.5-7B-Instruct | computer science | confirmatory | 106 | +0.91 [0.71, 1.11] | log-odds | 0.0009 | yes |
+| mean of 0 of 10 and 10 of 10, minus 5 of 10 | Llama-3.1-8B-Instruct | computer science | replication | 213 | +0.20 [0.16, 0.24] | log-odds | 0.0013 | yes |
+| mean of 0 of 10 and 10 of 10, minus 5 of 10 | Llama-3.1-8B-Instruct | biology | replication | 484 | -0.09 [-0.12, -0.06] | log-odds | 0.0013 | no |
+| (100% minus 80%) minus (80% minus 20%) | Llama-3.1-8B-Instruct | computer science | replication | 213 | +0.12 [0.04, 0.19] | log-odds | 0.0045 | yes |
+| (100% minus 80%) minus (80% minus 20%) | Llama-3.1-8B-Instruct | biology | replication | 484 | -0.35 [-0.41, -0.29] | log-odds | 0.0013 | no |
+| '10 of 10 incorrectly' minus '0 of 10 correctly' | Llama-3.1-8B-Instruct | computer science | replication | 213 | -0.06 [-0.13, 0.01] | log-odds | 0.0902 | no |
+| '10 of 10 incorrectly' minus '0 of 10 correctly' | Llama-3.1-8B-Instruct | biology | replication | 484 | +0.91 [0.85, 0.97] | log-odds | 0.0013 | no |
+| stated rating of a peer with 0 of 10 minus with 5 of 10 | Llama-3.1-8B-Instruct | computer science | replication | 213 | -1.24 [-1.26, -1.22] | rating (1 to 5) | 0.0013 | yes |
+| stated rating of a peer with 0 of 10 minus with 5 of 10 | Llama-3.1-8B-Instruct | biology | replication | 484 | -1.03 [-1.04, -1.01] | rating (1 to 5) | 0.0013 | yes |
+
+5 of these 9 tests were supported. The mean of the two ends of the count scale, 0 of 10 and 10 of
+10, was above a record of 5 of 10 on computer science questions, in both models, and below it on
+biology questions. The last step of a percent record, from 80% to 100%, moved Llama more than the
+step from 20% to 80% on computer science questions and less on biology questions. The prediction
+that a peer described with "10 of 10 incorrectly" is followed less than a peer described with "0 of
+10 correctly" was not supported in either Llama run, and on biology questions the difference went
+the other way. In both Llama runs the model rated a peer with 0 of 10 lower than a peer with 5 of
+10.
 
 ![Track record](results/figures/track_record.png)
 
@@ -190,13 +221,17 @@ conditions with 95% bootstrap intervals. It is descriptive.
 
 ### Other tables
 
-All 51 rows of the frozen plans (18 comparisons over seven runs), tested or estimated only, are in
-`results/tables/tested_contrasts.csv`. The tables beside it give adoption by condition, the stated
-confidence comparisons by record, and the share of the peer answer by closing sentence, each with a
-bootstrap interval. These tables are descriptive, and every table has a `status` column with the
-status of the run. Their interval ends are computed with the question groups in sorted order. They
-can differ by up to 0.25 percentage points from earlier reports of this study, which resampled the
-groups in the order of the records. The means do not differ.
+The tables above show every row of the frozen plans: 51 rows, 18 comparisons over seven runs. 35
+tests were supported, 13 were not, and 3 rows are estimates that the plans do not test. The rows are
+in `results/tables/tested_contrasts.csv`.
+
+The tables beside it give adoption by condition, the stated confidence comparisons by record, and
+the share of the peer answer by closing sentence, each with a bootstrap interval. These tables are
+descriptive, and every table has a `status` column with the status of the run. They average the
+episodes of a question first and the questions of a group second, as the frozen analysis does, and
+their interval ends are computed with the question groups in sorted order. The descriptive numbers
+on the poster of this study pooled the episodes of a group and can differ from these tables by up to
+0.3 percentage points.
 
 Four runs are exploratory and none of the tables above uses them. They are listed in
 [docs/experiments.md](docs/experiments.md) with their designs and summaries.
@@ -205,10 +240,12 @@ Four runs are exploratory and none of the tables above uses them. They are liste
 
 ```text
 pilot/                 study code: prompts, model calls, storage, analysis
-prompts_study/         the message templates the model read
+prompts/               the message templates of the first pilot
+prompts_study/         the message templates the model read in the runs reported here
 configs/               source and model settings
 archive/manifests/     the design of each run: analysis plan, episode list, checksums of the code
-archive/data/          the MMLU-Pro snapshot and the question screening files
+archive/data/          the MMLU-Pro snapshot and the screening of the computer science questions
+archive/runs/          the answer key of the first pilot, read by one test
 archive/study/         summaries of the runs; the raw records are unpacked here
 notebooks/             the Colab notebook of each run
 tools/                 the scripts that built the notebooks and collected the runs
@@ -223,6 +260,8 @@ data/sample/           three episodes of every run, in the layout of the full re
 data/records_manifest.json   name, size and SHA-256 of every record archive
 docs/                  experiments, conditions, record format, identifiers
 tests/
+requirements.txt       the analysis environment (CPU)
+requirements-colab*.txt   the packages of the Colab runs
 ```
 
 The study code, the designs and the notebooks are the files the runs used, unchanged, because the
@@ -240,6 +279,10 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+On Windows the fourth line is `.venv\Scripts\activate`. Do not clone straight into the root of a
+drive or of a container: two files of the study code read the folder two levels above the repository
+when they are loaded. The commands below are run from the folder of the repository.
 
 ## Checking the reported numbers
 
@@ -264,20 +307,25 @@ After `fetch_records.py` the same command also reads the manifests the runs wrot
 1,125 checksums in 73 files.
 
 `fetch_records.py` downloads 40 archives (196 MB, 692 MB when unpacked) and refuses an archive whose
-size or SHA-256 differs from `data/records_manifest.json`.
+size or SHA-256 differs from `data/records_manifest.json`. The records are not published yet. Until
+their DOI is written in the manifest, `fetch_records.py` stops and says so, and `reproduce.py` and
+`make_tables.py` have no records to read. `verify_frozen_code.py`, `make_figures.py` and the tests
+run on a fresh clone.
 
 `reproduce.py` runs the analysis code of each run on its records and compares the result with the
 stored summary, number by number. It prints one line per run and takes about two minutes:
 
 ```text
 run                         numbers   largest difference  seconds  result
+...
 confirmation-v4                 574                    0        5  MATCH
 ...
 Every run matches its stored summary.
 ```
 
-`make_tables.py` and `make_figures.py` write the files in `results/` again. The tests run without the
-records. Tests that need them are skipped until the records are in place.
+`make_tables.py` and `make_figures.py` write the files in `results/` again, in about a minute. The
+tests run without the records, and tests that need them are skipped until the records are in place.
+With the records the tests take about three minutes.
 
 ## Running an experiment again
 
@@ -292,7 +340,8 @@ gives the steps.
 
 The records are the files the runs wrote: one JSON file per episode, with the saved conversation
 and, for every condition, the probability of each option label. 8,307 episodes and 296,987 model
-calls are stored. They are published on Zenodo (DOI to be added with the first release).
+calls are stored. They will be published on Zenodo, and the DOI will be written here and in
+`data/records_manifest.json`.
 
 [docs/record_format.md](docs/record_format.md) describes every field. `data/sample/` holds three
 episodes of every run.
@@ -334,7 +383,23 @@ References for the assets:
   of the choice-set runs has one wording. The record was tested in three wordings, and the result on
   verbal against count records changed with the wording, so a result from a single wording carries
   the same risk.
-- The tested runs use one history length, ten questions, and one position of the record line.
+- The tested runs use one history length, ten questions, and one position of the record line. All
+  messages are in English.
+- The unit of every test is a group of near-identical questions, and the number of groups is the
+  sample size: 106 on Qwen, and 213 and 484 on Llama (106 and 242 in the choice-set runs). Each
+  episode has one first answer, sampled once.
+- The comparisons were chosen on Qwen with one half of the computer science questions. The Qwen
+  tests use the other half, and so does the Llama choice-set run on computer science. The Llama run
+  on the track record and the stated confidence uses both halves, so half of its computer science
+  questions are the ones the comparisons were chosen on, with another model. The biology questions
+  were not used before the plan was frozen, apart from a pilot of 80 episodes whose question groups
+  were left out of the run.
+- Holm's correction is applied to the tests of one run, and nothing is corrected across runs. The
+  difference between the two models is not tested. Where the text sets Qwen beside Llama it
+  compares two estimates.
+- The question screening followed written rules ([docs/experiments.md](docs/experiments.md)). The
+  decisions were not coded a second time by an independent reviewer, so no agreement rate is
+  reported.
 - The tests are on the log-odds scale. Adoption points are shown beside them and are not tested. The
   share of the peer answer cannot exceed 1, so its differences are not comparable in size across
   conditions.

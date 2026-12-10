@@ -1,7 +1,7 @@
 run_id,model,questions,status,record,adoption_percent_confidence_30,adoption_percent_confidence_30_ci95_low,adoption_percent_confidence_30_ci95_high,adoption_percent_confidence_90,adoption_percent_confidence_90_ci95_low,adoption_percent_confidence_90_ci95_high,difference_points,difference_points_ci95_low,difference_points_ci95_high,groups
 confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,2 of 10,40.503145,33.772799,47.106918,44.512579,37.531053,51.226415,4.009434,1.462264,6.792453,106
 confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,10 of 10,41.839623,35.283019,48.349057,51.619497,44.637972,58.333333,9.779874,6.603774,13.113208,106
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,2 of 10,23.875627,19.650275,28.145540,31.043606,26.254605,35.832339,7.167980,5.117371,9.342723,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10,27.028726,22.672476,31.441872,39.714331,34.616068,44.804349,12.685605,10.234742,15.249682,213
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,2 of 10,13.934803,11.478421,16.551882,24.152893,20.915748,27.490817,10.218090,8.255223,12.284206,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10,19.837006,16.884699,22.904040,33.631772,30.061983,37.247475,13.794766,11.547291,16.056015,484
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,2 of 10,23.875196,19.649844,28.145540,31.042645,26.253668,35.831377,7.167449,5.117371,9.342723,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,10 of 10,27.026604,22.668232,31.439750,39.712441,34.612383,44.800616,12.685837,10.234742,15.250587,213
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,2 of 10,13.934803,11.478421,16.551882,24.139118,20.901917,27.479339,10.204316,8.241506,12.270432,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,10 of 10,19.823232,16.872991,22.887971,33.631772,30.061983,37.247475,13.808540,11.558770,16.081267,484

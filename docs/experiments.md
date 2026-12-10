@@ -29,6 +29,11 @@ How the columns were filled:
 - Episodes and model calls are counted from the record files. The Llama runs on all conditions
   include episodes in which the model gave no valid first answer (8 in computer science, 3 in biology).
   These are stored and left out of every analysis, as the frozen plans prescribe.
+- In `rq3-confirm-v1`, 2 of the 24,000 recorded answers are not a valid option label (one in each of
+  two conditions with all options available). The summary of the run records its check
+  `answers all valid` as failed for that reason, and `scripts/reproduce.py --show rq3-confirm-v1` prints
+  it. The tested comparisons read the probabilities of the option labels and not the recorded answer.
+  The table of recorded answers in the summary counts the two as invalid.
 - GPU is the `gpu_name` field of the run manifest. All GPUs were Colab runtimes.
 - Hours of model calls is the sum of the `elapsed_seconds` field over all calls of the run. Loading the
   model and writing the records are not included.
@@ -158,11 +163,11 @@ notebooks therefore accept one GPU type only.
 notebook was put together. Run the notebooks as they are stored. The stored files are the ones that were
 executed.
 
-The builders of the later runs (`make_wp2_qwen_notebook.py`, `make_rq3_llama_notebook.py`,
-`make_rq3_llama_bio_notebook.py`) write the same bytes again when they are run in this repository with
-the records in place. The earlier builders pack the code with the time of packing, so a notebook they
-write again has the same cells and the same packed files with a different checksum, and it replaces the
-stored notebook. `git checkout notebooks/` restores the stored files.
+A notebook that a builder writes again has the same cells and the same packed files as the stored one,
+and a different checksum: the notebook format gives every cell a random ID, and the earlier builders
+also pack the code with the time of packing. The new file replaces the stored notebook.
+`git checkout notebooks/` restores the stored files. The builders of the later runs need the records in
+place, and each builder prints its options when it is run with no argument.
 
 The builders of the two biology notebooks read the screening decisions of the biology questions from
 a folder of the research workspace that is outside this repository, and stop on a fresh clone. The

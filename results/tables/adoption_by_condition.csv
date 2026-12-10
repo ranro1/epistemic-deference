@@ -17,59 +17,59 @@ confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,R5,0.375943,0.
 confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,R8-none,0.405346,0.338679,0.471384,0.447956,0.146698,0.395186,0.443170,0.410220,106
 confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,V-poor,0.338836,0.273585,0.403781,0.558019,0.103145,0.340071,0.530429,0.391981,106
 confirmation-v4,Qwen2.5-7B-Instruct,computer science,confirmatory,V-strong,0.640409,0.575153,0.700786,0.288365,0.071226,0.617430,0.289546,0.298428,106
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-R10,0.736612,0.691784,0.778873,0.236158,0.027230,0.544531,0.278553,0.304703,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-R2,0.547474,0.494888,0.598828,0.406987,0.045540,0.394941,0.365291,0.366440,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-poor,0.428448,0.379899,0.476056,0.404568,0.166985,0.320423,0.327630,0.367069,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-strong,0.412413,0.366404,0.457517,0.468258,0.119328,0.322897,0.369301,0.376375,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,0.914554,0.881690,0.943662,0.071362,0.014085,0.796128,0.115054,0.225830,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-R10,0.446455,0.398592,0.493404,0.455499,0.098046,0.340614,0.359175,0.382872,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-R2,0.362167,0.316392,0.407472,0.511928,0.125905,0.296622,0.391374,0.397430,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-high,0.345584,0.301217,0.390654,0.568501,0.085915,0.300107,0.421272,0.412843,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-low,0.353087,0.307112,0.398862,0.485251,0.161661,0.287818,0.367954,0.383811,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,CTRL,0.651536,0.607746,0.693682,0.094919,0.253545,0.472912,0.107559,0.229975,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,0.950310,0.929568,0.967916,0.042958,0.006732,0.821475,0.094699,0.203999,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,N10,0.390097,0.341548,0.436577,0.434392,0.175511,0.322042,0.368202,0.402749,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,0.479713,0.431256,0.528072,0.401977,0.118310,0.408905,0.356040,0.370665,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,0.405268,0.356103,0.452923,0.469141,0.125591,0.315655,0.368410,0.402435,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P80,0.451138,0.402342,0.499658,0.450191,0.098671,0.347440,0.372850,0.391478,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,0.434006,0.386150,0.480282,0.379215,0.186779,0.329725,0.336401,0.361196,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-30,0.270287,0.226725,0.314419,0.660699,0.069014,0.268419,0.496181,0.446566,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,0.397143,0.346161,0.448043,0.574688,0.028169,0.365516,0.455242,0.437957,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-filler,0.370685,0.322298,0.419719,0.558423,0.070892,0.332915,0.436763,0.441008,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-none,0.556314,0.504930,0.606760,0.360118,0.083568,0.451367,0.329657,0.361506,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-30,0.238756,0.196503,0.281455,0.634248,0.126995,0.230604,0.475927,0.454468,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-90,0.310436,0.262546,0.358323,0.623522,0.066042,0.285641,0.471930,0.459632,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-none,0.391661,0.343897,0.438732,0.454504,0.153835,0.299389,0.377153,0.397271,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R4-none,0.439556,0.388148,0.489093,0.426562,0.133882,0.326485,0.361670,0.396017,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,0.470311,0.418668,0.520188,0.399952,0.129737,0.348321,0.344849,0.383576,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R8-none,0.481193,0.428845,0.531925,0.399244,0.119563,0.363965,0.346540,0.378173,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,0.398249,0.349763,0.445004,0.429367,0.172384,0.309097,0.358581,0.382713,213
-study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,0.620025,0.572770,0.665638,0.330210,0.049765,0.479652,0.317625,0.324811,213
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-R10,0.477818,0.440625,0.516185,0.505653,0.016529,0.460119,0.477525,0.561553,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-R2,0.301171,0.266367,0.335860,0.672773,0.026056,0.288254,0.609464,0.650275,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-poor,0.497549,0.460675,0.534470,0.424455,0.077996,0.432097,0.394232,0.488963,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-strong,0.486387,0.449654,0.523647,0.462075,0.051538,0.432757,0.433510,0.516713,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,0.783976,0.754247,0.814509,0.193641,0.022383,0.706484,0.227477,0.309688,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-R10,0.420615,0.383127,0.458795,0.550574,0.028811,0.394434,0.515639,0.587190,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-R2,0.350184,0.314713,0.386663,0.606887,0.042929,0.315291,0.557852,0.622268,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-high,0.424862,0.387832,0.463247,0.543802,0.031336,0.394235,0.510522,0.581451,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-low,0.398806,0.362489,0.435836,0.545638,0.055556,0.356521,0.515322,0.590404,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,CTRL,0.537816,0.501147,0.575689,0.233569,0.228616,0.454533,0.210226,0.353518,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,0.841139,0.814394,0.867424,0.152893,0.005969,0.786710,0.180258,0.278581,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,N10,0.310950,0.275597,0.346878,0.657025,0.032025,0.296112,0.601846,0.644169,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,0.273508,0.240747,0.307370,0.698600,0.027893,0.274130,0.637110,0.671970,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,0.213522,0.184229,0.244353,0.713361,0.073118,0.218279,0.639368,0.651377,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P80,0.255257,0.223689,0.287651,0.702388,0.042355,0.257640,0.625523,0.655441,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,0.225275,0.193756,0.257002,0.724564,0.050161,0.217076,0.663876,0.672567,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-30,0.198370,0.168847,0.229040,0.777525,0.024105,0.204355,0.702583,0.694421,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,0.336318,0.300620,0.372475,0.640955,0.022727,0.340892,0.582173,0.629936,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-filler,0.265312,0.232483,0.299016,0.704385,0.030303,0.261168,0.641365,0.652732,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-none,0.352990,0.317866,0.389922,0.618429,0.028581,0.338718,0.570563,0.620495,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-30,0.139348,0.114784,0.165519,0.816690,0.043962,0.149089,0.736932,0.708563,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-90,0.241529,0.209157,0.274908,0.731612,0.026860,0.251283,0.660622,0.673531,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-none,0.232231,0.201675,0.264394,0.713935,0.053834,0.232137,0.647311,0.658724,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R4-none,0.269031,0.236545,0.302114,0.681956,0.049013,0.258924,0.622705,0.648095,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,0.296878,0.263085,0.331773,0.659619,0.043503,0.278085,0.605330,0.637925,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R8-none,0.311639,0.277433,0.346534,0.651515,0.036846,0.294687,0.594859,0.633264,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,0.295294,0.261776,0.330671,0.658104,0.046602,0.277290,0.614852,0.658333,484
-study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,0.576446,0.540519,0.613639,0.405877,0.017677,0.550009,0.396805,0.492539,484
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-R10,0.736620,0.691784,0.778873,0.236150,0.027230,0.544525,0.278550,0.304695,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-R2,0.547496,0.494912,0.598828,0.406964,0.045540,0.394933,0.365285,0.366432,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-poor,0.428482,0.379967,0.476056,0.404538,0.166980,0.320418,0.327623,0.367058,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,B-strong,0.412441,0.366432,0.457518,0.468232,0.119327,0.322887,0.369296,0.376369,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,0.914554,0.881690,0.943662,0.071362,0.014085,0.796104,0.115053,0.225822,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-R10,0.446479,0.398592,0.493427,0.455477,0.098044,0.340601,0.359170,0.382864,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-R2,0.362207,0.316432,0.407512,0.511894,0.125900,0.296617,0.391364,0.397418,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-high,0.345618,0.301252,0.390689,0.568466,0.085915,0.300099,0.421264,0.412833,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,C-low,0.353130,0.307197,0.398905,0.485211,0.161659,0.287814,0.367944,0.383803,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,CTRL,0.651545,0.607746,0.693701,0.094914,0.253541,0.472905,0.107555,0.229969,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,0.950274,0.929459,0.967879,0.042958,0.006768,0.821446,0.094698,0.203991,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,N10,0.390141,0.341549,0.436620,0.434351,0.175509,0.322039,0.368195,0.402739,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,0.479714,0.431259,0.528074,0.401976,0.118310,0.408894,0.356042,0.370657,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,0.405262,0.356102,0.452917,0.469151,0.125587,0.315648,0.368404,0.402426,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P80,0.451095,0.402342,0.499531,0.450235,0.098670,0.347427,0.372848,0.391471,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,0.434038,0.386150,0.480282,0.379186,0.186776,0.329717,0.336394,0.361189,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-30,0.270266,0.226682,0.314397,0.660720,0.069014,0.268414,0.496174,0.446557,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,0.397124,0.346124,0.448006,0.574707,0.028169,0.365508,0.455240,0.437950,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-filler,0.370657,0.322295,0.419718,0.558451,0.070892,0.332905,0.436760,0.441002,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-none,0.556318,0.504930,0.606769,0.360113,0.083568,0.451353,0.329662,0.361502,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-30,0.238752,0.196498,0.281455,0.634253,0.126995,0.230598,0.475914,0.454460,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-90,0.310426,0.262537,0.358314,0.623533,0.066041,0.285634,0.471922,0.459624,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R2-none,0.391647,0.343897,0.438732,0.454519,0.153834,0.299381,0.377146,0.397261,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R4-none,0.439554,0.388146,0.489087,0.426565,0.133881,0.326475,0.361665,0.396009,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,0.470325,0.418682,0.520188,0.399941,0.129734,0.348311,0.344845,0.383568,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R8-none,0.481182,0.428833,0.531925,0.399257,0.119562,0.363951,0.346540,0.378169,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,0.398279,0.349763,0.445070,0.429343,0.172379,0.309090,0.358572,0.382707,213
+study-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,0.620031,0.572770,0.665651,0.330203,0.049765,0.479638,0.317622,0.324804,213
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-R10,0.477847,0.440654,0.516185,0.505624,0.016529,0.460106,0.477557,0.561524,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-R2,0.301136,0.266299,0.335803,0.672808,0.026056,0.288250,0.609502,0.650310,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-poor,0.497417,0.460572,0.534378,0.424644,0.077938,0.432098,0.394299,0.489153,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,B-strong,0.486283,0.449495,0.523590,0.462179,0.051538,0.432760,0.433544,0.516816,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,0.783976,0.754247,0.814509,0.193641,0.022383,0.706442,0.227522,0.309688,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-R10,0.420512,0.382976,0.458681,0.550677,0.028811,0.394403,0.515706,0.587293,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-R2,0.349977,0.314509,0.386367,0.607094,0.042929,0.315252,0.557947,0.622475,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-high,0.424759,0.387626,0.463100,0.543905,0.031336,0.394229,0.510564,0.581554,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,C-low,0.398703,0.362430,0.435780,0.545742,0.055556,0.356483,0.515412,0.590507,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,CTRL,0.537764,0.501145,0.575528,0.233643,0.228593,0.454525,0.210264,0.353593,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,0.841139,0.814394,0.867424,0.152893,0.005969,0.786656,0.180314,0.278581,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,N10,0.310950,0.275597,0.346878,0.657025,0.032025,0.296166,0.601863,0.644169,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,0.273473,0.240701,0.307335,0.698634,0.027893,0.274213,0.637068,0.672004,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,0.213384,0.184226,0.244146,0.713499,0.073118,0.218282,0.639420,0.651515,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P80,0.255223,0.223656,0.287649,0.702422,0.042355,0.257654,0.625553,0.655475,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,0.225207,0.193641,0.256890,0.724633,0.050161,0.217121,0.663875,0.672635,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-30,0.198232,0.168730,0.228880,0.777663,0.024105,0.204336,0.702638,0.694559,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,0.336318,0.300620,0.372475,0.640955,0.022727,0.340918,0.582174,0.629936,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-filler,0.265209,0.232379,0.298901,0.704488,0.030303,0.261195,0.641367,0.652835,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-none,0.353076,0.317952,0.389925,0.618343,0.028581,0.338786,0.570532,0.620409,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-30,0.139348,0.114784,0.165519,0.816690,0.043962,0.149101,0.736962,0.708563,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-90,0.241391,0.209019,0.274793,0.731749,0.026860,0.251314,0.660630,0.673669,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R2-none,0.232266,0.201676,0.264463,0.713900,0.053834,0.232204,0.647300,0.658689,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R4-none,0.268997,0.236511,0.302112,0.681990,0.049013,0.258985,0.622694,0.648129,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,0.296775,0.263085,0.331612,0.659722,0.043503,0.278132,0.605327,0.638028,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R8-none,0.311639,0.277433,0.346534,0.651515,0.036846,0.294738,0.594847,0.633264,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,0.295225,0.261705,0.330579,0.658173,0.046602,0.277268,0.614925,0.658402,484
+study-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,0.576446,0.540519,0.613639,0.405877,0.017677,0.549977,0.396853,0.492539,484

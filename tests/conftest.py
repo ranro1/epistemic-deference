@@ -1,6 +1,6 @@
 """Tests that read a run's records skip until the records are downloaded with scripts/fetch_records.py.
 
-Most test files carry their own skip rule. The test listed here reads a run manifest without one.
+Most test files carry their own skip rule. The tests listed here read a file of a run without one.
 """
 import importlib.util
 from pathlib import Path

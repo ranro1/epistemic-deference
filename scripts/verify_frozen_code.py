@@ -55,7 +55,7 @@ def entries(node, trail=()):
 
 
 def main(root=ROOT):
-    targets = json.loads((root / "scripts" / "checksum_targets.json").read_text())
+    targets = json.loads((root / "scripts" / "checksum_targets.json").read_text(encoding="utf-8"))
     designs = sorted((root / "archive" / "manifests").rglob("*.json"))
     # Each run also wrote a manifest when it started; it is inside the records and inside the sample.
     for folder in (root / "data" / "sample", root / "archive" / "study"):
@@ -65,7 +65,7 @@ def main(root=ROOT):
     differences = []
     for design in designs:
         rel = design.relative_to(root).as_posix()
-        for path, key, name, digest in entries(json.loads(design.read_text())):
+        for path, key, name, digest in entries(json.loads(design.read_text(encoding="utf-8"))):
             if name is not None:
                 target, kind = named_file(root, key, name), "code and prompt files"
             else:

@@ -1,14 +1,17 @@
 """Recompute the summary of every run from its raw records and compare it with the stored summary.
 
-For each run the script calls the same analysis code that produced the stored summary (the code whose
-checksum is in the frozen design), on the records unpacked by scripts/fetch_records.py, and compares
-the two results number by number.
+For each run the script calls the same analysis code that produced the stored summary, on the records
+unpacked by scripts/fetch_records.py, and compares the two results number by number. The frozen
+designs store the checksum of that code, and scripts/verify_frozen_code.py compares it. The one
+exception is pilot/study_ext_analysis.py (run exploration-ext1, exploratory), which no design lists.
 
     python scripts/reproduce.py                          # every run
     python scripts/reproduce.py --runs confirmation-v4 rq3-confirm-v1
     python scripts/reproduce.py --show rq3-confirm-v1    # also print the report of that run
 
 One line is printed per run: how many numbers were compared, the largest difference, MATCH or DIFFERENT.
+A run is also DIFFERENT when the summary tool of that run reports one of its own checks as failed and
+the stored summary does not record that check as failed.
 Exit status 0 when every run matches. Bootstrap intervals and permutation tests use fixed seeds, so
 the same package versions give identical numbers; a difference up to 1e-9 is accepted and reported.
 """
@@ -139,7 +142,7 @@ def recompute(run_id, records=None):
                                   capture_output=True, text=True)
             if done.returncode != 0:
                 raise RuntimeError(done.stderr[-2000:])
-            summary = json.loads(out.read_text())
+            summary = json.loads(out.read_text(encoding="utf-8"))
             summary["_report"] = done.stdout
             return summary
     if run_id == "exploration-v1":
@@ -183,6 +186,19 @@ def one(run_id, out):
     Path(out).write_text(json.dumps(recompute(run_id), sort_keys=True))
 
 
+def failed_checks(report):
+    """The checks a summary tool reported as failed. Those tools print one line per check, `ok` or `FAIL`."""
+    lines = (line.strip() for line in (report or "").splitlines())
+    return [line[len("FAIL"):].strip() for line in lines if line.startswith("FAIL")]
+
+
+def closing_line(different, absent):
+    if absent:
+        line = f"{absent} run(s) have no records here: run scripts/fetch_records.py first."
+        return line if not different else f"{different} run(s) do not match. {line}"
+    return "Every run matches its stored summary." if not different else f"{different} run(s) do not match."
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--runs", nargs="+", choices=sorted(RUNS), help="run IDs (default: all)")
@@ -191,13 +207,13 @@ def main():
     args = parser.parse_args()
     if args.one:
         return one(*args.one)
-    different = 0
+    different = absent = 0
     print(f"{'run':26s}{'numbers':>9s}{'largest difference':>21s}{'seconds':>9s}  result")
     for run_id in args.runs or RUNS:
         missing = missing_records(run_id)
         if missing:
             print(f"{run_id:26s}  records not found ({', '.join(missing)}): run scripts/fetch_records.py first")
-            different += 1
+            absent += 1
             continue
         start = time.time()
         with tempfile.TemporaryDirectory() as tmp:
@@ -208,9 +224,13 @@ def main():
                 print(f"{run_id:26s}  FAILED\n{done.stderr[-1500:]}")
                 different += 1
                 continue
-            computed = json.loads(out.read_text())
+            computed = json.loads(out.read_text(encoding="utf-8"))
         report = computed.pop("_report", None)
-        result = compare(computed, json.loads((ROOT / RUNS[run_id]["stored"]).read_text()))
+        stored = json.loads((ROOT / RUNS[run_id]["stored"]).read_text(encoding="utf-8"))
+        result = compare(computed, stored)
+        known = {name for name, ok in stored.get("checks", {}).items() if ok is False}    # Failed when the run was analysed.
+        result["problems"] += [f"the summary tool reports a failed check: {check}"
+                               for check in failed_checks(report) if check not in known]
         ok = not result["problems"]
         different += not ok
         print(f"{run_id:26s}{result['numbers']:9d}{result['max_difference']:21.3g}{time.time() - start:9.0f}  "
@@ -219,8 +239,8 @@ def main():
             print(f"    {problem}")
         if run_id in args.show and report:
             print(report)
-    print("Every run matches its stored summary." if not different else f"{different} run(s) do not match.")
-    return 1 if different else 0
+    print(closing_line(different, absent))
+    return 1 if different or absent else 0
 
 
 if __name__ == "__main__":

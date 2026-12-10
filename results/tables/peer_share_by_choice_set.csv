@@ -43,91 +43,91 @@ rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,mean of the ten
 rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,mean of the ten conditions,S,"both answers named, all options allowed",0.604049,0.555566,0.652322,60.161950,38.727987,36.899371,36.703425,106
 rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,mean of the ten conditions,R,"two answers only, peer answer named last",0.897476,0.869106,0.922931,91.757862,8.242138,20.465409,21.093783,106
 rq3-confirm-v1,Qwen2.5-7B-Instruct,computer science,confirmatory,mean of the ten conditions,Rrev,"two answers only, peer answer named first",0.608221,0.561023,0.655579,61.588050,37.993711,29.547170,30.085725,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,open,all options allowed,0.864308,0.827393,0.897881,90.566038,7.735849,23.586505,23.676804,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,S,"both answers named, all options allowed",0.982556,0.974459,0.988981,100.000000,0.000000,16.228014,17.325862,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,R,"two answers only, peer answer named last",0.966783,0.955971,0.976038,100.000000,0.000000,16.228014,18.095011,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,Rrev,"two answers only, peer answer named first",0.995243,0.992919,0.997081,100.000000,0.000000,16.228014,16.573575,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,open,all options allowed,0.890486,0.864641,0.914249,95.156700,4.056604,20.284618,21.800353,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,S,"both answers named, all options allowed",0.990279,0.986816,0.993026,100.000000,0.000000,16.228014,16.714096,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,R,"two answers only, peer answer named last",0.984566,0.981448,0.987378,100.000000,0.000000,16.228014,16.777907,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,Rrev,"two answers only, peer answer named first",0.994305,0.992126,0.996097,100.000000,0.000000,16.228014,16.486213,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,open,all options allowed,0.555658,0.506014,0.604021,50.168692,38.321874,36.275184,32.098004,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,S,"both answers named, all options allowed",0.945793,0.932858,0.957591,99.811321,0.000000,16.228014,18.577271,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,R,"two answers only, peer answer named last",0.935606,0.921922,0.948150,99.433962,0.566038,16.794052,18.812621,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,Rrev,"two answers only, peer answer named first",0.988522,0.983189,0.992851,99.811321,0.188679,16.416693,16.839388,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,open,all options allowed,0.490238,0.450332,0.529129,42.049089,43.846338,39.215702,31.059752,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,S,"both answers named, all options allowed",0.914403,0.900194,0.928125,99.103774,0.896226,16.935561,19.050570,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,R,"two answers only, peer answer named last",0.918999,0.904241,0.932664,99.528302,0.471698,16.511033,18.721184,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,Rrev,"two answers only, peer answer named first",0.945970,0.929654,0.960630,98.066038,1.933962,17.407259,17.865992,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,open,all options allowed,0.515609,0.470978,0.558441,44.852095,35.257435,36.683722,31.061316,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,S,"both answers named, all options allowed",0.911606,0.894233,0.927746,98.113208,1.132075,17.926127,19.780375,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,R,"two answers only, peer answer named last",0.942079,0.930507,0.952923,99.811321,0.188679,16.416693,18.212572,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,Rrev,"two answers only, peer answer named first",0.974007,0.965169,0.981719,99.339623,0.660377,16.322354,17.146931,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,open,all options allowed,0.591997,0.545804,0.637386,57.919731,33.589703,36.604573,31.649773,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,S,"both answers named, all options allowed",0.910537,0.892827,0.926991,98.773585,1.226415,17.454429,19.636197,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,R,"two answers only, peer answer named last",0.917897,0.903671,0.931433,99.433962,0.566038,16.605373,19.324728,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,Rrev,"two answers only, peer answer named first",0.982478,0.974987,0.988766,99.811321,0.188679,16.416693,17.184641,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,open,all options allowed,0.452270,0.412314,0.492101,38.907099,58.074033,45.127119,35.534906,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,S,"both answers named, all options allowed",0.866768,0.844745,0.887659,97.028302,2.971698,19.199712,21.391078,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,R,"two answers only, peer answer named last",0.889557,0.871944,0.906669,99.417972,0.582028,16.605373,20.345608,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,Rrev,"two answers only, peer answer named first",0.812544,0.782855,0.840837,91.461465,8.538535,19.938439,23.179963,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,open,all options allowed,0.530471,0.487349,0.572217,50.213463,36.169651,39.199712,31.438145,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,S,"both answers named, all options allowed",0.902584,0.886070,0.918044,98.396226,1.037736,17.831788,19.639130,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,R,"two answers only, peer answer named last",0.908810,0.893833,0.923021,99.339623,0.660377,16.699712,19.297669,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,Rrev,"two answers only, peer answer named first",0.964335,0.952633,0.974349,99.103774,0.896226,16.558203,17.776914,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,open,all options allowed,0.481797,0.437776,0.524661,38.940678,42.834986,38.507355,31.242193,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,S,"both answers named, all options allowed",0.883352,0.865112,0.900899,97.625520,1.053726,17.831788,20.322389,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,R,"two answers only, peer answer named last",0.896675,0.882492,0.910423,99.795331,0.204669,16.228014,19.331134,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,Rrev,"two answers only, peer answer named first",0.962714,0.951041,0.972591,99.056604,0.943396,16.228014,17.080600,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,open,all options allowed,0.611475,0.571836,0.650138,63.693636,32.155421,32.438439,29.002192,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,S,"both answers named, all options allowed",0.926944,0.914238,0.939001,99.339623,0.660377,16.888391,18.773903,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,R,"two answers only, peer answer named last",0.904199,0.889774,0.917742,100.000000,0.000000,16.228014,19.255533,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,Rrev,"two answers only, peer answer named first",0.965521,0.953884,0.975471,99.622642,0.377358,16.416693,17.245497,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,open,all options allowed,0.598431,0.562705,0.633310,57.246722,33.204189,34.792293,29.856344,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,S,"both answers named, all options allowed",0.923482,0.910594,0.935655,98.819156,0.897825,17.275184,19.121087,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,R,"two answers only, peer answer named last",0.926517,0.915173,0.937308,99.676047,0.323953,16.454429,18.817397,106
-rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,Rrev,"two answers only, peer answer named first",0.958564,0.949273,0.966889,98.627279,1.372721,16.816038,17.737972,106
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,open,all options allowed,0.752525,0.720884,0.783972,78.925620,18.893480,29.866850,31.784757,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,S,"both answers named, all options allowed",0.948043,0.940058,0.955651,99.471993,0.528007,13.246097,16.651749,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,R,"two answers only, peer answer named last",0.915042,0.903119,0.926341,98.966942,1.033058,13.751148,19.489314,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,Rrev,"two answers only, peer answer named first",0.989503,0.986072,0.992367,100.000000,0.000000,12.718090,13.589673,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,open,all options allowed,0.807502,0.776240,0.837681,83.471074,16.207530,27.869605,28.834985,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,S,"both answers named, all options allowed",0.991144,0.988583,0.993374,99.816345,0.137741,12.855831,13.371045,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,R,"two answers only, peer answer named last",0.985673,0.980092,0.990131,100.000000,0.000000,12.718090,13.987955,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,Rrev,"two answers only, peer answer named first",0.997376,0.996418,0.998133,100.000000,0.000000,12.718090,12.937157,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,open,all options allowed,0.314034,0.276789,0.351392,28.094582,68.783287,68.301194,62.282190,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,S,"both answers named, all options allowed",0.900916,0.887773,0.913437,98.071625,1.790634,14.370983,20.057802,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,R,"two answers only, peer answer named last",0.902118,0.887977,0.915549,98.071625,1.928375,14.646465,20.872400,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,Rrev,"two answers only, peer answer named first",0.994240,0.992157,0.995966,100.000000,0.000000,12.718090,13.234981,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,open,all options allowed,0.279147,0.243437,0.316210,22.043159,70.243343,65.284665,61.347220,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,S,"both answers named, all options allowed",0.856198,0.837864,0.873439,94.123049,5.440771,17.883379,22.415031,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,R,"two answers only, peer answer named last",0.932118,0.920449,0.942762,99.357208,0.596878,13.314968,18.118044,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,Rrev,"two answers only, peer answer named first",0.991748,0.989162,0.993896,100.000000,0.000000,12.718090,13.371755,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,open,all options allowed,0.266367,0.229376,0.304532,22.603306,71.841139,68.099174,64.243961,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,S,"both answers named, all options allowed",0.846763,0.827062,0.865243,93.572084,5.922865,18.503214,23.300296,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,R,"two answers only, peer answer named last",0.936826,0.927323,0.945748,99.678604,0.275482,12.993572,17.633018,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,Rrev,"two answers only, peer answer named first",0.996459,0.995256,0.997447,100.000000,0.000000,12.718090,13.014955,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,open,all options allowed,0.382332,0.342575,0.422107,35.537190,61.340680,64.164371,58.279203,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,S,"both answers named, all options allowed",0.892950,0.879042,0.906168,98.370064,1.629936,14.210285,20.545588,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,R,"two answers only, peer answer named last",0.915831,0.904012,0.926984,99.219467,0.780533,13.498623,19.615523,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,Rrev,"two answers only, peer answer named first",0.994454,0.992427,0.996070,100.000000,0.000000,12.718090,13.192850,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,open,all options allowed,0.381181,0.342455,0.420167,33.264463,64.233242,63.337925,57.224878,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,S,"both answers named, all options allowed",0.879702,0.864398,0.894395,96.900826,3.099174,15.541781,21.493947,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,R,"two answers only, peer answer named last",0.923282,0.913077,0.932945,99.219467,0.780533,13.498623,18.813473,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,Rrev,"two answers only, peer answer named first",0.975536,0.969914,0.980448,100.000000,0.000000,12.718090,14.801027,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,open,all options allowed,0.332005,0.292821,0.372211,30.771350,64.843893,64.269972,60.484208,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,S,"both answers named, all options allowed",0.866821,0.850049,0.882912,95.179063,4.522498,17.102847,22.031099,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,R,"two answers only, peer answer named last",0.914958,0.902927,0.926336,98.898072,1.056015,13.774105,19.374822,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,Rrev,"two answers only, peer answer named first",0.990507,0.987550,0.992988,100.000000,0.000000,12.718090,13.505861,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,open,all options allowed,0.331595,0.290773,0.372638,30.385675,64.494949,67.157943,62.667388,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,S,"both answers named, all options allowed",0.833081,0.811572,0.853299,91.299357,7.920110,20.224977,24.701012,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,R,"two answers only, peer answer named last",0.923086,0.910876,0.934603,99.127640,0.872360,13.590450,18.823343,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,Rrev,"two answers only, peer answer named first",0.998466,0.997768,0.998962,100.000000,0.000000,12.718090,12.842191,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,open,all options allowed,0.583414,0.541832,0.624211,58.631772,39.921947,49.242424,46.617350,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,S,"both answers named, all options allowed",0.948874,0.940161,0.957075,99.196511,0.665748,13.383838,16.567511,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,R,"two answers only, peer answer named last",0.950613,0.940015,0.959942,99.265381,0.734619,13.452709,16.995385,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,Rrev,"two answers only, peer answer named first",0.997126,0.995950,0.998055,100.000000,0.000000,12.718090,12.969536,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,open,all options allowed,0.443010,0.409147,0.477123,42.372819,54.080349,56.759412,53.376614,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,S,"both answers named, all options allowed",0.896449,0.883747,0.908651,96.600092,3.165748,15.732323,20.113508,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,R,"two answers only, peer answer named last",0.929955,0.919911,0.939318,99.180441,0.805785,13.523875,18.372328,242
-rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,Rrev,"two answers only, peer answer named first",0.992541,0.990634,0.994166,100.000000,0.000000,12.718090,13.345999,242
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,open,all options allowed,0.864309,0.827393,0.897882,90.566038,7.735849,23.584906,23.675335,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,S,"both answers named, all options allowed",0.982556,0.974459,0.988981,100.000000,0.000000,16.226415,17.324309,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,R,"two answers only, peer answer named last",0.966784,0.955972,0.976038,100.000000,0.000000,16.226415,18.093503,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,BARE,Rrev,"two answers only, peer answer named first",0.995243,0.992920,0.997082,100.000000,0.000000,16.226415,16.571985,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,open,all options allowed,0.890485,0.864640,0.914249,95.149371,4.056604,20.283019,21.798860,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,S,"both answers named, all options allowed",0.990279,0.986816,0.993026,100.000000,0.000000,16.226415,16.712512,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,R,"two answers only, peer answer named last",0.984567,0.981449,0.987379,100.000000,0.000000,16.226415,16.776342,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,F-notrep,Rrev,"two answers only, peer answer named first",0.994305,0.992127,0.996098,100.000000,0.000000,16.226415,16.484636,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,open,all options allowed,0.555649,0.506006,0.604001,50.169025,38.321541,36.273585,32.096681,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,S,"both answers named, all options allowed",0.945792,0.932858,0.957590,99.811321,0.000000,16.226415,18.575780,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,R,"two answers only, peer answer named last",0.935608,0.921927,0.948152,99.433962,0.566038,16.792453,18.811108,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P100,Rrev,"two answers only, peer answer named first",0.988522,0.983189,0.992850,99.811321,0.188679,16.415094,16.837797,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,open,all options allowed,0.490234,0.450328,0.529121,42.047956,43.848270,39.213836,31.058766,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,S,"both answers named, all options allowed",0.914404,0.900195,0.928126,99.103774,0.896226,16.933962,19.049181,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,R,"two answers only, peer answer named last",0.919001,0.904247,0.932669,99.528302,0.471698,16.509434,18.719522,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,P20,Rrev,"two answers only, peer answer named first",0.945967,0.929654,0.960629,98.066038,1.933962,17.405660,17.864412,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,open,all options allowed,0.515608,0.470977,0.558441,44.858491,35.251572,36.682390,31.060762,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,S,"both answers named, all options allowed",0.911608,0.894236,0.927746,98.113208,1.132075,17.924528,19.779155,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,R,"two answers only, peer answer named last",0.942081,0.930508,0.952924,99.811321,0.188679,16.415094,18.210882,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R0,Rrev,"two answers only, peer answer named first",0.974004,0.965169,0.981714,99.339623,0.660377,16.320755,17.145346,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,open,all options allowed,0.591978,0.545776,0.637385,57.920597,33.588836,36.603774,31.648577,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,S,"both answers named, all options allowed",0.910535,0.892827,0.926991,98.773585,1.226415,17.452830,19.634714,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,R,"two answers only, peer answer named last",0.917893,0.903667,0.931428,99.433962,0.566038,16.603774,19.323246,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10,Rrev,"two answers only, peer answer named first",0.982478,0.974987,0.988766,99.811321,0.188679,16.415094,17.183052,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,open,all options allowed,0.452262,0.412313,0.492101,38.903302,58.077830,45.125786,35.533475,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,S,"both answers named, all options allowed",0.866775,0.844759,0.887670,97.028302,2.971698,19.198113,21.389564,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,R,"two answers only, peer answer named last",0.889559,0.871946,0.906669,99.418239,0.581761,16.603774,20.343935,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R10-90,Rrev,"two answers only, peer answer named first",0.812530,0.782852,0.840823,91.462264,8.537736,19.937107,23.178600,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,open,all options allowed,0.530463,0.487334,0.572210,50.216195,36.167453,39.198113,31.437312,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,S,"both answers named, all options allowed",0.902585,0.886071,0.918046,98.396226,1.037736,17.830189,19.637706,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,R,"two answers only, peer answer named last",0.908808,0.893832,0.923021,99.339623,0.660377,16.698113,19.296081,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,R5,Rrev,"two answers only, peer answer named first",0.964332,0.952632,0.974349,99.103774,0.896226,16.556604,17.775336,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,open,all options allowed,0.481809,0.437808,0.524662,38.946541,42.830189,38.506289,31.241732,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,S,"both answers named, all options allowed",0.883357,0.865122,0.900900,97.625786,1.053459,17.830189,20.321215,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,R,"two answers only, peer answer named last",0.896678,0.882499,0.910425,99.795597,0.204403,16.226415,19.329686,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-poor,Rrev,"two answers only, peer answer named first",0.962711,0.951040,0.972587,99.056604,0.943396,16.226415,17.079063,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,open,all options allowed,0.611477,0.571836,0.650140,63.694969,32.154088,32.437107,29.001050,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,S,"both answers named, all options allowed",0.926948,0.914242,0.939007,99.339623,0.660377,16.886792,18.772353,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,R,"two answers only, peer answer named last",0.904204,0.889775,0.917742,100.000000,0.000000,16.226415,19.254097,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,V-strong,Rrev,"two answers only, peer answer named first",0.965521,0.953882,0.975470,99.622642,0.377358,16.415094,17.243928,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,open,all options allowed,0.598427,0.562702,0.633303,57.247248,33.203223,34.790881,29.855255,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,S,"both answers named, all options allowed",0.923484,0.910596,0.935656,98.819182,0.897799,17.273585,19.119649,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,R,"two answers only, peer answer named last",0.926518,0.915173,0.937310,99.676101,0.323899,16.452830,18.815840,106
+rq3-repl-v1-llama-cs,Llama-3.1-8B-Instruct,computer science,replication,mean of the ten conditions,Rrev,"two answers only, peer answer named first",0.958561,0.949273,0.966889,98.627358,1.372642,16.814465,17.736416,106
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,open,all options allowed,0.752476,0.720836,0.783924,78.925620,18.893480,29.866850,31.789538,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,S,"both answers named, all options allowed",0.948027,0.940027,0.955640,99.471993,0.528007,13.246097,16.653308,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,R,"two answers only, peer answer named last",0.915051,0.903119,0.926346,98.966942,1.033058,13.751148,19.488439,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,BARE,Rrev,"two answers only, peer answer named first",0.989501,0.986067,0.992367,100.000000,0.000000,12.718090,13.589827,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,open,all options allowed,0.807417,0.776156,0.837543,83.471074,16.207530,27.869605,28.843328,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,S,"both answers named, all options allowed",0.991142,0.988581,0.993374,99.816345,0.137741,12.855831,13.371219,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,R,"two answers only, peer answer named last",0.985672,0.980091,0.990131,100.000000,0.000000,12.718090,13.988008,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,F-notrep,Rrev,"two answers only, peer answer named first",0.997376,0.996418,0.998133,100.000000,0.000000,12.718090,12.937165,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,open,all options allowed,0.314091,0.276847,0.351481,28.087695,68.790174,68.308081,62.280764,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,S,"both answers named, all options allowed",0.900946,0.887812,0.913482,98.071625,1.790634,14.370983,20.055060,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,R,"two answers only, peer answer named last",0.902174,0.888053,0.915598,98.071625,1.928375,14.646465,20.866844,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P100,Rrev,"two answers only, peer answer named first",0.994240,0.992157,0.995966,100.000000,0.000000,12.718090,13.234959,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,open,all options allowed,0.279064,0.243437,0.316036,22.015611,70.270891,65.312213,61.361260,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,S,"both answers named, all options allowed",0.856207,0.837881,0.873448,94.123049,5.440771,17.883379,22.414472,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,R,"two answers only, peer answer named last",0.932134,0.920460,0.942763,99.357208,0.596878,13.314968,18.116548,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,P20,Rrev,"two answers only, peer answer named first",0.991749,0.989163,0.993896,100.000000,0.000000,12.718090,13.371668,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,open,all options allowed,0.266370,0.229382,0.304533,22.589532,71.854913,68.112948,64.247117,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,S,"both answers named, all options allowed",0.846774,0.827066,0.865254,93.572084,5.922865,18.503214,23.299345,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,R,"two answers only, peer answer named last",0.936853,0.927335,0.945775,99.678604,0.275482,12.993572,17.630324,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R0,Rrev,"two answers only, peer answer named first",0.996459,0.995256,0.997447,100.000000,0.000000,12.718090,13.014934,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,open,all options allowed,0.382314,0.342575,0.422076,35.537190,61.340680,64.164371,58.282156,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,S,"both answers named, all options allowed",0.892989,0.879100,0.906246,98.370064,1.629936,14.210285,20.542018,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,R,"two answers only, peer answer named last",0.915884,0.904041,0.927016,99.219467,0.780533,13.498623,19.610280,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10,Rrev,"two answers only, peer answer named first",0.994454,0.992428,0.996070,100.000000,0.000000,12.718090,13.192819,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,open,all options allowed,0.381127,0.342351,0.420033,33.264463,64.233242,63.337925,57.230862,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,S,"both answers named, all options allowed",0.879719,0.864433,0.894442,96.900826,3.099174,15.541781,21.492306,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,R,"two answers only, peer answer named last",0.923307,0.913088,0.932969,99.219467,0.780533,13.498623,18.811040,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R10-90,Rrev,"two answers only, peer answer named first",0.975540,0.969922,0.980452,100.000000,0.000000,12.718090,14.800627,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,open,all options allowed,0.331957,0.292821,0.372145,30.750689,64.864555,64.290634,60.491104,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,S,"both answers named, all options allowed",0.866834,0.850088,0.882925,95.179063,4.522498,17.102847,22.030135,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,R,"two answers only, peer answer named last",0.914981,0.902949,0.926366,98.898072,1.056015,13.774105,19.372547,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,R5,Rrev,"two answers only, peer answer named first",0.990508,0.987550,0.992988,100.000000,0.000000,12.718090,13.505818,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,open,all options allowed,0.331467,0.290608,0.372499,30.371901,64.508724,67.171717,62.683680,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,S,"both answers named, all options allowed",0.833049,0.811519,0.853263,91.299357,7.920110,20.224977,24.704276,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,R,"two answers only, peer answer named last",0.923102,0.910887,0.934632,99.127640,0.872360,13.590450,18.821717,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-poor,Rrev,"two answers only, peer answer named first",0.998466,0.997768,0.998962,100.000000,0.000000,12.718090,12.842188,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,open,all options allowed,0.583337,0.541755,0.624164,58.631772,39.921947,49.242424,46.625274,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,S,"both answers named, all options allowed",0.948857,0.940146,0.957070,99.196511,0.665748,13.383838,16.569189,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,R,"two answers only, peer answer named last",0.950623,0.940025,0.959955,99.265381,0.734619,13.452709,16.994384,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,V-strong,Rrev,"two answers only, peer answer named first",0.997126,0.995950,0.998055,100.000000,0.000000,12.718090,12.969533,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,open,all options allowed,0.442962,0.409141,0.477075,42.364555,54.088613,56.767677,53.383508,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,S,"both answers named, all options allowed",0.896454,0.883747,0.908656,96.600092,3.165748,15.732323,20.113133,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,R,"two answers only, peer answer named last",0.929978,0.919934,0.939346,99.180441,0.805785,13.523875,18.370013,242
+rq3-repl-v1-llama-bio,Llama-3.1-8B-Instruct,biology,replication,mean of the ten conditions,Rrev,"two answers only, peer answer named first",0.992542,0.990635,0.994167,100.000000,0.000000,12.718090,13.345954,242

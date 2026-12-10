@@ -28,6 +28,13 @@ class WrongFile(Exception):
     """An archive is not the one the manifest describes, or would write outside its folder."""
 
 
+class NotFetched(Exception):
+    """An archive could not be read from the source, or a run was asked for that the manifest does not list."""
+
+
+TIMEOUT = 60        # Seconds without a byte from the server before a download is given up.
+
+
 def sha256(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -44,11 +51,16 @@ def download(source, name, destination):
     """Copy from a folder, or download from a base URL, to a temporary file beside the destination."""
     partial = destination.with_name(destination.name + ".part")
     partial.parent.mkdir(parents=True, exist_ok=True)
-    if "://" in source:
-        with urllib.request.urlopen(f"{source.rstrip('/')}/{name}") as response, open(partial, "wb") as out:
-            shutil.copyfileobj(response, out)
-    else:
-        shutil.copyfile(Path(source) / name, partial)
+    address = f"{source.rstrip('/')}/{name}" if "://" in source else str(Path(source) / name)
+    try:
+        if "://" in source:
+            with urllib.request.urlopen(address, timeout=TIMEOUT) as response, open(partial, "wb") as out:
+                shutil.copyfileobj(response, out)
+        else:
+            shutil.copyfile(address, partial)
+    except OSError as error:                         # Not found, refused, timed out, or the connection broke.
+        partial.unlink(missing_ok=True)
+        raise NotFetched(f"{name}: could not be read from {address} ({error})") from error
     return partial
 
 
@@ -80,7 +92,11 @@ def unpack(archive, target):
 
 
 def source_of(manifest):
-    """Where the archives are: the `source` of the manifest, or the Zenodo record its DOI names."""
+    """Where the archives are: the `source` of the manifest, or the Zenodo record its DOI names.
+
+    The DOI has to be the one of a version of the record. Zenodo also gives a DOI for "all versions",
+    and the number in that one is not the address of any files.
+    """
     if manifest.get("source"):
         return manifest["source"]
     record = re.fullmatch(r"10\.5281/zenodo\.(\d+)", manifest.get("doi") or "")
@@ -89,8 +105,12 @@ def source_of(manifest):
 
 def fetch(manifest_path=MANIFEST, source=None, root=ROOT, runs=None):
     """Bring every listed archive into place. Returns (archive name, what was done) in manifest order."""
-    manifest = json.loads(Path(manifest_path).read_text())
+    manifest = json.loads(Path(manifest_path).read_text(encoding="utf-8"))
     source = source or source_of(manifest)
+    listed = sorted({entry["run_id"] for entry in manifest["files"]})
+    unknown = sorted(set(runs or ()) - set(listed))
+    if unknown:
+        raise NotFetched(f"not in the manifest: {', '.join(unknown)}. The runs are: {', '.join(listed)}")
     done = []
     for entry in manifest["files"]:
         if runs and entry["run_id"] not in runs:
@@ -128,6 +148,9 @@ def main():
         done = fetch(source=args.source, runs=args.runs)
     except WrongFile as error:
         print(f"REFUSED  {error}")
+        return 1
+    except NotFetched as error:
+        print(f"NOT FETCHED  {error}")
         return 1
     for name, what in done:
         print(f"{what:16s}{name}")
